@@ -6,7 +6,7 @@ organisation: "TU Delft"
 deadline: 2027-01-05
 status: open
 eligibility_gate: uncertain
-fit_overall: 3
+fit_overall: 4
 urgency: medium
 needs_review: true
 ---
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 37)
+Gate: **uncertain** (days to deadline: 36)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -69,6 +69,8 @@ is available, to support your accompanying partner with their job search in the 
 Additional information
 If you would like more information about this vacancy or the selection procedure, please contact Carla Groenland, via
 C.E.Groenland@tudelft.nl
+. You can also find more information
+here
 .
 Application procedure
 Are you interested in this vacancy? Please apply no later than
@@ -86,28 +88,28 @@ Please do not contact us for unsolicited services.
 
 ## AI analysis
 
-_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.99_
+_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.98_
 
-Postdoc position in combinatorics at the intersection of probabilistic and extremal combinatorics, structural graph theory, and algorithms. Funded by M2 project on phase transitions in combinatorial structures. Pure mathematics.
+Postdoc position in combinatorics at TU Delft, supervised by Carla Groenland and Ross Kang (University of Amsterdam), studying phase transitions in discrete structures (graphs, permutations, posets) using probabilistic, structural, and algebraic techniques. Part of CoCo (Condensation in Combinatorics) project.
 
 | Dimension | Score |
 |---|---|
-| Thematic fit | 0 |
-| Methodological fit | 0 |
+| Thematic fit | 2 |
+| Methodological fit | 5 |
 | Growth value | 0 |
-| Strategic value | 20 |
-| **Overall** | **3** |
+| Strategic value | 10 |
+| **Overall** | **4** |
 
 **Fit type:** poor-fit
 
-**Missing skills:** combinatorics, probabilistic-combinatorics, graph-theory, extremal-combinatorics, mathematical-proof, structural-graph-theory
+**Missing skills:** graph-theory, probabilistic-combinatorics, extremal-combinatorics, mathematical-proof, discrete-structures-analysis, algorithm-analysis
 
 **Risks:**
-- Career-stage mismatch: postdoc requires PhD; researcher is MSc-stage and seeking doctoral position.
-- Domain entirely orthogonal: pure mathematics (combinatorics) has no connection to XR, HCI, spatial cognition, or immersive systems.
-- Research culture and supervision (Groenland, Kang) specialized in discrete mathematics, unrelated to researcher's strategic domain.
-- If researcher were somehow eligible, postdoc in pure math would delay PhD pathway and further defer immersive systems expertise development.
-- Geographic fit (Netherlands) does not overcome fundamental disciplinary misalignment.
+- Severe domain mismatch: pure combinatorics is excluded by candidate's target identity (which explicitly excludes pure ML algorithms and foundational CS theory).
+- No transferable skills: graph algorithms and probabilistic proofs have zero relevance to HCI, immersive systems design, or human-centred research methods.
+- Credential mismatch: postdoc in pure mathematics would not strengthen candidacy for HCI doctoral or postdoc roles; instead, appears as career derailment.
+- PhD not held: candidate's MSc in HCI does not meet formal requirement of PhD in mathematics/TCS. Application would likely be rejected at screening.
+- Network isolation: Delft combinatorics group has no connection to XR/immersive systems or HCI communities in Europe.
 
 ---
 _Generated file — do not edit. Personal notes: create `vault/notes/opp_tudelft-postdoc-combinatorics.md` and link [[opp_tudelft-postdoc-combinatorics]]._

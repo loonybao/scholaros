@@ -1,0 +1,184 @@
+{
+  "id": "opp_tampere-vaitoskirjatutkija-doctoral-researcher-lone-mind-fro",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-11-30T18:41:36.332275Z",
+  "updated_at": "2026-11-30T18:56:23.980337Z",
+  "change_history": [
+    {
+      "ts": "2026-11-30T18:41:36.332480Z",
+      "actor": "collector:tampere",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-11-30T18:56:23.138159Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-11-30T18:56:23.980337Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Väitöskirjatutkija / Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
+    "org_id": "org_tampere_university",
+    "lab_org_id": null,
+    "source": "tampere",
+    "source_native_id": "3242",
+    "canonical_url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3242",
+    "apply_url": "https://tuni.rekrytointi.com/paikat/?o=A_A&jid=3242#login_form",
+    "evidence_ids": [
+      "tampere/3242"
+    ],
+    "retrieved_at": "2026-11-30T18:41:36.332050Z",
+    "raw_snapshot_hash": "e581a542899a0edc2c7f0c827580aa20e94bece5d81269d862304e7c83205416",
+    "extracted_content_hash": "3799dc3ef7f33ffee2a5415b1083df9a1866a2057df83a1b7269bed214674088",
+    "deadline": "2026-12-20",
+    "deadline_note": "23:59 local time",
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": "2026-11-30",
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Tampere, Finland",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Tampereen yliopisto on ainutlaatuinen, rohkeasti tulevaisuuteen katsova, kehittyvä yhteisö ja yksi Suomen monialaisimmista yliopistoista. Meillä tekniikka, terveys ja yhteiskunta kohtaavat toisensa ainutlaatuisella tavalla. Tutkimusryhmissämme ja -hankkeissamme tehdään monitieteistä ja -alaista tutkimusta yli organisaatiorajojen. Yhteisömme on kansainvälinen, meitä on jo yli 80 maasta. Lue lisää\nTampereen yliopisto (TAU) | Tampereen yliopisto\n.\nTampereen yliopiston\nYhteiskuntatieteiden tiedekunta\nhakee\nväitöskirjatutkijaa\nHyvinvointitieteiden yksikköön psykologian oppiaineeseen.\nTehtävänkuvaus\nVäitöskirjatutkija työskentelee\nLONE-MIND (From Social Needs to Neural Signatures: Understanding Childhood Loneliness )\n-tutkimushankkeessa, joka tutkii lasten yksinäisyyden, sosiaalisen yhteenkuuluvuuden ja ryhmään kuulumisen biologisia ja psykologisia mekanismeja. Hankkeessa yhdistetään kehityspsykologian, sosiaalisen neurotieteen ja vuorovaikutustutkimuksen näkökulmia lasten arjen sosiaalisiin tilanteisiin. Tavoitteena on ymmärtää, miten yksinäisyys vaikuttaa lapseen arjen vuorovaikutuksessa ja millaiset tekijät tukevat yhteenkuuluvuuden kokemuksen rakentumista.\nTutkimuksessa hyödynnetään monipuolisia menetelmiä, kuten aivotoiminnan mittausta lähi-infrapunaspektroskopialla (fNIRS), fysiologisia mittauksia, silmänliikeseurantaa, virtuaalitodellisuutta sekä luonnollisten sosiaalisten vuorovaikutustilanteiden havainnointia. LONE-MIND-projekti on osa Suomen Akatemian rahoittamaa EMOTION-lippulaivaa, mikä tarjoaa väitöskirjatutkijalle mahdollisuuden työskennellä kansallisessa ja kansainvälisessä tunteiden tutkimuksen verkostossa.\nVäitöskirjatutkijan pääasiallisena tehtävänä on toteuttaa väitöskirjatutkimusta osana hankkeen tutkimusohjelmaa. Tehtäviin kuuluvat tutkimusten suunnittelu, aineiston kerääminen ja analysointi, tieteellisten artikkeleiden kirjoittaminen sekä tutkimustulosten esittely kansallisissa ja kansainvälisissä konferensseissa. Tehtävä tarjoaa mahdollisuuden perehtyä fNIRS-, silmänliikeseuranta- ja fysiologisten mittausmenetelmien käyttöön sekä niihin liittyviin analyysimenetelmiin. Aiempi kokemus näistä menetelmistä katsotaan eduksi, mutta ei ole tehtävän edellytys.\nValittava henkilö työskentelee tiiviissä yhteistyössä projektin vastuullisen johtajan, muun tutkimusryhmän ja kansallisten ja kansainvälisten yhteistyökumppaneiden kanssa. Hän osallistuu aktiivisesti hankkeen tutkimustoimintaan ja säännöllisiin projektikokouksiin. Tehtävään kuuluu lisäksi vähäisessä määrinopetukseen ja hallinnollisiin tehtäviin osallistumista yliopiston käytäntöjen mukaisesti.\nEdellytykset\nTehtävään valittavalta edellytetään soveltuvaa ylempää korkeakoulututkintoa, esimerkiksi psykologiasta, neurotieteistä, kognitiotieteestä, kasvatustieteistä tai muulta tehtävään soveltuvalta alalta. Tutkinnon tulee olla suoritettuna hakuajan loppuun mennessä. Tehtävään valitun hakijan tulee hakea Tampereen yliopiston psykologian ja logopedian tohtoriohjelmaan kevätlukukauden 2027 haussa.\nOdotamme hakijalta:\nvalmiuksia itsenäiseen tieteelliseen tutkimustyöhön\nkykyä työskennellä osana monitieteistä tutkimusryhmää\nkiinnostusta lasten ja nuorten sosiaaliseen kehitykseen, yksinäisyyteen tai sosiaaliseen vuorovaikutukseen liittyviin tutkimuskysymyksiin\nerinomaisia suullisia ja kirjallisia suomen ja englannin kielen taitoja\nEduksi katsotaan aiempi kokemus esimerkiksi\nkokeellisesta tutkimuksesta\nkehityspsykologiasta tai sosiaalisesta neurotieteestä\naivokuvantamisesta tai fysiologisten mittausten toteutuksesta ja analyyseista\nohjelmoinnista tai tilastollisesta analyysista (esim. R, Python)\nlasten tai nuorten kanssa tehtävästä tutkimuksesta tai työskentelystä.\nOlethan valmis esittämään pyydettäessä todistukset ansioistasi.\nTarjoamme\nTyösuhde on määräaikainen ajalle 18.1.2027 – 31.12.2030. Aloitusajankohdasta voidaan sopia myös erikseen.  Tehtävässä sovelletaan työsopimuslain mukaista koeaikaa.\nTehtävän palkkaus määräytyy\nyliopistojen yleisen työehtosopimuksen\nopetus- ja tutkimushenkilöstön palkkausjärjestelmän mukaisesti.  Väitöskirjatutkijan tehtävän vaativuustaso sijoittuu tasoille 2–4. Lisäksi maksetaan henkilökohtaiseen suoriutumiseen perustuvaa palkanosaa. Tyypillinen väitöskirjatutkijan aloituspalkka on noin 2 800 euroa kuukaudessa.\nTarjoamme mahdollisuuden työskennellä kansainvälisessä ja monitieteisessä tutkimusympäristössä sekä osallistua kansainvälisiin tutkimusverkostoihin. Tehtävä tarjoaa erinomaiset mahdollisuudet oppia ja soveltaa moderneja neurotieteellisiä, fysiologisia ja käyttäytymistieteellisiä tutkimusmenetelmiä. Henkilöstöetuihimme kuuluvat mm. joustavat työskentelymahdollisuudet, edulliset kampusravintolat kaikilla kampuksilla sekä henkilöstön kulttuuri- ja liikuntaharrastusten tukeminen. Lue lisää työskentelystä meillä\ntäältä\n.\nHakuohjeet\nHakemukset lähetetään yliopiston sähköisellä lomakkeella (linkki löytyy tämän ilmoituksen alta).\nHakuaika tehtävään päättyy 20.12.2026 klo 23:59.\nLiitä sähköiseen hakemukseesi pdf-muodossa:\nAnsioluettelo (max. 3 sivua, sisältäen mahdollisen julkaisuluettelon)\nMotivaatiokirje (max. 1 sivu), jossa kuvaat, miksi haet tehtävää ja miksi olisit paras henkilö tähän tehtävään\nAlustava tutkimussuunnitelma (max. 3 sivua), jossa kuvaat i) aiemman tutkimuskokemuksesi ja ii) väitöskirjatutkimuksesi kiinnostuksen kohteita kuvaavan tutkimusidean, joka liittyy projektin teemoihin\nMaisterintutkintotodistus ja opintosuoritusote\nLisätietoja tehtävästä antaa:\nProjektin vastuullinen tutkija Heini Saarimäki, FT,\nheini.saarimaki@tuni.fi\n------------------------------------------------------------------------------------------------------------------------------\nDoctoral Researcher in Psychology for a fixed-term period of 4 years\nTampere University\nis a unique, boldly future\n‑\noriented and evolving community, and one of Finland’s most multidisciplinary universities. At Tampere University, technology, health and society come together in a distinctive way. Our research groups and projects carry out interdisciplinary and cross-sectoral research that transcends organisational boundaries. Our community is international, with members from more than 80 countries. Read more at\nTampere University (TAU) | Tampere University\n.\nThe Faculty of Social Sciences\nat Tampere University invites applications for the position of\nThe Faculty of Social Sciences at Tampere University invites applications for the position of Doctoral Researcher in Psychology for a fixed-term period of four years starting in January 2027 (or as agreed). The position is open in the LONE-MIND – From Social Needs to Neural Signatures: Understanding Childhood Loneliness project, funded by Emil Aaltonen Foundation.\nThe project investigates the biological and psychological mechanisms underlying childhood loneliness, social connectedness, and group belonging. Combining perspectives from developmental psychology, social neuroscience, and interaction research, LONE-MIND seeks to understand how loneliness shapes children's everyday social experiences and which factors support the development of a sense of belonging.\nThe project employs a wide range of cutting-edge methods, including functional near-infrared spectroscopy (fNIRS), physiological measurements, eye tracking, virtual reality, and observations of natural social interactions. The successful candidate will join a vibrant national and international research network and contribute to advancing our understanding of children's social development and wellbeing. LONE-MIND is part of the Academy of Finland-funded EMOTION Flagship, providing the doctoral researcher with an opportunity to work within a national and international network of emotion researchers.\nPosition\nWe seek a highly motivated doctoral researcher with a strong interest in children's social development, loneliness, belonging, and social interaction.\nThe doctoral researcher’s primary responsibility is to conduct doctoral research as part of the LONE-MIND research programme. The successful applicant will work closely with the Principal Investigator, the wider research team, and national and international collaborators. Part of this work will contribute to the doctoral researcher’s PhD thesis.\nThe doctoral researcher is expected to participate actively in project meetings, study design, data collection, data management and analysis, preparation of scientific publications, and dissemination of research findings at national and international conferences. The position provides excellent opportunities to gain expertise in fNIRS, eye-tracking, and physiological measurement techniques, as well as related analytical approaches. Previous experience with these methods is considered an advantage but is not required.\nThe doctoral researcher will also contribute to teaching and administrative tasks in accordance with university practices, typically up to 5% of working time. The working languages of the project are Finnish and English.\nQualifications\nThe selected candidate must hold a Master's degree in a relevant field, such as psychology, neuroscience, cognitive science, educational sciences, or another applicable discipline. The degree must be completed by the end of the application period.\nThe selected candidate will be required to apply for admission to Tampere University's Doctoral Programme in Psychology and Logopedics during the Spring 2027 application round.\nThe candidate should have:\nAbility to conduct independent scientific research\nAbility to work collaboratively as part of a multidisciplinary research team\nStrong interest in research questions related to children's and adolescents' social development, loneliness, belonging, or social interaction\nExcellent written and oral communication skills in English and good oral communication skills in Finnish\nPrevious experience in one or more of the following areas is considered an advantage:\nExperimental research\nDevelopmental psychology or social neuroscience\nNeuroimaging or physiological data collection and analysis\nStatistical analysis or programming (e.g., R, Python)\nResearch or professional work involving children or adolescents\nPlease be prepared to provide documentation of your qualifications if requested. Please do not submit even partially AI-generated proposals.\nWe offer\nThe position is fixed-term for four years 18.1.2027 – 31.12.2030. The starting date may also be agreed separately. A trial period applies to all new employees at Tampere University.\nThe salary will be based on\nthe University Salary System\n. The salary of a doctoral researcher is placed at levels 2-4 of the salary system for teaching and research staff. In addition to the basic salary, a supplementary component based on personal performance will be paid. A typical starting salary is approximately 2 800 € per month.\nThe position offers an excellent opportunity to work in an international and multidisciplinary research environment and to participate in national and international research networks. The successful candidate will gain hands-on experience with state-of-the-art neuroscience, physiological, and behavioural research methods.\nThe research will take place physically in Tampere, Finland. The appointee is expected to reside in Finland while employed by Tampere University. International staff are supported in relocating to Finland. Some travel is expected.\nTampere University is an internationally renowned research university. We offer a wide range of staff benefits, such as occupational health care, flexible working hours, and excellent sports facilities on campus. Please read more about\nworking at Tampere University\n. For more information about working in Tampere, please see\nWork in Tampere\nand more information about Tampere, please see\nVisitTampere\n. For further information about Finland, please visit\nInfoFinland\nand\nThis is Finland\n.\nHow to apply\nApplications should be submitted electronically via Tampere University's recruitment system. The closing date for applications is\n20 December 2026 at 23:59 (UTC+2)\n.\nPlease attach the following documents in PDF format:\nCurriculum Vitae\n(maximum 3 pages, including a list of publications if applicable)\nLetter of motivation\n(maximum 1 page) describing:\nwhy you are applying for the position\nwhy you are the best candidate for the role\nPreliminary research proposal\n(maximum 3 pages) consisting of:\na description of your previous research experience\na research idea related to the themes of the project and your doctoral research interests\nMaster's degree certificate and transcript of records, or documentation demonstrating completion of the degree.\nEnquiries\nFor further information about the position please contact the project PI Heini Saarimäki, PhD (\nheini.saarimaki@tuni.fi\n)"
+  },
+  "ai": {
+    "summary": "Doctoral researcher position (4 years) in psychology within the LONE-MIND project, investigating childhood loneliness through developmental psychology, social neuroscience, and interaction research. Employs fNIRS, eye-tracking, physiological sensing, VR, and observational methods. Part of Academy of Finland-funded EMOTION Flagship.",
+    "fit_type": "adjacent-methodological-fit",
+    "thematic_fit": {
+      "score": 45,
+      "rationale": "Project focuses on children's social interaction, belonging, and social development—adjacent to candidate's collaborative immersive systems and social-multiplayer interaction themes, but not identical. LONE-MIND targets psychological/neuroscientific mechanisms (loneliness, belonging) rather than spatial learning or wayfinding. VR is a methodological tool, not core to the theoretical questions. Thematic overlap exists (social interaction in immersive contexts) but is not the project's primary focus."
+    },
+    "methodological_fit": {
+      "score": 60,
+      "rationale": "Candidate has intermediate user-studies and experimental-design skills, which align with LONE-MIND's data collection and analysis needs. Project uses eye-tracking, physiological measurement, and VR—candidate has VR expertise but no eye-tracking or physiological-sensing experience (both explicitly listed as 'none'). Candidate's quantitative-research background matches study design requirements. However, project emphasizes fNIRS neuroimaging and physiological signal processing, which require neuroscience-specific expertise candidate lacks. Posting explicitly notes previous experience with these methods is advantageous but not required, lowering the barrier."
+    },
+    "growth_value": {
+      "score": 65,
+      "rationale": "Position would develop eye-tracking and physiological-sensing skills (current gaps). Exposure to social neuroscience and developmental psychology would broaden candidate's theoretical foundation beyond immersive learning and spatial cognition. However, would not substantially close gaps in statistics/mixed-effects-modelling (posting mentions R/Python as an advantage, suggesting it is not core training). Neuroscience focus is adjacent to, not central to, candidate's spatial-cognition and wayfinding expertise."
+    },
+    "strategic_value": {
+      "score": 55,
+      "rationale": "Tampere University is in Finland (target geography, priority 2). Project is part of Academy of Finland EMOTION Flagship—stable, well-resourced, with international network. Faculty (Faculty of Social Sciences, Psychology and Logopedics) is research-focused with doctoral training infrastructure. PI Heini Saarimäki has strong publication record in social neuroscience. However, project's core questions (loneliness, belonging in children) diverge from candidate's target identity (spatial understanding, wayfinding, real-world transfer). Doctoral degree would be in Psychology, not HCI/XR, which may limit options for HCI-focused postdoc roles afterward."
+    },
+    "required_skills": [
+      "experimental-design",
+      "quantitative-research",
+      "user-studies",
+      "academic-writing"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "experimental-design",
+      "quantitative-research",
+      "user-studies",
+      "academic-writing"
+    ],
+    "missing_skills": [
+      "eye-tracking",
+      "physiological-sensing",
+      "mixed-effects-modelling",
+      "statistics",
+      "fNIRS-data-analysis",
+      "developmental-psychology",
+      "social-neuroscience"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "Candidate must complete MSc by application deadline (20 Dec 2026); thesis currently in progress—tight timeline.",
+      "Selected candidate must apply to Tampere's Doctoral Programme in Psychology and Logopedics (Spring 2027)—admission not automatic; candidate's psychology background is limited (HCI/XR focus).",
+      "Posting requires 'excellent written and oral communication skills in English and good oral communication skills in Finnish'; candidate's Finnish level not stated—English is confirmed.",
+      "Position requires physical residence in Finland; candidate is in Malaysia. Relocation support mentioned but involves visa process and international transition."
+    ],
+    "risks": [
+      "Thematic drift: doctoral thesis in childhood loneliness/social neuroscience diverges from target identity (spatial cognition, wayfinding, real-world transfer). Doctoral degree label (Psychology, not HCI) may reduce fit for target postdoc roles.",
+      "Steep learning curve: fNIRS, eye-tracking, and physiological sensing are neuroscience specializations; candidate has zero experience. 4-year program may heavily weight technique acquisition over design/interaction research.",
+      "Weak psychology foundation: candidate's MSc is in HCI/XR design, not psychology or neuroscience. Doctoral programme admission competitive; psychology background likely required or heavily weighted.",
+      "Geographic/logistical risk: relocation from Malaysia to Finland mid-PhD journey; visa, language integration, and isolation in Nordic research culture may impact productivity.",
+      "Unclear if VR expertise will be leveraged: LONE-MIND uses VR as one of many tools; candidate's advanced VR skills may not be central to project needs."
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.75,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-11-30T18:56:23.137697Z",
+    "analysis_input_hash": "d0988196d47507665a728f8b4c5687adccd096fb657dc10b74f37d0d84c533fc"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 55,
+    "urgency": "high",
+    "days_to_deadline": 20,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}
