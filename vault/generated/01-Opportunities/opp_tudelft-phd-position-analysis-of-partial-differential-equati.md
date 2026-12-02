@@ -6,8 +6,8 @@ organisation: "TU Delft"
 deadline: 2027-01-15
 status: open
 eligibility_gate: uncertain
-fit_overall: 9
-urgency: low
+fit_overall: 10
+urgency: medium
 needs_review: true
 ---
 
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 46)
+Gate: **uncertain** (days to deadline: 44)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -39,13 +39,12 @@ Throughout the PhD, the candidate will receive support in developing new mathema
 The appointment is for a duration of 48 months, starting between spring and fall of 2027
 The position offers the opportunity to gain teaching experience through a light teaching load. The working language will be English. If desired by the candidate, there is the possiblity to take Dutch language courses offered by the Language Center for Languages and Academic Skills of TU Delft, see https://www.tudelft.nl/en/tpm/itav/education/dutch-courses/courses.
 Job requirements
-You
-Hold a master’s degree in mathematics (or expect to do soon).
-Have a strong foundation in the mathematical analysis of partial differential equations and functional analysis, developed through relevant coursework, and are curious to dive deeper.
-Are enthusiastic about tackling challenging mathematical research questions.
-Find delight in working through complex mathematical problems.
-Communicate fluently in English, both in writing and in conversation.
-Furthermore we value
+You hold a master’s degree in mathematics (or expect to do soon).
+You have a strong foundation in the mathematical analysis of partial differential equations and functional analysis, developed through relevant coursework, and are curious to dive deeper.
+You are enthusiastic about tackling challenging mathematical research questions.
+You find delight in working through complex mathematical problems.
+You communicate fluently in English, both in writing and in conversation.
+Furthermore we value:
 Your capacity to plan and organise your work.
 Your readiness to develop independent ideas and take ownership of your research.
 A collaborative spirit.
@@ -74,8 +73,11 @@ Coming to Delft Service
 Dual Career Programme
 is available, to support your accompanying partner with their job search in the Netherlands.
 Additional information
-For concrete scientific inquiries regarding this vacancy, please contact Dr. A. Geyer via email: a.geyer@tudelft.nl. Please add [PhDGeyer2027] to the subject line.
-Before inquiring, make sure to visit my website for more information about my research activities: https://annageyer.wordpress.com
+For concrete scientific inquiries regarding this vacancy, please contact Dr. A. Geyer via email:
+a.geyer@tudelft.nl
+. Please add [PhDGeyer2027] to the subject line.
+Before inquiring, make sure to visit my website for more information about my research activities:
+https://annageyer.wordpress.com
 Application procedure
 An application should contain:
 A motivation letter explaining the candidates' scientific interests and how they connect to the topic of the project.
@@ -98,27 +100,28 @@ Please do not contact us for unsolicited services.
 
 ## AI analysis
 
-_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.95_
+_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.98_
 
-PhD position in mathematical analysis of partial differential equations (PDEs) applied to water waves and nonlinear dispersive phenomena at TU Delft's Delft Institute for Applied Mathematics. Candidates must hold a master's in mathematics with strong foundations in PDE analysis and functional analysis.
+PhD position in analysis of partial differential equations (PDEs) at TU Delft, supervised by Dr. Anna Geyer. The research focuses on mathematical analysis of PDEs in water waves and nonlinear dispersive equations, including stability theory, non-smooth solutions, and wave breaking.
 
 | Dimension | Score |
 |---|---|
 | Thematic fit | 5 |
-| Methodological fit | 8 |
-| Growth value | 2 |
-| Strategic value | 25 |
-| **Overall** | **9** |
+| Methodological fit | 0 |
+| Growth value | 0 |
+| Strategic value | 55 |
+| **Overall** | **10** |
 
 **Fit type:** poor-fit
 
-**Missing skills:** statistics, mixed-effects-modelling
+**Missing skills:** pde-analysis, functional-analysis, mathematical-modelling, asymptotic-analysis, dynamical-systems, stability-theory
 
 **Risks:**
-- Fundamental domain mismatch: pure mathematics vs. human-centred XR research
-- No evidence the researcher has the mathematical background (PDEs, functional analysis, dynamical systems) required for this role
-- Accepting this position would de-prioritize the researcher's core research identity and exclude them from the human-centred immersive systems trajectory they are building
-- Unlikely to be competitive without a strong mathematical background
+- Fundamental domain mismatch: Pure mathematics (PDE analysis) is excluded from HCI and immersive systems research. This position is a complete departure from the researcher's target identity.
+- Academic background mismatch: MSc in Creative Multimedia does not qualify as an equivalent to MSc in mathematics. Eligibility is highly uncertain.
+- Severe skill gap: No mathematical analysis background; would require 1–2 years of foundational mathematics study before PhD research could begin.
+- Career trajectory damage: 4-year PhD in pure mathematics would signal a complete research identity shift away from HCI, severely complicating future positioning as an HCI/XR researcher.
+- Reputational risk: Would be difficult to explain or justify to HCI hiring committees or collaborators in the future.
 
 ---
 _Generated file — do not edit. Personal notes: create `vault/notes/opp_tudelft-phd-position-analysis-of-partial-differential-equati.md` and link [[opp_tudelft-phd-position-analysis-of-partial-differential-equati]]._

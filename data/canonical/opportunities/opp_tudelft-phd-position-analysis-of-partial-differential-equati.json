@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-27T16:23:41.426702Z",
-  "updated_at": "2026-11-30T18:56:24.008047Z",
+  "updated_at": "2026-12-02T01:49:51.027558Z",
   "change_history": [
     {
       "ts": "2026-11-27T16:23:41.426895Z",
@@ -78,6 +78,46 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-02T01:38:12.896085Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.description_text",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-02T01:49:17.675242Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.risks",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-02T01:49:51.027558Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.fit_overall",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -91,9 +131,9 @@
     "evidence_ids": [
       "tudelft/1378702257"
     ],
-    "retrieved_at": "2026-11-27T16:23:41.426430Z",
-    "raw_snapshot_hash": "2d3139d9e703e7c910aec80e1de0bc0fefaaf13ef54f67b8c516b4d1cc457c67",
-    "extracted_content_hash": "eaf8ad7091fcf30f3e7ba9e6e8cea5fed0e41b176cf18d6327e785074a418097",
+    "retrieved_at": "2026-12-02T01:38:12.895391Z",
+    "raw_snapshot_hash": "4c75c077d6572ddd63b8024dc43b13630f23f85fcbf201c7c1e7509849d6ac54",
+    "extracted_content_hash": "74acb2347abc90f0ec42c0a049a6e0ce3f1afe41cce91812e61c8f478e38e5ce",
     "deadline": "2027-01-15",
     "deadline_note": null,
     "start_date": null,
@@ -112,26 +152,26 @@
     "mobility_requirement_status": "none_stated",
     "mobility_requirement_text": null,
     "status": "open",
-    "description_text": "Explore the mathematics of water waves: join TU Delft as a PhD candidate and investigate nonlinear wave phenomena through analysis of PDEs.\nJob description\nThe Delft Institute for Applied Mathematics (DIAM) at Delft University of Technology (TU Delft) invites applications for a full-time PhD position in the field of analysis of partial differential equations (PDEs). The PhD candidate will be supervised by Dr. Anna Geyer.\nThe research will focus on the analysis of PDEs in the context of water waves and nonlinear dispersive equations. The project aims to advance the mathematical understanding of complex wave phenomena, drawing on techniques from PDE methods, functional analysis, dynamical systems, modelling and asymptotic analysis. Potential topics include stability theory for nonlinear PDEs, the existence and stability of solutions with non-smooth profiles, instability and wave breaking.\nFor more insights into the research, please visit A. Geyer’s webpage https://annageyer.wordpress.com\nThroughout the PhD, the candidate will receive support in developing new mathematical skills and deepening and broadening their expertise. The candidate will have the opportunity to connect with an international research network through active participation in conferences and research visits, for which a travel budget is available.\nThe appointment is for a duration of 48 months, starting between spring and fall of 2027\nThe position offers the opportunity to gain teaching experience through a light teaching load. The working language will be English. If desired by the candidate, there is the possiblity to take Dutch language courses offered by the Language Center for Languages and Academic Skills of TU Delft, see https://www.tudelft.nl/en/tpm/itav/education/dutch-courses/courses.\nJob requirements\nYou\nHold a master’s degree in mathematics (or expect to do soon).\nHave a strong foundation in the mathematical analysis of partial differential equations and functional analysis, developed through relevant coursework, and are curious to dive deeper.\nAre enthusiastic about tackling challenging mathematical research questions.\nFind delight in working through complex mathematical problems.\nCommunicate fluently in English, both in writing and in conversation.\nFurthermore we value\nYour capacity to plan and organise your work.\nYour readiness to develop independent ideas and take ownership of your research.\nA collaborative spirit.\nYour ability to communicate your ideas clearly and your eagerness to improve your presentation skills.\nTU Delft (Delft University of Technology)\nDelft University of Technology is built on strong foundations. As creators of the world-famous Dutch waterworks and pioneers in biotech, TU Delft is a top international university combining science, engineering and design. It delivers world class results in education, research and innovation to address challenges in the areas of energy, climate, mobility, health and digital society. For generations, our engineers have proven to be entrepreneurial problem-solvers, both in business and in a social context.\nAt TU Delft we embrace diversity as one of our core\nvalues\nand we actively\nengage\nto be a university where you feel at home and can flourish. We value different perspectives and qualities. We believe this makes our work more innovative, the TU Delft community more vibrant and the world more just. Together, we imagine, invent and create solutions using technology to have a positive impact on a global scale. That is why we invite you to apply. Your application will receive fair consideration.\nChallenge. Change. Impact!\nFaculty of Electrical Engineering, Mathematics and Computer Science\nThe Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS) brings together three scientific disciplines. Combined, they reinforce each other and are the driving force behind the technology we all use in our daily lives. Technology such as the electricity grid, which our faculty is helping to make completely sustainable and future-proof. At the same time, we are developing the chips and sensors of the future, whilst also setting the foundations for the software technologies to run on this new generation of equipment – which of course includes AI. Meanwhile we are pushing the limits of applied mathematics, for example mapping out disease processes using single cell data, and using mathematics to simulate gigantic ash plumes after a volcanic eruption. In other words: there is plenty of room at the faculty for ground-breaking research. We educate innovative engineers and have excellent labs and facilities that underline our strong international position. In total, more than 1000 employees and 4,000 students work and study in this innovative environment.\nClick\nhere\nto go to the website of the Faculty of Electrical Engineering, Mathematics and Computer Science.\nConditions of employment\nDoctoral candidates will be offered a 4-year period of employment in principle, but in the form of 2 employment contracts. An initial 1,5 year contract with an official go/no go progress assessment within 15 months. Followed by an additional contract for the remaining 2,5 years assuming everything goes well and performance requirements are met.\nSalary and benefits are in accordance with the Collective Labour Agreement for Dutch Universities, increasing from €3204 - €4051 gross per month, from the first year to the fourth year based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%.\nAs a PhD candidate you will be enrolled in the TU Delft Graduate School. The TU Delft Graduate School provides an inspiring research environment with an excellent team of supervisors, academic staff and a mentor. The Doctoral Education Programme is aimed at developing your transferable, discipline-related and research skills.\nThe TU Delft offers a customisable compensation package, discounts on health insurance, and a monthly work costs contribution. Flexible work schedules can be arranged.\nWill you need to relocate to the Netherlands for this job? TU Delft is committed to make your move as smooth as possible! The HR unit,\nComing to Delft Service\n, offers information on their website to help you prepare your relocation. In addition, Coming to Delft Service organises events to help you settle in the Netherlands, and expand your (social) network in Delft. A\nDual Career Programme\nis available, to support your accompanying partner with their job search in the Netherlands.\nAdditional information\nFor concrete scientific inquiries regarding this vacancy, please contact Dr. A. Geyer via email: a.geyer@tudelft.nl. Please add [PhDGeyer2027] to the subject line.\nBefore inquiring, make sure to visit my website for more information about my research activities: https://annageyer.wordpress.com\nApplication procedure\nAn application should contain:\nA motivation letter explaining the candidates' scientific interests and how they connect to the topic of the project.\nA recent CV.\nCopies of academic transcripts for bachelor's and master's programmes that the candidate attended.\nThe candidates bachelor's and master's theses (if available online, a link is sufficient).\nIf applicable, a publication list.\nAre you interested in this vacancy? Please apply no later than\n15 January 2027\nvia the application button.\nYou can address your application to Dr. A. Geyer. You will be contacted by Dr. Geyer for an online interview if you are among the leading candidates, in which case more specific information will be provided.\nDoing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the\nGraduate Schools Admission Requirements\n.\nPlease note:\nTo protect your personal data, we only accept applications submitted via the ‘Apply’ button advertised under the vacancies on our website. Applications and additional information sent by email or through other channels, including unsolicited applications, will not be considered or responded to. This also applies to open applications.\nAs part of knowledge security, TU Delft conducts a risk assessment during the recruitment of personnel. We do this, among other things, to prevent the unwanted transfer of sensitive knowledge and technology. The assessment is based on information provided by the candidates themselves, such as their motivation letter and CV, and takes place at the final stages of the selection process. When the outcome of the assessment is negative, the candidate will be informed. The processing of personal data in the context of the risk assessment is carried out on the legal basis of the GDPR: performing a public task in the public interest. You can find more information about this assessment on our website about\nknowledge security.\nPlease do not contact us for unsolicited services."
+    "description_text": "Explore the mathematics of water waves: join TU Delft as a PhD candidate and investigate nonlinear wave phenomena through analysis of PDEs.\nJob description\nThe Delft Institute for Applied Mathematics (DIAM) at Delft University of Technology (TU Delft) invites applications for a full-time PhD position in the field of analysis of partial differential equations (PDEs). The PhD candidate will be supervised by Dr. Anna Geyer.\nThe research will focus on the analysis of PDEs in the context of water waves and nonlinear dispersive equations. The project aims to advance the mathematical understanding of complex wave phenomena, drawing on techniques from PDE methods, functional analysis, dynamical systems, modelling and asymptotic analysis. Potential topics include stability theory for nonlinear PDEs, the existence and stability of solutions with non-smooth profiles, instability and wave breaking.\nFor more insights into the research, please visit A. Geyer’s webpage https://annageyer.wordpress.com\nThroughout the PhD, the candidate will receive support in developing new mathematical skills and deepening and broadening their expertise. The candidate will have the opportunity to connect with an international research network through active participation in conferences and research visits, for which a travel budget is available.\nThe appointment is for a duration of 48 months, starting between spring and fall of 2027\nThe position offers the opportunity to gain teaching experience through a light teaching load. The working language will be English. If desired by the candidate, there is the possiblity to take Dutch language courses offered by the Language Center for Languages and Academic Skills of TU Delft, see https://www.tudelft.nl/en/tpm/itav/education/dutch-courses/courses.\nJob requirements\nYou hold a master’s degree in mathematics (or expect to do soon).\nYou have a strong foundation in the mathematical analysis of partial differential equations and functional analysis, developed through relevant coursework, and are curious to dive deeper.\nYou are enthusiastic about tackling challenging mathematical research questions.\nYou find delight in working through complex mathematical problems.\nYou communicate fluently in English, both in writing and in conversation.\nFurthermore we value:\nYour capacity to plan and organise your work.\nYour readiness to develop independent ideas and take ownership of your research.\nA collaborative spirit.\nYour ability to communicate your ideas clearly and your eagerness to improve your presentation skills.\nTU Delft (Delft University of Technology)\nDelft University of Technology is built on strong foundations. As creators of the world-famous Dutch waterworks and pioneers in biotech, TU Delft is a top international university combining science, engineering and design. It delivers world class results in education, research and innovation to address challenges in the areas of energy, climate, mobility, health and digital society. For generations, our engineers have proven to be entrepreneurial problem-solvers, both in business and in a social context.\nAt TU Delft we embrace diversity as one of our core\nvalues\nand we actively\nengage\nto be a university where you feel at home and can flourish. We value different perspectives and qualities. We believe this makes our work more innovative, the TU Delft community more vibrant and the world more just. Together, we imagine, invent and create solutions using technology to have a positive impact on a global scale. That is why we invite you to apply. Your application will receive fair consideration.\nChallenge. Change. Impact!\nFaculty of Electrical Engineering, Mathematics and Computer Science\nThe Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS) brings together three scientific disciplines. Combined, they reinforce each other and are the driving force behind the technology we all use in our daily lives. Technology such as the electricity grid, which our faculty is helping to make completely sustainable and future-proof. At the same time, we are developing the chips and sensors of the future, whilst also setting the foundations for the software technologies to run on this new generation of equipment – which of course includes AI. Meanwhile we are pushing the limits of applied mathematics, for example mapping out disease processes using single cell data, and using mathematics to simulate gigantic ash plumes after a volcanic eruption. In other words: there is plenty of room at the faculty for ground-breaking research. We educate innovative engineers and have excellent labs and facilities that underline our strong international position. In total, more than 1000 employees and 4,000 students work and study in this innovative environment.\nClick\nhere\nto go to the website of the Faculty of Electrical Engineering, Mathematics and Computer Science.\nConditions of employment\nDoctoral candidates will be offered a 4-year period of employment in principle, but in the form of 2 employment contracts. An initial 1,5 year contract with an official go/no go progress assessment within 15 months. Followed by an additional contract for the remaining 2,5 years assuming everything goes well and performance requirements are met.\nSalary and benefits are in accordance with the Collective Labour Agreement for Dutch Universities, increasing from €3204 - €4051 gross per month, from the first year to the fourth year based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%.\nAs a PhD candidate you will be enrolled in the TU Delft Graduate School. The TU Delft Graduate School provides an inspiring research environment with an excellent team of supervisors, academic staff and a mentor. The Doctoral Education Programme is aimed at developing your transferable, discipline-related and research skills.\nThe TU Delft offers a customisable compensation package, discounts on health insurance, and a monthly work costs contribution. Flexible work schedules can be arranged.\nWill you need to relocate to the Netherlands for this job? TU Delft is committed to make your move as smooth as possible! The HR unit,\nComing to Delft Service\n, offers information on their website to help you prepare your relocation. In addition, Coming to Delft Service organises events to help you settle in the Netherlands, and expand your (social) network in Delft. A\nDual Career Programme\nis available, to support your accompanying partner with their job search in the Netherlands.\nAdditional information\nFor concrete scientific inquiries regarding this vacancy, please contact Dr. A. Geyer via email:\na.geyer@tudelft.nl\n. Please add [PhDGeyer2027] to the subject line.\nBefore inquiring, make sure to visit my website for more information about my research activities:\nhttps://annageyer.wordpress.com\nApplication procedure\nAn application should contain:\nA motivation letter explaining the candidates' scientific interests and how they connect to the topic of the project.\nA recent CV.\nCopies of academic transcripts for bachelor's and master's programmes that the candidate attended.\nThe candidates bachelor's and master's theses (if available online, a link is sufficient).\nIf applicable, a publication list.\nAre you interested in this vacancy? Please apply no later than\n15 January 2027\nvia the application button.\nYou can address your application to Dr. A. Geyer. You will be contacted by Dr. Geyer for an online interview if you are among the leading candidates, in which case more specific information will be provided.\nDoing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the\nGraduate Schools Admission Requirements\n.\nPlease note:\nTo protect your personal data, we only accept applications submitted via the ‘Apply’ button advertised under the vacancies on our website. Applications and additional information sent by email or through other channels, including unsolicited applications, will not be considered or responded to. This also applies to open applications.\nAs part of knowledge security, TU Delft conducts a risk assessment during the recruitment of personnel. We do this, among other things, to prevent the unwanted transfer of sensitive knowledge and technology. The assessment is based on information provided by the candidates themselves, such as their motivation letter and CV, and takes place at the final stages of the selection process. When the outcome of the assessment is negative, the candidate will be informed. The processing of personal data in the context of the risk assessment is carried out on the legal basis of the GDPR: performing a public task in the public interest. You can find more information about this assessment on our website about\nknowledge security.\nPlease do not contact us for unsolicited services."
   },
   "ai": {
-    "summary": "PhD position in mathematical analysis of partial differential equations (PDEs) applied to water waves and nonlinear dispersive phenomena at TU Delft's Delft Institute for Applied Mathematics. Candidates must hold a master's in mathematics with strong foundations in PDE analysis and functional analysis.",
+    "summary": "PhD position in analysis of partial differential equations (PDEs) at TU Delft, supervised by Dr. Anna Geyer. The research focuses on mathematical analysis of PDEs in water waves and nonlinear dispersive equations, including stability theory, non-smooth solutions, and wave breaking.",
     "fit_type": "poor-fit",
     "thematic_fit": {
       "score": 5,
-      "rationale": "No thematic overlap with human-centred XR, immersive systems, spatial cognition, learning, or collaboration. The position is fundamentally a pure mathematics research track focused on theoretical PDE analysis and water wave phenomena."
+      "rationale": "The researcher's domains are human-centred XR, collaborative immersive systems, spatial cognition, and learning. This position is pure mathematics—PDE analysis and functional analysis with no connection to human-computer interaction, immersive systems, or any applied domain involving human users."
     },
     "methodological_fit": {
-      "score": 8,
-      "rationale": "While the researcher has intermediate experimental design and quantitative research skills, the position demands pure mathematical analysis, functional analysis, and dynamical systems expertise. The researcher's methods are empirical and human-centred (user studies, task performance); this role requires theoretical mathematical development with no user research component."
+      "score": 0,
+      "rationale": "The position requires strong foundations in mathematical analysis, functional analysis, and PDE theory. The researcher has no background in pure mathematics, mathematical modelling, or formal analysis. The researcher's methodologies (user studies, experimental design, qualitative/quantitative research) are orthogonal to mathematical proof and asymptotic analysis. There is no meaningful methodological overlap."
     },
     "growth_value": {
-      "score": 2,
-      "rationale": "This position would not close any of the researcher's identified capability gaps. It offers no development in XR systems, collaborative interaction design, spatial learning evaluation, or user-centred research methods. It would represent a fundamental pivot away from the researcher's research identity."
+      "score": 0,
+      "rationale": "This PhD would develop expertise in pure mathematics and PDE analysis. This addresses no capability gap in the researcher's target identity and would not transfer to human-centred immersive research."
     },
     "strategic_value": {
-      "score": 25,
-      "rationale": "TU Delft is a priority-1 institution geographically, but the supervisor (Dr. Anna Geyer) works in pure mathematics, not HCI or immersive systems. The funding and research environment are stable but strategically misaligned with the researcher's target identity of human-centred XR research. This position would not advance the researcher toward their stated doctoral and career goals."
+      "score": 55,
+      "rationale": "TU Delft is in the Netherlands (priority region, adjacent to target). The institution is internationally strong and well-funded. However, the supervisor (Dr. Anna Geyer, applied mathematics) and research environment (Faculty of EEMCS, mathematics-focused) have zero alignment with HCI, immersive systems, or human-centred research. The 4-year PhD in pure mathematics represents a complete domain departure and would severely complicate future HCI research identity."
     },
     "required_skills": [
       "academic-writing"
@@ -139,24 +179,28 @@
     "preferred_skills": [],
     "skill_evidence": {},
     "matched_skills": [
-      "academic-writing",
-      "quantitative-research"
+      "academic-writing"
     ],
     "missing_skills": [
-      "statistics",
-      "mixed-effects-modelling"
+      "pde-analysis",
+      "functional-analysis",
+      "mathematical-modelling",
+      "asymptotic-analysis",
+      "dynamical-systems",
+      "stability-theory"
     ],
     "transferable_strengths": [],
     "eligibility_flags": [
-      "Requires master's degree in mathematics or equivalent; researcher holds MSc by Research in Multimedia/HCI with no documented mathematics foundation",
-      "Position explicitly requires 'strong foundation in mathematical analysis of partial differential equations and functional analysis'—no evidence of this in researcher's profile",
-      "Researcher's thesis is in XR and spatial cognition, not mathematics"
+      "Requires Master's degree in mathematics (or equivalent). Candidate holds MSc in Multimedia/Creative Multimedia, not mathematics.",
+      "Position requires 'strong foundation in mathematical analysis of PDEs and functional analysis, developed through relevant coursework.' Candidate has no demonstrated background in either.",
+      "English proficiency requirements align with candidate's capability."
     ],
     "risks": [
-      "Fundamental domain mismatch: pure mathematics vs. human-centred XR research",
-      "No evidence the researcher has the mathematical background (PDEs, functional analysis, dynamical systems) required for this role",
-      "Accepting this position would de-prioritize the researcher's core research identity and exclude them from the human-centred immersive systems trajectory they are building",
-      "Unlikely to be competitive without a strong mathematical background"
+      "Fundamental domain mismatch: Pure mathematics (PDE analysis) is excluded from HCI and immersive systems research. This position is a complete departure from the researcher's target identity.",
+      "Academic background mismatch: MSc in Creative Multimedia does not qualify as an equivalent to MSc in mathematics. Eligibility is highly uncertain.",
+      "Severe skill gap: No mathematical analysis background; would require 1–2 years of foundational mathematics study before PhD research could begin.",
+      "Career trajectory damage: 4-year PhD in pure mathematics would signal a complete research identity shift away from HCI, severely complicating future positioning as an HCI/XR researcher.",
+      "Reputational risk: Would be difficult to explain or justify to HCI hiring committees or collaborators in the future."
     ],
     "rejection_reasons": [],
     "future_group_value": null,
@@ -164,23 +208,23 @@
     "funding_assessment": null,
     "recommendation": null,
     "next_action": null,
-    "confidence": 0.95,
+    "confidence": 0.98,
     "model": "claude-haiku-4-5-20251001",
     "prompt_version": "fit_analysis_v1",
     "analysis_provider": "claude-haiku-4-5-20251001",
     "analysis_mode": "automated",
     "analysis_status": "provisional",
-    "analyzed_at": "2026-11-27T16:38:30.315674Z",
-    "analysis_input_hash": "44e5aa0395db4287bd231aa2d3ac1053ac8da502480a050fbbca4d089b3e1a59"
+    "analyzed_at": "2026-12-02T01:49:17.674860Z",
+    "analysis_input_hash": "a1dff748abb3f76c0fb0f9f54a77efa274983d7f6635ab3dc90e39ccc99656f9"
   },
   "derived": {
     "eligibility_gate": "uncertain",
     "eligibility_reasons": [
       "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
     ],
-    "fit_overall": 9,
-    "urgency": "low",
-    "days_to_deadline": 46,
+    "fit_overall": 10,
+    "urgency": "medium",
+    "days_to_deadline": 44,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

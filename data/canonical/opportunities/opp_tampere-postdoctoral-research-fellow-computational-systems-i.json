@@ -1,0 +1,181 @@
+{
+  "id": "opp_tampere-postdoctoral-research-fellow-computational-systems-i",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-02T01:35:02.545021Z",
+  "updated_at": "2026-12-02T01:49:50.988496Z",
+  "change_history": [
+    {
+      "ts": "2026-12-02T01:35:02.545202Z",
+      "actor": "collector:tampere",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-02T01:49:17.674135Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-02T01:49:50.988496Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)",
+    "org_id": "org_tampere_university",
+    "lab_org_id": null,
+    "source": "tampere",
+    "source_native_id": "3246",
+    "canonical_url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3246",
+    "apply_url": "https://tuni.rekrytointi.com/paikat/?o=A_A&jid=3246#login_form",
+    "evidence_ids": [
+      "tampere/3246"
+    ],
+    "retrieved_at": "2026-12-02T01:35:02.544770Z",
+    "raw_snapshot_hash": "3fcdfb9976560182e8395287505aaf1b9297c70727fa43ce91afa26b82e6c5f2",
+    "extracted_content_hash": "99c8a0229990d19a87194a5d8fcad65543923a2d3c8fe61f2ec3efd78cda9a20",
+    "deadline": "2026-12-22",
+    "deadline_note": "23:59 local time",
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": "2026-12-01",
+    "position_type": "postdoc",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Tampere, Finland",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Tampere University\nis a unique, boldly future‑oriented and evolving community, and one of Finland’s most multidisciplinary universities. At Tampere University, technology, health and society come together in a distinctive way. Our research groups and projects carry out interdisciplinary and cross-sectoral research that transcends organisational boundaries. Our community is international, with members from more than 80 countries. Read more at\nTampere University (TAU) | Tampere University\n.\nWe are looking for\na\nPostdoctoral Research Fellow specializing in Computational Systems Immunology and Multi-omics,\nto join our FHAIVE research group at the\nFaculty of Medicine and Health Technology\n(MET). The position is full-time and will be filled for a fixed-term period of two years. The workplace is located at Kauppi Campus, Tampere University.\nThe Faculty of Medicine and Health Technology (MET) brings together biomedical sciences, health technology and clinical research.\nThe Finnish Hub for Development and Validation of Integrated Approaches\n(FHAIVE), led by Professor Dario Greco, develops computational and experimental approaches for understanding biological responses to chemicals, drugs and other exposures. FHAIVE combines systems biology, toxicology, bioinformatics, artificial intelligence, multi-omics and human-relevant New Approach Methodologies (NAMs).\nJob description\nFHAIVE invites applications for a Postdoctoral Research Fellow to investigate how chemical and pharmacological exposures influence human health through immune, inflammatory and epigenetic mechanisms. The position combines computational systems immunology, molecular epidemiology and multi-omics analysis to connect exposure-associated molecular changes with cellular and health-relevant outcomes.\nThe research will integrate cohort-level and epidemiological information with transcriptomic, epigenomic, genetic and single-cell data. Particular attention will be paid to inter-individual variability, including age-dependent immune and epigenetic variation, and to the mechanistic interpretation of exposure-associated molecular signatures. The broader framework combines pathway, network and Adverse Outcome Pathway-informed approaches with close interaction between computational and experimental research.\nYou will lead computational molecular biology and systems immunology analyses within interdisciplinary projects on chemical and drug responses. We are seeking a computational researcher with a strong conceptual foundation in molecular or cellular biology and the ability to formulate biologically meaningful questions from complex molecular and population-level data. This is a computational position and does not include routine wet-laboratory work.\nMain duties\nAnalyse and integrate molecular, cohort-level, epidemiological and exposure data to identify exposure-associated biological responses and health-relevant mechanisms.\nInvestigate immune variability, immunomodulation, inflammatory responses and immune-mediated mechanisms associated with chemical or pharmacological exposures.\nDesign and conduct reproducible analyses of transcriptomic and epigenomic data, including bulk or single-cell RNA-seq, DNA methylation arrays, RRBS, WGBS, ATAC-seq, ChIP-seq or related regulatory-genomics assays.\nConduct or contribute to EWAS, GWAS, longitudinal cohort or other population-scale analyses, where relevant to the project.\nIntegrate multiple omics layers and connect molecular signatures with cell states, pathways, phenotypes, exposures and clinical outcomes.\nUse pathway-, network-, causal- and Adverse Outcome Pathway-informed frameworks to identify mechanistically interpretable relationships between molecular events and higher-level outcomes.\nCollaborate with AI/ML researchers, toxicologists, epidemiologists, clinicians and in vitro experimentalists to connect computational findings with biological hypotheses and experimental validation.\nPublish research in high-quality peer-reviewed venues, present results internationally and contribute to research proposals.\nContribute to supervision and mentoring of doctoral researchers, master’s students and junior researchers.\nUndertake a limited amount of teaching or other academic duties related to the candidate’s expertise, as agreed.\nRequirements\nAn applicable doctoral degree in computational biology, bioinformatics, molecular biology, systems biology, immunology, molecular epidemiology, biostatistics, genetics or another relevant field. The degree must be completed before the employment begins.\nDemonstrated ability to conduct independent scholarly research and evidence of substantial personal contributions to research outputs.\nStrong computational expertise in the analysis of molecular or population-level biological data, supported by advanced skills in R, Python or comparable languages.\nDemonstrated expertise in at least two of the following: systems immunology, transcriptomics, epigenomics, single-cell analysis, EWAS, GWAS, multi-omics integration or longitudinal cohort analysis.\nA strong conceptual understanding of molecular or cellular biology, with the ability to formulate and evaluate biologically meaningful hypotheses.\nExperience with reproducible analysis workflows, statistical modelling, quality control and interpretation of high-dimensional biological data.\nA peer-reviewed publication record appropriate to the applicant’s career stage and relevant to the position.\nTeaching, supervision and mentoring skills required to successfully perform the duties, or evidence of the ability to develop these skills.\nExcellent written and spoken English and the collaboration and interaction skills required for interdisciplinary research.\nWe value\nStrong expertise in transcriptomic and DNA methylation analysis, including integration across these modalities.\nExperience with bulk and single-cell RNA-seq, DNA methylation arrays, RRBS, WGBS, ATAC-seq, ChIP-seq or related assays. Expertise in every modality is not expected.\nExperience analysing ageing-related immune or epigenetic variability, longitudinal data or other sources of inter-individual heterogeneity.\nExperience with immune-mediated, inflammatory, toxicological, pharmacological or exposure-related research questions.\nExperience with network-based, causal or mechanistic interpretation of multi-omics data.\nExperience linking molecular evidence to mechanistic frameworks such as causal networks, key-event relationships or Adverse Outcome Pathways.\nExperience working with clinically annotated cohorts, controlled-access human data, harmonised metadata or international consortia.\nEvidence of effective interdisciplinary collaboration with experimental, clinical, epidemiological or computational researchers.\nTampere University is a unique, multidisciplinary, and boldly forward-looking community. Our values are openness, diversity, responsibility, courage, critical thinking, and learner-centredness. We hope that you can embrace these values and promote them in your work.\nWe offer\nThe full-time position will be filled for a fixed-term period of two years. The estimated starting date is in March 2027, or as mutually agreed upon both parties. A trial period of six months applies to all our new employees. The workplace is at the Kauppi Campus of Tampere University in Tampere, Finland. Hybrid work may be possible in accordance with University practices and the needs of the project.\nThe salary will be based on both the job requirements and the employee's personal performance in accordance with\nthe Finnish University Salary System\n. The position of a Postdoctoral Researcher is placed on the job demands levels 5-6 (teaching and research staff). A typical starting salary of Postdoctoral Researcher is around 4000-4200 EUR/month.\nWe offer:\nA scientifically ambitious and highly interdisciplinary research environment at the interface of computational biology, artificial intelligence, toxicology, systems immunology and human health.\nAccess to multimodal molecular, cellular, clinical and exposure-related datasets, together with close collaboration with experimental, clinical and computational partners.\nOpportunities to develop an independent research profile, supervise junior researchers, contribute to international collaborations and participate in competitive research proposals.\nA supportive international working community, high-quality research infrastructure, occupational health services, flexible working arrangements and employee benefits for sports and cultural activities.\nProfessional development and career support within Tampere University and its international research networks.\nPlease read more about\nworking at Tampere University\n. You can also find more information about us and working and living Tampere by watching our video:\nTampere Higher Education Community - our academic playground\n.\nFinland is among the most stable, free and safe countries in the world, based on prominent ratings by various agencies. Tampere is the largest inland city of Finland, and the city is counted among the major academic hubs in the Nordic countries. Tampere region is the most rapidly growing urban area in Finland and home to a vibrant knowledge-intensive entrepreneurial community. The city is an industrial powerhouse that enjoys a rich cultural scene and a reputation as a centre of Finland’s information society. Tampere is also surrounded by vivid nature with forests and lakes, providing countless opportunities for easy-to-access outdoor adventures and refreshment throughout the year.\nRead more about Finland and Tampere:\nVisit Finland\nThis is Finland\nMinistry of Economic Affairs and Employment: Welcome to Finland\nWork in Tampere\nHow to apply\nPlease submit your application through our online recruitment system (link below). The closing date for applications is\nDecember 22nd,\n2026 (at 23.59 EET / UTC+2).\nApplications sent by email or received after the deadline cannot be considered.\nPlease write your application and all accompanying documentation in English and attach them in PDF format only.\nPlease attach only the following documents to your application:\nCurriculum vitae\n, preferably following the template recommended by the Finnish National Board on Research Integrity (\nTENK guidelines\n).\nComplete list of publications\n, clearly indicating first-author, co-first-author, corresponding-author and senior-author contributions.\nResearch and motivation statement, maximum three pages\n. Describe two or three of your most important scientific contributions and the computational and biological expertise most relevant to the position. Present your vision for how this expertise could advance the aims and overarching research narrative of the position. Propose one or more aligned project ideas through which you would contribute to the shared research programme while developing a distinctive and progressively independent research profile. Explain how the appointment would support this development.\nPDF copies of the Doctoral degree certificate and other relevant degree certificates\n. If original language is other than Finnish, Swedish or English, please provide an official translation in one of those languages.\nLinks up to three relevant research outputs\n, which may include publications, software, computational workflows, or datasets.\nNames and contact details of two referees\n. Reference letters should not be submitted unless requested separately.\nFor more information, please contact:\nFor scientific questions, please contact Professor Dario Greco, tel. +358 50 318 2106, dario.greco@tuni.fi\nWith questions related to the recruitment process, please contact: HR Specialist Lilli Sarasvirta, lilli.sarasvirta@tuni.fi or HR Specialist Safija Chabbi, safija.chabbi@tuni.fi\nSelection process\nApplications will be assessed based on the relevance and quality of the applicant’s research achievements, methodological expertise, demonstrated personal contribution to research outputs, fit with the scientific profile of the position, capacity for independent research, and ability to collaborate in an interdisciplinary and international environment. Shortlisted candidates may be invited to an interview and asked to give a research presentation.\nTampere University is committed to open, transparent and merit-based recruitment, equality and non-discrimination. We welcome applicants from diverse backgrounds and international research environments.\n***\nTampereen yliopisto ja Tampereen ammattikorkeakoulu muodostavat yhdessä Suomen toiseksi suurimman monitieteisen, innostavan ja vaikuttavan tutkimus- ja oppimisyhteisön. Korkeakouluyhteisömme osaamiskärjet ovat tekniikka, terveys ja yhteiskunta. Lue lisää:\nwww.tuni.fi\nTampereen yliopiston lääketieteen ja terveysteknologian tiedekunnan alla toimivassa\nFHAIVE\n-tutkimusryhmässä on haettavana tutkijatohtorin määräaikainen tehtävä laskennallisen systeemi-immunologian ja moniomiikkatutkimuksen alalla.\nLääketieteen ja terveysteknologian tiedekuntamme\non monialainen biolääketieteen tekniikan, bioteknologian, lääketieteen ja terveysteknologian tutkimuksen ja opetuksen korkeatasoinen yksikkö. Teemme kansainvälisesti merkittävää perus- ja soveltavaa tutkimusta.\nLue tarkemmat tiedot tehtävästä ja hakuohjeet yllä olevasta englanninkielisestä ilmoituksesta.\nJätäthän hakemuksesi yliopiston sähköisellä hakulomakkeella (linkki löytyy tämän ilmoituksen alta). Tehtävän hakuaika päättyy\n22.12.2026\nklo 23:59."
+  },
+  "ai": {
+    "summary": "Postdoctoral Research Fellow position in computational systems immunology and multi-omics analysis at Tampere University. The research integrates cohort-level, epidemiological, and multi-omics (transcriptomic, epigenomic, genetic, single-cell) data to investigate immune and inflammatory responses to chemical and pharmacological exposures.",
+    "fit_type": "poor-fit",
+    "thematic_fit": {
+      "score": 5,
+      "rationale": "The researcher's domains centre on human-centred XR, collaborative immersive systems, spatial cognition, and wayfinding—all human-computer interaction and spatial learning focused. This position is computational systems immunology and molecular epidemiology—biomedical research with no connection to immersive systems, HCI, or spatial understanding."
+    },
+    "methodological_fit": {
+      "score": 20,
+      "rationale": "The position requires advanced computational biology, multi-omics data integration, statistical modelling (EWAS, GWAS, longitudinal cohort analysis), network science, and strong R/Python programming. The researcher has beginner Python and intermediate statistics/experimental design skills but no demonstrated expertise in molecular biology, genomic data analysis, cohort studies, or causal inference frameworks. The researcher's methodological foundation (user studies, experimental design) does not transfer to molecular epidemiology."
+    },
+    "growth_value": {
+      "score": 10,
+      "rationale": "The researcher would develop advanced computational, statistical, and R/Python skills, which are transferable to any data-intensive research. However, the focus (immunology, molecular epidemiology, drug response) addresses none of the researcher's target capability gaps (spatial-cognitive evaluation, multiplayer interaction design, immersive learning mechanisms). Growth occurs in an unrelated domain."
+    },
+    "strategic_value": {
+      "score": 65,
+      "rationale": "Tampere University is in Finland (priority region) and FHAIVE is internationally strong with secure EU funding. However, the supervisor (Dario Greco, systems immunology/toxicology) and research environment are entirely biomedical and computational biology focused. There is zero alignment with HCI, immersive systems, or human-centred research. The 2-year postdoc delays return to target research by 2 years."
+    },
+    "required_skills": [
+      "python",
+      "r",
+      "statistics"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "python",
+      "statistics"
+    ],
+    "missing_skills": [
+      "transcriptomics-analysis",
+      "epigenomics-analysis",
+      "single-cell-rna-seq",
+      "gwas-ewas",
+      "systems-immunology",
+      "molecular-epidemiology",
+      "network-science",
+      "causal-inference",
+      "reproducible-workflows"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "Requires doctoral degree completed before employment begins. Candidate holds MSc by Research (thesis stage)—not yet eligible unless thesis completed before March 2027.",
+      "Position targets researchers with PhD in computational biology, bioinformatics, molecular biology, systems biology, immunology, molecular epidemiology, or biostatistics. Candidate's PhD (if pursued) would be in HCI/XR, not computational/molecular biology."
+    ],
+    "risks": [
+      "Fundamental domain mismatch: Systems immunology and molecular epidemiology are excluded from the researcher's target directions and lie outside HCI entirely.",
+      "Ineligibility: Candidate does not hold a doctoral degree; position requires completed PhD before employment.",
+      "Severe skill gap in molecular biology, genomic analysis, and statistical inference (GWAS, EWAS, causal models)—would require 1–2 years of training.",
+      "Reputational/trajectory risk: Taking a second consecutive biomedical postdoc signals research identity shift away from HCI, complicating future HCI academic positioning.",
+      "Opportunity cost: 2 years in computational immunology delays entry into HCI/XR research networks and collaborative opportunities with target supervisors and groups."
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.92,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-12-02T01:49:17.673800Z",
+    "analysis_input_hash": "8ea088eae2c2e0bc137bc33d385d193dd167da610ebec4c9bc8df757f15379b7"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 20,
+    "urgency": "high",
+    "days_to_deadline": 20,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

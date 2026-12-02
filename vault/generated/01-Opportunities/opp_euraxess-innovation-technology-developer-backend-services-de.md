@@ -24,7 +24,7 @@ needs_review: false
 
 ## Eligibility
 
-Gate: **fail** (days to deadline: -131)
+Gate: **fail** (days to deadline: -133)
 
 - application deadline has passed
 

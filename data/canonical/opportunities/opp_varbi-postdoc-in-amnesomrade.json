@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-10T14:42:01.891247Z",
-  "updated_at": "2026-11-30T18:56:24.489554Z",
+  "updated_at": "2026-12-02T01:49:51.417141Z",
   "change_history": [
     {
       "ts": "2026-11-10T14:42:01.891404Z",
@@ -240,6 +240,15 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-02T01:49:51.417141Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -359,8 +368,8 @@
       "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
     ],
     "fit_overall": 57,
-    "urgency": "high",
-    "days_to_deadline": 9,
+    "urgency": "urgent",
+    "days_to_deadline": 7,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

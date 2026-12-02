@@ -5,10 +5,10 @@ title: "PhD Position in AI for Software Reuse and Agentic Development"
 organisation: "TU Delft"
 deadline: 2026-12-01
 status: open
-eligibility_gate: uncertain
+eligibility_gate: fail
 fit_overall: 19
-urgency: urgent
-needs_review: true
+urgency: none
+needs_review: false
 ---
 
 # PhD Position in AI for Software Reuse and Agentic Development
@@ -24,9 +24,9 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 1)
+Gate: **fail** (days to deadline: -1)
 
-- whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
+- application deadline has passed
 
 ## Description
 
