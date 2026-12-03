@@ -1,0 +1,180 @@
+{
+  "id": "opp_tudelft-phd-position-multi-fidelity-trajectory-optimization",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-03T06:36:24.205943Z",
+  "updated_at": "2026-12-03T06:56:03.280523Z",
+  "change_history": [
+    {
+      "ts": "2026-12-03T06:36:24.206108Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-03T06:53:17.012573Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-03T06:56:03.280523Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "PhD Position Multi-Fidelity Trajectory Optimization for Drone Ship Landing in Rough Seas",
+    "org_id": "org_tu_delft",
+    "lab_org_id": "org_tudelft_faculty-of-aerospace-engineering",
+    "source": "tudelft",
+    "source_native_id": "1379068157",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Multi-Fidelity-Trajectory-Optimization-for-Drone-Ship-Landing-in-Rough-Seas-2628-CD/1379068157/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Multi-Fidelity-Trajectory-Optimization-for-Drone-Ship-Landing-in-Rough-Seas-2628-CD/1379068157/",
+    "evidence_ids": [
+      "tudelft/1379068157"
+    ],
+    "retrieved_at": "2026-12-03T06:36:24.205692Z",
+    "raw_snapshot_hash": "c7123863a8d996374e38a3fa74af6a2a1fc5cf5a01a1f0fcb79f9d401df6ab94",
+    "extracted_content_hash": "c0ba5d75e398648ed5c662293492cb91002178f7fce706d32b20e769139f4ce8",
+    "deadline": "2027-01-15",
+    "deadline_note": null,
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": null,
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": "€3204 - €4051 per month (stated range)",
+    "duration_text": null,
+    "location": "Delft, Netherlands",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Join TU Delft's Control and Simulation Group at the Faculty of Aerospace Engineering as a PhD candidate and develop Ship-UAS Operational Limits (SUOLs) based on multi-fidelity trajectory optimization for landing safely on moving ship decks, even in rough seas.\nJob description\nLanding an Unmanned Aerial System (UAS) or so-called drone on the deck of a maritime ship is one of the most demanding phases of drone operations. The ship deck motions, the turbulent and gusty airflow around the ship in high sea states, and the small landing area makes the problem difficult for prediction. The UAV trajectory optimization during landing becomes therefore a complex problem with a vulnerable balance between optimality and solvability. Widely optimization criteria do not hold up to the challenging rough sea environment.\nThis PhD project aims to establish optimized Ship-UAV Operational Limits (SUOLs) envelopes in extreme weather/sea conditions through the development of robust trajectory optimization methodologies mapping the UAV-ship dynamics to the various optimization constraints. The central research challenge is to develop Ship-UAV Operational Limits (SUOLs) which are robust enough to be used for UAS landing controllers for the critical final phase of approach and landing. Such limits will contain different rejection criteria which are important when deciding to perform or not the landing. You will develop not only practical SUOLs for some predefined drones to be used in maritime operations but you will also test these SUOLs against uncertainty. In this sense, statistic tools will need to be applied on the proposed SUOLs. The research will be developed and validated on real flying drones designed for maritime operations. Methods will progress from simulation to practical use tools for real flight tests, including trials at sea.\nThe position is part of the INTEGRUM project, carried out at TUD in collaboration with various stakeholders working on ship-based drone operations. The work will be carried out in the Control and Simulation Group of the Department of Control and Operations at TU Delft's Faculty of Aerospace Engineering.\nJob requirements\nWe are looking for a candidate with a strong scientific background and a drive to make autonomous drones fly in challenging real-world conditions.\nThe following qualifications are required:\nA master's degree in mechanical engineering, aerospace engineering, robotics, computer science, physics, control engineering, or another relevant discipline.\nA strong background in at least one of the following areas: mathematical modelling of aerospace vehicles, simulation, optimization techniques, control theory, uncertainty quantification (UQ).\nThe ability and motivation to conduct independent scientific research, develop novel methods and publish scientific results.\nA willingness to implement and test your research in real scenarios on sea.\nGood communication skills and the ability to collaborate effectively in an international, multidisciplinary research team and with external project partners.\nVery good/Excellent written and spoken English. Speaking Dutch can be an advantage for interacting with the stakeholders.\nThe following are beneficial but not required:\nA strong background in more than one, and preferably all three, of the areas above: mathematical modelling, optimization, UQ.\nStrong programming skills, for example in Matlab, Python or C/C++.\nExperience with optimization algorithms and UQ.\nFamiliarity with rotary wings.\nTU Delft (Delft University of Technology)\nWorking at TU Delft means contributing to solutions that really make a difference.\nFor over 180 years, we have been training engineers who make an impact worldwide in companies, government bodies, or as entrepreneurs. Our alumni turn knowledge into concrete solutions for the challenges of today and tomorrow. These challenges are changing rapidly. That is why we focus on themes such as energy, climate, digitalisation, artificial intelligence (AI), and smart mobility every day. Our education and research are directly aligned with what society needs now and in the future.\nAt TU Delft, our people make the difference. With their knowledge and curiosity, our staff provide a high-quality education and conduct pioneering research that extends beyond the campus. You will have the opportunity to take the initiative, work with others, and grow as a professional. Working at TU Delft means join an international community of professionals and students. Together, we create knowledge, innovations, and solutions that help move the world forward.\nFaculty Aerospace Engineering\nThe Faculty of Aerospace Engineering at Delft University of Technology is a leading international community where innovation in aerospace meets global challenges. Our support and scientific staff, including PhD candidates, postdocs, and students, largely work together on three main themes: the energy transition, sustainable aerospace, and safety and security, with the aim of tackling climate change and contributing to the independence and security of Europe.\nWhen you join us, you become part of a diverse, collaborative, and forward-thinking environment where your ideas and perspectives are valued. Our work extends beyond the lab—into field labs, innovation hubs, and partnerships with other faculties, research institutes, governments, and industry, both locally and globally.\nWe are committed to fostering an inclusive and welcoming workplace, assisted by an\nactive Diversity & Inclusion team\n. This includes tangible support such as funding for extra personnel for family and caregiving responsibilities, mentoring programmes, and initiatives that promote cultural exchange and integration.\nYou don’t just join our faculty — you join a community where you can thrive, grow, and help shape the future of aerospace.\nClick\nhere\nto go to the website of the Faculty of Aerospace Engineering.\nConditions of employment\nDoctoral candidates will be offered a 4-year period of employment in principle, but in the form of 2 employment contracts. An initial 1,5 year contract with an official go/no go progress assessment within 15 months. Followed by an additional contract for the remaining 2,5 years assuming everything goes well and performance requirements are met.\nSalary and benefits are in accordance with the Collective Labour Agreement for Dutch Universities, increasing from €3204 - €4051 gross per month, from the first year to the fourth year based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%.\nAs a PhD candidate you will be enrolled in the TU Delft Graduate School. The TU Delft Graduate School provides an inspiring research environment with an excellent team of supervisors, academic staff and a mentor. The Doctoral Education Programme is aimed at developing your transferable, discipline-related and research skills.\nThe TU Delft offers a customisable compensation package, discounts on health insurance, and a monthly work costs contribution. Flexible work schedules can be arranged.\nWill you need to relocate to the Netherlands for this job? TU Delft is committed to make your move as smooth as possible! The HR unit,\nComing to Delft Service\n, offers information on their website to help you prepare your relocation. In addition, Coming to Delft Service organises events to help you settle in the Netherlands, and expand your (social) network in Delft. A\nDual Career Programme\nis available, to support your accompanying partner with their job search in the Netherlands.\nAdditional information\nIf you would like more information about this vacancy or the selection procedure, please contact Prof.dr. Marilena Pavel, via\nm.d.pavel@tudelft.nl\nor Alessandro Bombelli via\nA.Bombelli@tudelft.nl\n.\nApplication procedure\nAre you interested in this vacancy? Please apply no later than\n15 January 2027\nvia the application button and upload the following documents:\nCV.\nMotivational letter.\nAcademic transcripts (BSc and MSc).\nYou can address your application to Prof.dr. Marilena Pavel.\nPreferred starting date: February – March 2027.\nDoing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the\nGraduate Schools Admission Requirements.\nPlease note:\nTo protect your personal data, we only accept applications submitted via the ‘Apply’ button advertised under the vacancies on our website. Applications and additional information sent by email or through other channels, including unsolicited applications, will not be considered or responded to. This also applies to open applications.\nAs part of knowledge security, TU Delft conducts a risk assessment during the recruitment of personnel. We do this, among other things, to prevent the unwanted transfer of sensitive knowledge and technology. The assessment is based on information provided by the candidates themselves, such as their motivation letter and CV, and takes place at the final stages of the selection process. When the outcome of the assessment is negative, the candidate will be informed. The processing of personal data in the context of the risk assessment is carried out on the legal basis of the GDPR: performing a public task in the public interest. You can find more information about this assessment on our website about\nknowledge security.\nApplying for an exemption for specific research and educational areas is an obligatory part of the selection procedure for this vacancy. This exemption must be obtained from the Ministry of Education, Culture and Science (OCW) before an employment contract is agreed upon. Click\nhere\nfor more information.\nPlease do not contact us for unsolicited services."
+  },
+  "ai": {
+    "summary": "PhD position developing ship-UAV operational limits (SUOLs) through multi-fidelity trajectory optimization for drone landing on moving ship decks. Work combines mathematical modelling, optimization algorithms, control theory, and uncertainty quantification with real-world validation.",
+    "fit_type": "poor-fit",
+    "thematic_fit": {
+      "score": 5,
+      "rationale": "Position is aerospace control engineering, optimization, and robotics. While it involves autonomous systems, the focus is pure trajectory control and mathematical optimization, not human-centred interaction, learning, or spatial cognition. No thematic fit with researcher's domains."
+    },
+    "methodological_fit": {
+      "score": 20,
+      "rationale": "Both involve experimental validation and working with real-world constraints. However, researcher's methods centre on user studies, human factors, and real-world transfer of spatial learning. Position requires advanced optimization algorithms, control theory, uncertainty quantification, and mathematical modelling. Methodological distance is large."
+    },
+    "growth_value": {
+      "score": 10,
+      "rationale": "Position could build intermediate programming skills (Python/MATLAB) and familiarity with optimization, but these do not close gaps in statistical analysis (mixed-effects modelling, eye-tracking, physiological sensing) that align with researcher's target identity. Drift is away from human-centred research."
+    },
+    "strategic_value": {
+      "score": 30,
+      "rationale": "TU Delft Faculty of Aerospace Engineering is excellent; strong funding and industry collaboration (maritime drone operations). Netherlands is preferred geography. However, robotics/control group has no connection to HCI or immersive systems research. No pathway to target identity."
+    },
+    "required_skills": [
+      "python",
+      "experimental-design",
+      "statistics"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "python",
+      "experimental-design",
+      "statistics"
+    ],
+    "missing_skills": [
+      "control-theory",
+      "trajectory-optimization",
+      "uncertainty-quantification",
+      "mathematical-modelling",
+      "matlab",
+      "robotics-simulation"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "Position explicitly excludes pure CS/robotics/control backgrounds as primary fit; researcher's strength is HCI and design, not aerospace engineering",
+      "MSc requirement: position accepts mechanical/aerospace/robotics/CS; researcher's MSc is in multimedia, which does not appear on the acceptable list",
+      "Preferred start date February–March 2027; researcher's thesis is in-progress and completion timing is uncertain"
+    ],
+    "risks": [
+      "Position explicitly requires 'strong background in mathematical modelling of aerospace vehicles, simulation, or optimization'; researcher has none of these",
+      "Researcher has beginner Python and no MATLAB; position expects proficiency",
+      "No background in control theory or robotics; retraining would be 12+ months",
+      "Real-world validation involves sea trials; researcher has no maritime or UAV systems experience",
+      "Pure robotics/control work is not human-centred; moves away from target identity",
+      "MSc qualification may not meet explicit requirements (multimedia vs. engineering discipline)"
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.92,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-12-03T06:53:17.012328Z",
+    "analysis_input_hash": "cb41399ba8c18eb8c019495e613ae3db0ab4147d8f72a454e92f2cb44e62f253"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 15,
+    "urgency": "medium",
+    "days_to_deadline": 43,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

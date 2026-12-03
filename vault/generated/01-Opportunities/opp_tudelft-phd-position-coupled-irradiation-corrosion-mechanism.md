@@ -6,7 +6,7 @@ organisation: "TU Delft"
 deadline: 2027-01-15
 status: open
 eligibility_gate: uncertain
-fit_overall: 11
+fit_overall: 8
 urgency: medium
 needs_review: true
 ---
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 44)
+Gate: **uncertain** (days to deadline: 43)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -85,7 +85,7 @@ Applicants must meet TU Delft's English-language requirements for PhD candidates
 A knowledge-embargo exemption is mandatory for this position. The selected candidate is responsible for applying for and obtaining this exemption personally from the Dutch Ministry of Education, Culture and Science (OCW). The exemption must be obtained before the employment contract can be finalised. Applicants should take the application procedure and processing time into account. The selected candidate must also comply with TU Delft's applicable knowledge-security policies and procedures.
 Application procedure
 Are you interested in this vacancy? Please apply no later than
-15 January 2026
+15 January 2027
 via the application button and upload the following documents:
 CV
 Motivation letter.
@@ -106,27 +106,26 @@ Please do not contact us for unsolicited services
 
 _claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.98_
 
-PhD position in coupled irradiation-corrosion mechanisms in molten salts at TU Delft and DIFFER (Dutch Institute for Fundamental Energy Research). The research investigates how simultaneous irradiation and corrosion degrade materials in molten salt nuclear reactors through experimental testing, electrochemistry, and advanced materials characterization (SEM/EDS, EBSD, TEM, atom probe tomography).
+PhD position investigating coupled irradiation-corrosion mechanisms in molten salts for nuclear reactor materials. Work combines electrochemical measurements, ion irradiation, materials characterization (SEM/EDS, TEM), and mechanistic interpretation of degradation.
 
 | Dimension | Score |
 |---|---|
 | Thematic fit | 0 |
-| Methodological fit | 5 |
-| Growth value | 5 |
-| Strategic value | 55 |
-| **Overall** | **11** |
+| Methodological fit | 15 |
+| Growth value | 0 |
+| Strategic value | 20 |
+| **Overall** | **8** |
 
 **Fit type:** poor-fit
 
-**Missing skills:** materials-science, corrosion-science, radiation-damage, electrochemistry, sem-eds, ebsd, tem, atom-probe-tomography, metallurgy, nuclear-engineering
+**Missing skills:** materials-characterization, electrochemistry, radiation-physics, sem-eds, tem, ebsd, xrd
 
 **Risks:**
-- Fundamental domain mismatch: Materials science and nuclear engineering are excluded from HCI and immersive systems research. This position is a complete departure from the researcher's target identity.
-- Academic background mismatch: MSc in Creative Multimedia does not qualify for a materials science/engineering doctorate. Eligibility is extremely unlikely.
-- Severe skill gap: No materials science background; would require 1–2 years of foundational materials engineering study before independent research could begin.
-- Career trajectory damage: 4-year PhD in materials science/nuclear engineering would signal a complete research identity shift away from HCI, severely complicating future positioning as an HCI/XR researcher.
-- Bureaucratic barrier: Knowledge-embargo exemption adds complexity and uncertainty to recruitment process.
-- Reputational risk: Would be very difficult to explain or justify to HCI hiring committees or collaborators in the future.
+- Fundamental qualification gap: position explicitly requires MSc in materials science or nuclear engineering; researcher's multimedia background is not equivalent
+- Pure materials physics position with no human or social science element; directly violates researcher's excluded directions (pure ML/algorithm focus can be substituted with pure materials science focus)
+- Retraining cost is very high; would require 12+ months of foundational study before productive research
+- No publication record in materials science; limited credibility for peer review in this domain
+- Knowledge embargo exemption process adds uncertainty; unclear if researcher qualifies
 
 ---
 _Generated file — do not edit. Personal notes: create `vault/notes/opp_tudelft-phd-position-coupled-irradiation-corrosion-mechanism.md` and link [[opp_tudelft-phd-position-coupled-irradiation-corrosion-mechanism]]._

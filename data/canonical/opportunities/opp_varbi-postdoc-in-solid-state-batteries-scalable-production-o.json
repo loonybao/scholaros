@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-07-21T01:11:43.510310Z",
-  "updated_at": "2026-12-02T01:49:51.486381Z",
+  "updated_at": "2026-12-03T06:56:03.607297Z",
   "change_history": [
     {
       "ts": "2026-07-21T01:11:43.510310Z",
@@ -1101,6 +1101,14 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-03T06:56:03.607297Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -1204,7 +1212,7 @@
     ],
     "fit_overall": 2,
     "urgency": "none",
-    "days_to_deadline": -109,
+    "days_to_deadline": -110,
     "needs_review": false,
     "timing_assessment": "timing_unknown"
   },

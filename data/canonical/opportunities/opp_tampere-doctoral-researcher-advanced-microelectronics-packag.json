@@ -1,0 +1,178 @@
+{
+  "id": "opp_tampere-doctoral-researcher-advanced-microelectronics-packag",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-03T06:33:56.231322Z",
+  "updated_at": "2026-12-03T06:56:03.117683Z",
+  "change_history": [
+    {
+      "ts": "2026-12-03T06:33:56.231533Z",
+      "actor": "collector:tampere",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-03T06:53:17.010619Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-03T06:56:03.117683Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Doctoral Researcher (Advanced Microelectronics Packaging)",
+    "org_id": "org_tampere_university",
+    "lab_org_id": null,
+    "source": "tampere",
+    "source_native_id": "3245",
+    "canonical_url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3245",
+    "apply_url": "https://tuni.rekrytointi.com/paikat/?o=A_A&jid=3245#login_form",
+    "evidence_ids": [
+      "tampere/3245"
+    ],
+    "retrieved_at": "2026-12-03T06:33:56.231042Z",
+    "raw_snapshot_hash": "c6873657be3067699e4013c7fa8248feb56aea4cff696c45a290e8e3d8d0a233",
+    "extracted_content_hash": "51acf47e3504739e8f32e7e100658e5347031a43943961a12e7f64c04774d59e",
+    "deadline": "2027-01-18",
+    "deadline_note": "23:59 local time",
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": "2026-12-02",
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Tampere, Finland",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Tampere University\nis a unique, boldly future‑oriented and evolving community, and one of Finland’s most multidisciplinary universities. At Tampere University, technology, health and society come together in a distinctive way. Our research groups and projects carry out interdisciplinary and cross-sectoral research that transcends organisational boundaries. Our community is international, with members from more than 80 countries. Read more at\nTampere University (TAU) | Tampere University\n.\nTampere University invites applications for a\nDoctoral Researcher\nposition within the Advanced Microelectronics Packaging research group. This position focuses on the development, fabrication, and characterization of vertical-cavity surface-emitting lasers (VCSELs) and multi-mode / mode-locked lasers (MLLs) for emerging quantum computing (QC) applications. The primary goal is to develop low-energy optical links connecting qubits operating at cryogenic temperatures with control peripherals at room temperature, supporting the scalability of quantum computers. The role combines microfabrication, photonics, and packaging, offering excellent opportunities to interface with Finland's rapidly growing quantum and microelectronics industry.\nThe position is placed in the\nElectrical Engineering unit\nof the\nFaculty of Information Technology and Communication Sciences\n.\nResearch Scope\nTo scale up quantum computing processing power, high-density optical interconnects are emerging as a key technology. In this architecture, light sources capable of operating reliably at both cryogenic and room temperatures are essential.\nVCSELs\nare compact, power-efficient, and cost-effective lasers widely used in consumer electronics and short-haul data communication. Their characteristics make them strong candidates for optical signals operating in cryogenic environments.\nMulti-mode / Mode-locked lasers (MLLs)\noffer unique capabilities in generating ultrashort pulses and optical frequency combs, enabling multiplexing techniques (such as WDM) for high-capacity data transmission across cryogenic-to-room-temperature interfaces.\nResearch Infrastructure\nTampere University is one of Finland’s leading research institutions. Electronics and photonics represent key strength areas at TAU, supported by strong research units across Electrical Engineering, advanced cleanroom infrastructure, SiPFAB, and the Optoelectronics Research Centre (ORC). The university hosts a vibrant community spanning fundamental science, semiconductor manufacturing, packaging technologies, and commercial applications.\nTampere University offers state-of-the-art infrastructure for optoelectronics, semiconductor processing, and packaging. Research activities leverage extensive university facilities, including Class 100 and Class 1000 cleanrooms, advanced packaging facilities (such as SiPFAB), and specialized electrical and optical characterization setups.\nFor more information on research and facilities, visit:\nhttps://www.tuni.fi/\nSituated in one of Finland’s fastest-growing urban regions, Tampere stands as a prominent Nordic hub for academia, high-tech industry, and innovation. The city combines a strong industrial heritage and a thriving, knowledge-driven startup ecosystem with a lively cultural scene and an exceptionally high quality of life.\nJob Description\nThe position centers on the\ndevelopment, fabrication, and characterization of VCSELs and MLLs\nfor low-energy-per-bit optical links in superconducting quantum computing architectures.\nThe role involves device design using specialized software tools, hands-on microfabrication in cleanroom environments using standard semiconductor processing techniques, electrical and optical characterization at cryogenic temperatures, and presenting findings through scientific publications and conferences.\nKey Responsibilities:\nMicrofabrication & Packaging:\nExecute cleanroom processing, semiconductor device fabrication, and packaging for optoelectronic components.\nDevice Research:\nConduct research on optimizing VCSELs and MLLs for efficient operation in quantum computing architectures.\nCharacterization:\nPerform electrical and optical testing of fabricated devices using specialized measurement setups at room and cryogenic temperatures.\nPublishing & Dissemination:\nPrepare scientific manuscripts for peer-reviewed journals and present research results at international conferences, aiming towards a finished doctoral dissertation and degree.\nTeaching:\nParticipate in departmental teaching activities (approx. 5% of working time).\nRequirements\nEducation:\nA Master’s degree (completed by the start date, but by March 1st, 2027 at the latest) in electrical engineering, photonics, micro/nanotechnology, semiconductor physics, materials science, or a closely related field.\nTechnical Aptitude:\nStrong interest and motivation in experimental research combining cleanroom fabrication, device modeling, or optoelectronic characterization.\nTechnical Background:\nBasic hands-on experience or coursework in at least some of the following: CAD simulation, semiconductor processing, microfabrication, thin-film deposition, bonding/assembly, or electrical/optical testing.\nProgramming Skills:\nGood knowledge of MATLAB or Python for data processing or modeling.\nCommunication:\nFluency in written and spoken English, good communication skills, and the ability to work both independently and as part of a research team.\nThe successful candidate needs to apply for and be granted a study right for a doctoral degree in the doctoral programme of the discipline at Tampere University. Please visit the admissions webpage\nhttps://www.tuni.fi/en/study-with-us/programmes/doctoral-programmes\nfor more information on eligibility requirements.\nDesirable Expertise (Good to Have)\nNo single applicant is expected to cover all areas below, but a background in any of these is valued:\nCoursework or prior experience related to semiconductor laser diodes (VCSELs, MLLs).\nExperience with III–V device fabrication, processing, or testing.\nFamiliarity with simulation software (e.g., Harold, PICS3D, Lumerical, COMSOL, ADS, SILVACO).\nWe Offer\nA research position in a strategic and rapidly evolving technological field.\nAccess to world-class microfabrication, packaging, and characterization infrastructure (including cleanrooms and SiPFAB).\nA dynamic, collaborative environment within the field of Electrical Engineering and microelectronics.\nThe full-time position will be filled for a fixed-term period of two (2) years. The starting date will be as mutually agreed. A trial period of six (6) months applies to all our new employees.\nThe salary will be based on both the job requirements and the employee’s personal performance in accordance with\nthe Finnish University Salary System\n. According to the criteria applied to teaching and research staff, the position of Doctoral Researcher is placed on level 2–4 of the job requirements scale. The starting salary for a Doctoral Researcher is approximately 2,800 € / month, and it will increase during the studies based on the progress towards a completed doctoral degree. In addition, the position comes with extensive benefits such as occupational healthcare, excellent sports facilities, flexible working hours, and several restaurants and cafés on the campus with staff discounts.\nHow to Apply\nPlease, submit your application through our online recruitment system. The closing date for applications is January 18th, 2027 (23:59 EET / UTC +2). Please write your application and all the accompanying documentation in English and attach them in PDF format.\nPlease include\nonly\nthe following two documents in your application:\nCurriculum Vitae (CV):\nOutlining your educational background, technical skills, prior research experience, and any publications, preprints, open-source contributions, or relevant project outputs.\nMotivation and Research Statement (max. 2 pages, 12-point font):\nPlease clearly address:\nHow your academic background and technical skills align with the position.\nThe specific research questions or directions you are most interested in exploring, and why they are scientifically timely.\nYour initial thoughts on how to approach these research problems and how they connect to your core strengths.\nFor further details regarding the position or the research project, please contact:\nAssociate Professor Jukka Viheriälä,\njukka.viheriala@tuni.fi\nDoctoral Researcher Behzad Namvar,\nbehzad.namvar@tuni.fi\n------------------------------\nTampereen yliopisto on ainutlaatuinen, rohkeasti tulevaisuuteen katsova, kehittyvä yhteisö ja yksi Suomen monialaisimmista yliopistoista. Meillä tekniikka, terveys ja yhteiskunta kohtaavat toisensa ainutlaatuisella tavalla. Tutkimusryhmissämme ja -hankkeissamme tehdään monitieteistä ja -alaista tutkimusta yli organisaatiorajojen. Yhteisömme on kansainvälinen, meitä on jo yli 80 maasta. Lue lisää\nTampereen yliopisto (TAU) | Tampereen yliopisto\n.\nTampereen yliopistossa on haettavana väitöskirjatutkijan tehtävä (edistyneet mikroelektroniikan pakkausteknologiat).\nLue tarkemmat tiedot tehtävästä ja hakuohjeet yllä olevasta englanninkielisestä ilmoituksesta.\nJätäthän hakemuksesi yliopiston sähköisellä hakulomakkeella (linkki löytyy tämän ilmoituksen alta). Hakuaika tehtävään päättyy\n18.1.2027 klo 23:59\n."
+  },
+  "ai": {
+    "summary": "Doctoral researcher position in advanced microelectronics packaging, specifically developing vertical-cavity surface-emitting lasers (VCSELs) and mode-locked lasers for quantum computing applications. Core work involves microfabrication, device characterization at cryogenic temperatures, and photonics engineering.",
+    "fit_type": "poor-fit",
+    "thematic_fit": {
+      "score": 5,
+      "rationale": "Position is rooted in quantum computing hardware, photonics, and semiconductor device physics. Researcher's domain is human-centred XR, immersive learning, and spatial cognition. No thematic overlap."
+    },
+    "methodological_fit": {
+      "score": 10,
+      "rationale": "Position requires cleanroom microfabrication, device characterization, and experimental physics. Researcher has user-studies and experimental-design skills but no background in semiconductor physics, optical characterization, or hardware fabrication. Methodological distance is substantial."
+    },
+    "growth_value": {
+      "score": 5,
+      "rationale": "This position would not close capability gaps relevant to human-centred XR research. It would require starting from scratch in photonics and semiconductor engineering, moving the researcher away from their target identity."
+    },
+    "strategic_value": {
+      "score": 25,
+      "rationale": "Tampere University is a strong institution in Finland (researcher's preferred geography), but this group operates in quantum/photonics, not HCI or immersive systems. No pathway to target identity. Funding is likely stable but institutional fit is poor."
+    },
+    "required_skills": [
+      "python",
+      "experimental-design",
+      "statistics"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "python",
+      "experimental-design",
+      "statistics"
+    ],
+    "missing_skills": [
+      "semiconductor-fabrication",
+      "photonics",
+      "cryogenic-characterization",
+      "device-physics",
+      "cad-simulation"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "MSc by Research (in progress) must be completed by March 1, 2027; timing is tight",
+      "Requires formal doctoral programme admission at Tampere University; not guaranteed",
+      "Position emphasizes cleanroom hands-on work; no prior evidence in researcher's profile"
+    ],
+    "risks": [
+      "Fundamental domain mismatch (quantum photonics vs. human-centred XR); retraining would be extensive",
+      "No existing research network in photonics or quantum computing; limited peer connection",
+      "Research direction is orthogonal to stated excluded areas, but position is pure hardware engineering with no HCI component",
+      "5% teaching load suggests some mentoring opportunity, but insufficient to justify position choice"
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.95,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-12-03T06:53:17.010124Z",
+    "analysis_input_hash": "885cf10751d809f485ad8f4290c30ec8598330abc75531461e1e7519904ed7a7"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 10,
+    "urgency": "low",
+    "days_to_deadline": 46,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

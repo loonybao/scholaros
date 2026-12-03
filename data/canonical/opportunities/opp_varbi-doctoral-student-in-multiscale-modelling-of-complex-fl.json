@@ -1,0 +1,173 @@
+{
+  "id": "opp_varbi-doctoral-student-in-multiscale-modelling-of-complex-fl",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-03T06:44:39.967987Z",
+  "updated_at": "2026-12-03T06:56:03.500661Z",
+  "change_history": [
+    {
+      "ts": "2026-12-03T06:44:39.968159Z",
+      "actor": "collector:varbi",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-03T06:54:56.707405Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-03T06:56:03.500661Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Doctoral student in Multiscale Modelling of Complex Fluids",
+    "org_id": "org_kth",
+    "lab_org_id": null,
+    "source": "varbi",
+    "source_native_id": "kth-992388",
+    "canonical_url": "https://kth.varbi.com/en/what:job/jobID:992388/",
+    "apply_url": null,
+    "evidence_ids": [
+      "varbi/kth-992388"
+    ],
+    "retrieved_at": "2026-12-03T06:44:39.967722Z",
+    "raw_snapshot_hash": "091f3ad62adfd88418e05752d76dc08eab325a5134cfc4eb7a3c2eee1eb25860",
+    "extracted_content_hash": "799a49b8447c940933e6caa8b986ae88b02b99e4c34826f277b08c13f982fee0",
+    "deadline": "2027-01-27",
+    "deadline_note": null,
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": null,
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Stockholm, Sweden",
+    "language_requirements": [],
+    "nationality_restrictions_status": "ambiguous",
+    "nationality_restrictions_text": "Posting mentions: …y-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security…",
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Doctoral student in Multiscale Modelling of Complex Fluids\nApply for position\nKTH Royal Institute of Technology, School of Engineering Sciences\nProject description\nThird-cycle subject:\nEngineering Mechanics\nMany fluids contain suspended particles whose shapes, arrangements and interactions influence how the material flows. Particle-resolved simulations can capture these mechanisms in detail, but are often too computationally expensive for engineering-scale predictions. This project aims to determine which microscopic properties must be retained to predict macroscopic suspension behaviour, and when simpler descriptions are sufficient.\nThe doctoral student will investigate suspensions of particles with potentially complex geometries using statistical-mechanical and computational fluid mechanics approaches. The work will involve developing and extending numerical methods for particle-scale simulations to explore how particle shape, orientation, spatial organization and hydrodynamic interactions influence properties such as suspension stress and particle transport. The student will use coarse-graining and, where appropriate, data-driven methods to identify effective microstructural variables and develop reduced constitutive and evolution models. An important part of the research will be to evaluate the accuracy and limits of applicability of these models.\nThe project combines fundamental fluid mechanics, numerical modelling and scientific machine learning, with the long-term aim of making detailed microscopic physics useful in larger-scale flow simulations.\nThe PhD student will work in a research group within the successful research environment\nFLOW\nat the Department of Engineering Mechanics.\nSupervision:\nMarco Laudato is proposed to supervise the doctoral student. Decisions are made on admission.\nAdmission requirements\nTo be admitted to postgraduate education (Chapter 7, 39 § Swedish Higher Education Ordinance), the applicant must have basic eligibility in accordance with either of the following:\npassed a second cycle degree (for example a master's degree), or\ncompleted course requirements of at least 240 higher education credits, of which at least 60 second-cycle higher education credits, or\nacquired, in some other way within or outside the country, substantially equivalent knowledge.\nThe candidate must have sufficient knowledge of fluid mechanics, applied mathematics, physics, and numerical simulations.\nIn addition to the above, there is also a\nmandatory requirement for English equivalent to English B/6.\nSelection\nIn order to succeed as a doctoral student at KTH you need to be goal oriented and persevering in your work. During the selection process, candidates will be assessed upon their ability to:\nindependently pursue his or her work\ncollaborate with others,\nhave a professional approach,\nanalyze and work with complex issues,\ndemonstrate experience in scientific programming, numerical modelling, or computational methods is considered a merit.\nAfter the qualification requirements, great emphasis will be placed on personal skills.\nTarget degree: Doctoral degree\nInformation regarding admission and employment\nOnly those admitted to postgraduate education may be employed as a doctoral student. The total length of employment may not be longer than what corresponds to full-time doctoral education in four years' time. An employed doctoral student can, to a limited extent (maximum 20%), perform certain tasks within their role, e.g. training and administration. A new position as a doctoral student is for a maximum of one year, and then the employment may be renewed for a maximum of two years at a time. In the case of studies that are to be completed with a licentiate degree, the total period of employment may not be longer than what corresponds to full-time doctoral education for two years.\nAs a doctoral student, you are entitled to a workplace with\nmany employee benefits\nand monthly salary according to\nKTH’s Doctoral student salary agreement\n. Read more about\nDoctoral studies (PhD) | KTH | Sweden\n.\nUnion representatives\nContact information for\nunion representatives.\nDoctoral Student’s network (Students’ union on KTH Royal Institute of Technology)\nContact information for\nPhD chapter\n.\nTo apply for the position\nApply for the position and admission through KTH's recruitment system. It is the applicant’s responsibility to ensure that the application is complete in accordance with the instructions in the advertisement.\nApplications must include the following elements:\nCopies of diplomas and grades from previous university studies and certificates of fulfilled\nlanguage requirements (see above)\n. Translations into English or Swedish if the original document is not issued in one of these languages.Copies of originals must be\ncertified\n.\nCV including your relevant professional experience and knowledge.\nApplication letter with a brief description of why you want to pursue research studies, about what your academic interests are and how they relate to your previous studies and future goals. (Maximum 2 pages long)\nRepresentative publications or technical reports. For longer documents, please provide a summary (abstract) and a web link to the full text.\nApplications must be received at the last closing date at midnight, CET/CEST (Central European Time/Central European Summer Time).\nOther information\nFor\ninformation about processing of personal data\nin the recruitment process.\nIt may be the case that a position at KTH is classified as a security-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security clearance.\nWe firmly decline all contact with staffing and recruitment agencies and job ad salespersons.\nDisclaimer:\nIn case of discrepancy between the Swedish original and the English translation of the job announcement, the Swedish version takes precedence.\nJoin us at KTH\nKTH shapes the future through education, research and innovation. As a leading international technical university, we play an active role in advancing the transition towards a sustainable society. At KTH, you have the opportunity to grow and develop in a creative and dynamic environment, with good working conditions and attractive benefits. Equality, diversity and equal opportunities are essential to quality and form an integral part of KTH’s core values as a university and public authority.\nLearn more about our benefits and what it's like to work and grow at KTH\nType of employment\nTemporary position\nContract type\nFull time\nFirst day of employment\nAccording to agreement\nSalary\nMonthly salary according to KTH's doctoral student salary agreement\nNumber of positions\n1\nFull-time equivalent\n100%\nCity\nStockholm\nCounty\nStockholms län\nCountry\nSweden\nReference number\nPA-2026-3981\nContact\nMarco Laudato, Bitr. Lektor, laudato@kth.se\nOuti Tammisola,, Prof., outi@kth.s\nPublished\n03.Dec.2026\nLast application date\n27.Jan.2027\nApply for position\nShare links\nReturn to job vacancies"
+  },
+  "ai": {
+    "summary": "PhD position in multiscale modelling of complex fluids at KTH, combining particle-resolved simulations, computational fluid mechanics, coarse-graining, and data-driven methods to link microscopic suspension behaviour to macroscopic flow properties.",
+    "fit_type": "poor-fit",
+    "thematic_fit": {
+      "score": 5,
+      "rationale": "No thematic alignment. This is computational fluid mechanics and physics-based modelling. The researcher's expertise is human-centred immersive systems, spatial learning, and collaborative interaction design—applied social science and HCI, not physics or engineering. The superficial mention of 'data-driven methods' does not create thematic overlap."
+    },
+    "methodological_fit": {
+      "score": 8,
+      "rationale": "Minimal methodological fit. The position requires numerical methods, computational physics, particle-scale simulations, and scientific computing—domains the researcher has not developed. The researcher's methodological toolkit is design-science research (prototyping, user studies, learning outcome measurement). The 'data-driven methods' and 'scientific machine learning' mentioned in the posting refer to physics-informed approaches to constitutive modelling, not user-centred evaluation or interaction design."
+    },
+    "growth_value": {
+      "score": 8,
+      "rationale": "This position would not close gaps relevant to the researcher's target identity. Capability development in computational fluid mechanics, particle simulation, and coarse-graining has no bearing on spatial cognition research, immersive learning design, or human-centred XR. The researcher's stated excluded directions include GPU optimization and embedded systems; this position leans toward similar computational/physics foundations."
+    },
+    "strategic_value": {
+      "score": 20,
+      "rationale": "KTH is a strong Swedish institution (meets geography). The FLOW research environment is well-regarded. However, the intellectual community is engineering/physics, not HCI. Funding and institutional support are likely stable, but the position would not advance the researcher's stated career goals in human-centred immersive systems."
+    },
+    "required_skills": [
+      "python",
+      "cpp",
+      "statistics"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "python"
+    ],
+    "missing_skills": [
+      "cpp",
+      "statistics"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "Posting requires 'sufficient knowledge of fluid mechanics, applied mathematics, physics, and numerical simulations.' Researcher has no documented background in these areas.",
+      "Posting notes 'experience in scientific programming, numerical modelling, or computational methods is considered a merit'—researcher's programming is in game development (Unity/C#), not scientific computing.",
+      "Security clearance eligibility unclear."
+    ],
+    "risks": [
+      "Fundamental domain mismatch: computational fluid mechanics is a physics/engineering discipline, not HCI or human-centred research.",
+      "No skill transfer to spatial cognition, immersive learning, or collaborative systems.",
+      "Four-year PhD in a field orthogonal to stated career identity carries significant opportunity cost."
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.93,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-12-03T06:54:56.707130Z",
+    "analysis_input_hash": "dbed04fff63a83fade9e88f1de164a680fd514f7fcbea1041db728604c0bebfc"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "posting mentions possible nationality/export-control restrictions — verify which roles are affected",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 9,
+    "urgency": "low",
+    "days_to_deadline": 55,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

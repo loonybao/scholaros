@@ -1,0 +1,180 @@
+{
+  "id": "opp_tudelft-postdoc-diversity-in-musculoskeletal-modelling",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-03T06:36:02.595569Z",
+  "updated_at": "2026-12-03T06:56:03.357328Z",
+  "change_history": [
+    {
+      "ts": "2026-12-03T06:36:02.595731Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-03T06:53:17.013437Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-03T06:56:03.357328Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "PostDoc Diversity in Musculoskeletal Modelling",
+    "org_id": "org_tu_delft",
+    "lab_org_id": "org_tudelft_faculty-of-mechanical-engineering",
+    "source": "tudelft",
+    "source_native_id": "1379022657",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-in-Musculoskeletal-Modelling-2628-CD/1379022657/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-in-Musculoskeletal-Modelling-2628-CD/1379022657/",
+    "evidence_ids": [
+      "tudelft/1379022657"
+    ],
+    "retrieved_at": "2026-12-03T06:36:02.595372Z",
+    "raw_snapshot_hash": "79d2aa1d3c76cc63a71510a8e7e2c607b1d066701587ff0b2bcf022fe9a4b7d8",
+    "extracted_content_hash": "dcd8b0a9b62ae3bf4016fe9d808a18f44e0f50f3d99c7d22342be9a56cec88e8",
+    "deadline": "2027-01-11",
+    "deadline_note": null,
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": null,
+    "position_type": "postdoc",
+    "funding": null,
+    "salary_text": "€3706 - €5760 per month (stated range)",
+    "duration_text": null,
+    "location": "Delft, Netherlands",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Job description\nAbout the project\nMusculoskeletal disorders affect muscles, bones, joints and the tissues around them, and they are the leading cause of disability worldwide. Musculoskeletal models are powerful tools for prevention and for developing new treatments. However, current models do not capture human diversity in age, sex and ethnicity.\nOur ERC Starting Grant project, Diversity Outside In, aims to change this. We will develop a new methodology for generating musculoskeletal models that explicitly account for demographic differences. We will combine in-vivo measurements from large-scale human studies, cadaveric dissection to verify model parameters, and a novel morphometric scaling approach, with the aim of setting a new standard for modelling the musculoskeletal system. These next-generation models will let us study how diversity affects movement and musculoskeletal loading, and they will inform more equitable rehabilitation, prevention and performance programmes.\nYour role\nAs Postdoc, you will be the modelling expert in the project team. You will lead the development of subject-specific musculoskeletal models and help build an open-source database that brings diversity into musculoskeletal modelling. You will also co-supervise the PhD and MSc students in the team.\nWhat you will do:\nImplement geometric muscle parameters in personalised musculoskeletal models.\nImplement passive structures (e.g. ligaments, joint capsules) in the models.\nDevelop models that integrate lower-limb, upper-limb and back mechanics.\nHelp build an open-source database of subject-specific models of healthy individuals.\nHelp organise and manage a large-scale human participant study, including recruitment and logistics.\nCo-supervise PhD and MSc students.\nWork closely with an interdisciplinary team of experts in biomechanics, anatomy, medical imaging, clinical sciences and sports coaching.\nWho you are\nThis position suits a researcher who enjoys combining advanced measurement technologies with computational modelling, likes hands-on experimental work, and enjoys working with people, both participants and colleagues.\nWe are seeking an ambitious, PostDoc candidate who is excited to push the boundaries of musculoskeletal research. You are eager to combine experimental biomechanics and anatomy to create inclusive, next-generation musculoskeletal models that will shape the future of rehabilitation, prevention, and athletic performance.\nJob requirements\nWho we are looking for\nWe are looking for an ambitious postdoctoral researcher who is excited to push the boundaries of musculoskeletal research. You are eager to combine experimental biomechanics and anatomy to create inclusive, next-generation musculoskeletal models that will shape the future of rehabilitation, prevention and athletic performance.\nYou bring:\nA PhD in Biomechanical Engineering or a related discipline.\nExtensive experience in musculoskeletal modelling, ideally with OpenSim.\nSolid programming skills (e.g. Python, MATLAB) for data analysis and model development.\nThe ability to work independently while thriving in a collaborative, multidisciplinary team.\nAn interest in supervising and mentoring PhD and MSc students.\nExcellent written and spoken English.\nNice to have:\nExperience with human motion capture experiments.\nIf you enjoy hands-on research, working with people, and bridging experiments with cutting-edge computational methods, this Postdoc position is a unique opportunity to make an impact on inclusive musculoskeletal research.\nTU Delft (Delft University of Technology)\nWorking at TU Delft means contributing to solutions that really make a difference.\nFor over 180 years, we have been training engineers who make an impact worldwide in companies, government bodies, or as entrepreneurs. Our alumni turn knowledge into concrete solutions for the challenges of today and tomorrow. These challenges are changing rapidly. That is why we focus on themes such as energy, climate, digitalisation, artificial intelligence (AI), and smart mobility every day. Our education and research are directly aligned with what society needs now and in the future.\nAt TU Delft, our people make the difference. With their knowledge and curiosity, our staff provide a high-quality education and conduct pioneering research that extends beyond the campus. You will have the opportunity to take the initiative, work with others, and grow as a professional. Working at TU Delft means join an international community of professionals and students. Together, we create knowledge, innovations, and solutions that help move the world forward.\nFaculty Mechanical Engineering\nFrom chip to ship. From machine to human being. From idea to solution. Driven by a deep-rooted desire to understand our environment and discover its underlying mechanisms, research and education at the ME faculty focusses on fundamental understanding, design, production including application and product improvement, materials, processes and (mechanical) systems.\nME is a dynamic and innovative faculty with high-tech lab facilities and international reach. It’s a large faculty but also versatile, so we can often make unique connections by combining different disciplines. This is reflected in ME’s outstanding, state-of-the-art education, which trains students to become responsible and socially engaged engineers and scientists. We translate our knowledge and insights into solutions to societal issues, contributing to a sustainable society and to the development of prosperity and well-being. That is what unites us in pioneering research, inspiring education and (inter)national cooperation.\nClick\nhere\nto go to the website of the Faculty of Mechanical Engineering. Do you want to experience working at our faculty? These\nvideos\nwill introduce you to some of our researchers and their work.\nConditions of employment\nDuration of contract is 30 months. Temporary.\nA job of 36-40 hours per week.\nSalary and benefits are in accordance with the Collective Labour Agreement for Dutch Universities.\nAn excellent pension scheme via the ABP.\nThe possibility to compile an individual employment package every year.\nDiscount with health insurers on supplemental packages.\nFlexible working week.\nEvery year, 232 leave hours (at 38 hours). You can also sell or buy additional leave hours via the individual choice budget.\nPlenty of opportunities for education, training and courses.\nPartially paid parental leave\nAttention for working healthy and energetically with the vitality program.\nWill you need to relocate to the Netherlands for this job? TU Delft is committed to make your move as smooth as possible! The HR unit,\nComing to Delft Service\n, offers information on their website to help you prepare your relocation. In addition, Coming to Delft Service organises events to help you settle in the Netherlands, and expand your (social) network in Delft. A\nDual Career Programme\nis available, to support your accompanying partner with their job search in the Netherlands.  .\nAdditional information\nIf you would like more information about this vacancy or the selection procedure, please contact Eline van der Kruk, via\ne.vanderkruk@tudelft.nl\n.\nApplication procedure\nAre you interested in this vacancy? Please apply no later than\n11 January 2027\nvia the application button and upload the following documents:\nCV.\nMotivational letter.\nIf the applicants are selected for an interview, they will be asked to provide contact details of at least two referees with their consent (at least one academic).\nYou can address your application to Eline van der Kruk.\nPlease note:\nTo protect your personal data, we only accept applications submitted via the ‘Apply’ button advertised under the vacancies on our website. Applications and additional information sent by email or through other channels, including unsolicited applications, will not be considered or responded to. This also applies to open applications.\nAs part of knowledge security, TU Delft conducts a risk assessment during the recruitment of personnel. We do this, among other things, to prevent the unwanted transfer of sensitive knowledge and technology. The assessment is based on information provided by the candidates themselves, such as their motivation letter and CV, and takes place at the final stages of the selection process. When the outcome of the assessment is negative, the candidate will be informed. The processing of personal data in the context of the risk assessment is carried out on the legal basis of the GDPR: performing a public task in the public interest. You can find more information about this assessment on our website about\nknowledge security.\nPlease do not contact us for unsolicited services."
+  },
+  "ai": {
+    "summary": "Postdoc position leading development of subject-specific musculoskeletal models that account for demographic diversity (age, sex, ethnicity). Work combines in-vivo human measurement, cadaveric anatomy, computational modelling (OpenSim), and large-scale participant studies to create inclusive next-generation models.",
+    "fit_type": "poor-fit",
+    "thematic_fit": {
+      "score": 10,
+      "rationale": "Position combines human participant research with computational modelling, which superficially aligns with researcher's experimental and design methodology. However, the domain is biomechanics and clinical rehabilitation, not human-centred interaction or immersive systems. No thematic overlap in spatial cognition, learning, or XR."
+    },
+    "methodological_fit": {
+      "score": 35,
+      "rationale": "Significant methodological overlap: both involve human participant studies, experimental design, measurement, data analysis, and interdisciplinary collaboration. Researcher has user-studies and experimental-design skills. However, position requires computational biomechanics (OpenSim), advanced programming (Python/MATLAB), motion capture systems, and clinical domain knowledge. Researcher lacks these technical skills."
+    },
+    "growth_value": {
+      "score": 25,
+      "rationale": "Position could strengthen researcher's Python and MATLAB skills, motion capture understanding, and large-scale study coordination. However, these advances do not close critical gaps (mixed-effects modelling, physiological sensing, eye-tracking) in researcher's target identity. Growth is tangential to core trajectory."
+    },
+    "strategic_value": {
+      "score": 40,
+      "rationale": "TU Delft is world-class; ERC Starting Grant project is high-prestige and well-funded. Faculty of Mechanical Engineering is strong. Netherlands (preferred geography) location. However, biomechanics group operates in sports science/rehabilitation, not HCI or XR. No pathway to researcher's target institutions (Aalto, TU Delft for HCI) or research community."
+    },
+    "required_skills": [
+      "python",
+      "experimental-design",
+      "user-studies"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "python",
+      "experimental-design",
+      "user-studies"
+    ],
+    "missing_skills": [
+      "opensim",
+      "biomechanical-modelling",
+      "motion-capture",
+      "matlab",
+      "clinical-domain-knowledge",
+      "anatomical-understanding"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "Position requires PhD in Biomechanical Engineering or related discipline; researcher holds MSc by Research in Multimedia. PhD qualification is mandatory; researcher does not meet requirement.",
+      "Position is PostDoc; researcher would need to complete PhD first. Career stage mismatch.",
+      "OpenSim expertise is stated as 'ideally required'; researcher has none"
+    ],
+    "risks": [
+      "Career stage mismatch: position is PostDoc, researcher is MSc-level. Must complete PhD first (3–4 years).",
+      "PhD not in biomechanics: would require finding PhD position in closely related field; doubles career timeline",
+      "OpenSim and advanced biomechanical modelling require substantial retraining",
+      "Domain (sports medicine/rehabilitation) is orthogonal to target identity (human-centred immersive systems)",
+      "Supervision role is valuable but does not compensate for domain drift",
+      "If researcher completed PhD in HCI/XR, returning to biomechanics PostDoc would be a backward move"
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.88,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-12-03T06:53:17.013201Z",
+    "analysis_input_hash": "20fad4a59a4d5a5859a1a20dabcb9f9c6776f26bcb2dbe823bad22ff1c3a3353"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 26,
+    "urgency": "medium",
+    "days_to_deadline": 39,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}
