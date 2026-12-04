@@ -6,7 +6,7 @@ organisation: "TU Delft"
 deadline: 2027-01-31
 status: open
 eligibility_gate: uncertain
-fit_overall: 19
+fit_overall: 27
 urgency: low
 needs_review: true
 ---
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 59)
+Gate: **uncertain** (days to deadline: 58)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 - posting hints at a mobility/residence-history rule — verify the exact condition
@@ -45,22 +45,22 @@ Job requirements
 What you bring to the role
 You will have an MSc degree (or equivalent) in biomechanical, mechanical or biomedical engineering, human movement sciences or a related field, with research experience or an interest in musculoskeletal modelling, experimental biomechanics and working with diverse communities, and the flexibility to travel throughout Europe. The research will be conducted in English for which you need to demonstrate proficiency (in line with the TU Delft Graduate School requirements, e.g. IELTS or TOEFL). However, notions of Dutch will help you for social integration. Familiarity with the South African context and experience in working with local communities are an advantage.
 For this specific project, you will be expected to travel for a total of 12–18 months to South Africa, spread over several stays during the four years, for data collection and community engagement, and you may also need to travel for short research visits to other EDI-MSK partners. You will also need to travel for training weeks within Europe (one week at a time) and for international conferences. All travels will be covered by relevant risk assessments, and you will be supported to apply for visa where required.
-Within the role, you will be expected to
-• Developing skills to deliver world-class research focussing on inclusive musculoskeletal modelling for a global population;
-• Actively participating in all relevant project meetings and activities organised by the network;
-• Working both independently and also as part of a larger team of researchers, including interacting with and providing assistance to other researchers in the research group and the EDI-MSK network, and engaging in knowledge transfer activities where appropriate;
-• Contributing to joint discussions within the wider research group and network.
-• Developing initiative, creativity and judgement in applying appropriate approaches to research activities;
-• Ensuring good day-to-day progress of work, and maintaining accurate records;
-• Maintaining your own continuing professional development;
-• Passing progression requirements at various points during your studies and meeting all other School, Faculty and University requirements for PhD studies;
-• Writing up results for dissemination, attending and presenting at suitable conferences and undertaking other forms of communication including to the general public;
-• Adopting safe and inclusive working practices and adhering to the Health and Safety policies;
+Within the role, you will be expected to:
+Developing skills to deliver world-class research focussing on inclusive musculoskeletal modelling for a global population;
+Actively participating in all relevant project meetings and activities organised by the network;
+Working both independently and also as part of a larger team of researchers, including interacting with and providing assistance to other researchers in the research group and the EDI-MSK network, and engaging in knowledge transfer activities where appropriate;
+Contributing to joint discussions within the wider research group and network.
+Developing initiative, creativity and judgement in applying appropriate approaches to research activities;
+Ensuring good day-to-day progress of work, and maintaining accurate records;
+Maintaining your own continuing professional development;
+Passing progression requirements at various points during your studies and meeting all other School, Faculty and University requirements for PhD studies;
+Writing up results for dissemination, attending and presenting at suitable conferences and undertaking other forms of communication including to the general public;
+Adopting safe and inclusive working practices and adhering to the Health and Safety policies;
 These duties provide a framework for the role and should not be regarded as a definitive list. Other reasonable duties may be required consistent with the objectives of the post.
 Important eligibility rules for this position:
 There are no restrictions on the nationality, but:
-• Applicants must, at the time of recruitment, have not yet been awarded a doctorate degree.
-• At the time of recruitment, applicants must not have resided or carried out their main activity (i.e. work, studies, etc.) in the Netherlands for more than 12 months in the 3 years immediately prior to their recruitment under the EDI-MSK project. Compulsory national service and/or short stays such as holidays are not considered.
+Applicants must, at the time of recruitment, have not yet been awarded a doctorate degree.
+At the time of recruitment, applicants must not have resided or carried out their main activity (i.e. work, studies, etc.) in the Netherlands for more than 12 months in the 3 years immediately prior to their recruitment under the EDI-MSK project. Compulsory national service and/or short stays such as holidays are not considered.
 TU Delft (Delft University of Technology)
 Working at TU Delft means contributing to solutions that really make a difference.
 For over 180 years, we have been training engineers who make an impact worldwide in companies, government bodies, or as entrepreneurs. Our alumni turn knowledge into concrete solutions for the challenges of today and tomorrow. These challenges are changing rapidly. That is why we focus on themes such as energy, climate, digitalisation, artificial intelligence (AI), and smart mobility every day. Our education and research are directly aligned with what society needs now and in the future.
@@ -91,11 +91,11 @@ EDI-MSK WEBSITE
 . Applications are via the TU Delft vacancy portal only.
 Application procedure
 Are you interested in this vacancy? Please apply no later than
-31 January 2026
+31 January 2027
 via the application button and upload the following documents:
-CV
-Cover letter
-If the applicants are selected for an interview, they will be asked to provide contact details of two references (at least one academic)
+CV.
+Cover letter.
+If the applicants are selected for an interview, they will be asked to provide contact details of two references (at least one academic).
 You can address your application to Eline van der Kruk.
 Doing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the
 Graduate Schools Admission Requirements
@@ -108,28 +108,28 @@ Please do not contact us for unsolicited services.
 
 ## AI analysis
 
-_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.95_
+_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.82_
 
-PhD in musculoskeletal biomechanical modelling and experimental biomechanics, requiring in vivo data collection (body scanning, MRI, motion capture) in South Africa and Europe, with focus on population-specific model adaptation and sensitivity analysis. Part of a large interdisciplinary EU network (EDI-MSK) spanning 20 organisations across 10 countries.
+PhD position in the EDI-MSK network at TU Delft, evaluating whether musculoskeletal models need population-specific adaptations for global reliability. Role combines data collection in South Africa, subject-specific musculoskeletal modelling, sensitivity analysis, and community-engaged research.
 
 | Dimension | Score |
 |---|---|
-| Thematic fit | 5 |
-| Methodological fit | 15 |
-| Growth value | 20 |
+| Thematic fit | 12 |
+| Methodological fit | 32 |
+| Growth value | 18 |
 | Strategic value | 60 |
-| **Overall** | **19** |
+| **Overall** | **27** |
 
 **Fit type:** poor-fit
 
-**Missing skills:** motion-capture, physiological-sensing, statistics, mixed-effects-modelling
+**Missing skills:** musculoskeletal-modelling, in-vivo-biomechanical-data-collection, motion-capture-analysis, sensitivity-analysis-for-computational-models, mri-and-ultrasound-interpretation
 
 **Risks:**
-- Disciplinary mismatch: Researcher's MSc is in creative multimedia/HCI, not engineering; EDI-MSK explicitly seeks engineering or life-sciences background.
-- Geography constraint violation: Researcher requires Europe; role requires 12–18 months in South Africa.
-- Severe methodological detour: Accepting this role would delay or redirect pursuit of human-centred XR research and spatial-learning PhD.
-- Instrumentation gap: Researcher would need to acquire expertise in advanced microscopy (APT, STEM/EDS, EBSD), biomechanical testing, and statistical modelling—substantial on-ramp with unclear relevance to target identity.
-- Supervisor network: Supervisors (van der Kruk, Oosting, Sivarasu) are biomechanics experts, not HCI/XR mentors; limited strategic alignment with stated target institutions (Aalto, TU Delft HCI groups).
+- Domain expertise gap: musculoskeletal biomechanics is specialized; researcher lacks foundational knowledge in human movement, biomechanical modelling, or motion analysis.
+- Thematic drift: completing this PhD positions researcher as a biomechanical engineer in health/diversity research, not as a human-centred XR researcher; post-doctoral trajectory would be in medical device design or health equity, not immersive systems.
+- Research community mismatch: biomechanical engineering and human-centred XR/HCI networks have minimal overlap; this PhD does not build standing in target research communities.
+- Geographic misalignment: 12–18 months in South Africa conflicts with stated preference for Northern Europe research communities and long-term European positioning.
+- Extended fieldwork (South Africa placement) may limit engagement with European HCI/XR research networks during PhD.
 
 ---
 _Generated file — do not edit. Personal notes: create `vault/notes/opp_tudelft-phd-position-global-reliability-of-open-source-muscu.md` and link [[opp_tudelft-phd-position-global-reliability-of-open-source-muscu]]._

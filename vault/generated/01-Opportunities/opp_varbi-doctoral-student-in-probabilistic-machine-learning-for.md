@@ -3,18 +3,18 @@ id: opp_varbi-doctoral-student-in-probabilistic-machine-learning-for
 type: opportunity
 title: "Doctoral student in probabilistic machine learning for fluid mechanics"
 organisation: "KTH Royal Institute of Technology"
-deadline: 2026-12-07
+deadline: 2026-12-21
 status: open
 eligibility_gate: uncertain
-fit_overall: 9
-urgency: urgent
+fit_overall: 20
+urgency: high
 needs_review: true
 ---
 
 # Doctoral student in probabilistic machine learning for fluid mechanics
 
 **Organisation:** [[org_kth]] (KTH Royal Institute of Technology)
-**Deadline:** 2026-12-07
+**Deadline:** 2026-12-21
 **Location:** Stockholm, Sweden
 **Position type:** phd
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 4)
+Gate: **uncertain** (days to deadline: 17)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -129,33 +129,35 @@ Shervin Bagheri, sherwinb@kth.se
 Published
 05.Nov.2026
 Last application date
-07.Dec.2026
+21.Dec.2026
 Apply for position
 Share links
 Return to job vacancies
 
 ## AI analysis
 
-_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.94_
+_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.91_
 
-A 3–4 year PhD position at KTH (Stockholm) in probabilistic machine learning applied to fluid mechanics, specifically electric-charge-carrying turbulent flows in power transformers. The research integrates simulations, experimental data, and machine learning for inference, optimization, and control. Funded by Digital Futures and Hitachi Energy.
+Doctoral student in probabilistic machine learning applied to fluid mechanics, focusing on trustworthy AI methods for turbulent flows coupled with electrical charge (power transformer context). Emphasizes Bayesian inference, uncertainty quantification, and data assimilation. Funded by Digital Futures and Hitachi Energy.
 
 | Dimension | Score |
 |---|---|
-| Thematic fit | 2 |
-| Methodological fit | 12 |
-| Growth value | 8 |
-| Strategic value | 20 |
-| **Overall** | **9** |
+| Thematic fit | 8 |
+| Methodological fit | 25 |
+| Growth value | 15 |
+| Strategic value | 40 |
+| **Overall** | **20** |
 
 **Fit type:** poor-fit
 
 **Missing skills:** none noted
 
 **Risks:**
-- Core exclusion criterion applies: this is pure machine-learning algorithm development for physics simulation—explicitly flagged as poor fit for human-centred researchers.
-- Skill gap too large: transition from XR design/evaluation to advanced probabilistic ML is steep and would require intensive foundational retraining.
-- Network isolation: FLOW group and collaborators are computational scientists, not HCI/XR/social systems researchers.
+- Major knowledge gap: ML, Bayesian inference, and probabilistic methods are outside candidate's current expertise. PhD would require substantial foundational learning in unfamiliar territory.
+- Career trajectory risk: 4-year commitment in pure ML + fluid mechanics would substantially distance candidate from human-centred XR research community.
+- Supervision misalignment: Marco Chiesa (supervisor, assumed lead) is a systems/ML researcher; no connection to HCI or XR.
+- Cohort and tools misalignment: PhD peers would be computational scientists; daily work would involve GPU clusters, numerical solvers, and ML frameworks—entirely foreign to XR application development and user research.
+- Excluded directions check: position does not fall under pure-ML-algorithms per the excluded_directions, but spirit is similar—pure computational methods, not human-centred systems.
 
 ---
 _Generated file — do not edit. Personal notes: create `vault/notes/opp_varbi-doctoral-student-in-probabilistic-machine-learning-for.md` and link [[opp_varbi-doctoral-student-in-probabilistic-machine-learning-for]]._

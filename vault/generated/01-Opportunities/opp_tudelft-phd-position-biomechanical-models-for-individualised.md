@@ -6,7 +6,7 @@ organisation: "TU Delft"
 deadline: 2027-01-31
 status: open
 eligibility_gate: uncertain
-fit_overall: 48
+fit_overall: 30
 urgency: low
 needs_review: true
 ---
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 59)
+Gate: **uncertain** (days to deadline: 58)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 - posting hints at a mobility/residence-history rule — verify the exact condition
@@ -45,22 +45,22 @@ Job requirements
 What you bring to the role
 You will have an MSc degree (or equivalent) in biomechanical, mechanical or biomedical engineering, technical medicine, computer science or a related field, with research experience or an interest in biomechanical modelling, medical imaging and machine learning, and in working closely with clinicians, and the flexibility to travel throughout Europe. The research will be conducted in English for which you need to demonstrate proficiency (in line with the TU Delft Graduate School requirements, e.g. IELTS or TOEFL). However, notions of Dutch will help you for social integration. Experience with 3D shape modelling or medical imaging, and an interest in women's health and obstetrics, is an advantage.
 For this specific project, you will be expected to travel for 3 months to the United Kingdom (University of Leeds), and you may also need to travel for short research visits to other EDI-MSK partners. You will also need to travel for training weeks within Europe (one week at a time) and for international conferences. All travels will be covered by relevant risk assessments, and you will be supported to apply for visa where required.
-Within the role, you will be expected to
-• Developing skills to deliver world-class research focussing on personalised biomechanical modelling of mother and foetus;
-• Actively participating in all relevant project meetings and activities organised by the network;
-• Working both independently and also as part of a larger team of researchers, including interacting with and providing assistance to other researchers in the research group and the EDI-MSK network, and engaging in knowledge transfer activities where appropriate;
-• Contributing to joint discussions within the wider research group and network.
-• Developing initiative, creativity and judgement in applying appropriate approaches to research activities;
-• Ensuring good day-to-day progress of work, and maintaining accurate records;
-• Maintaining your own continuing professional development;
-• Passing progression requirements at various points during your studies and meeting all other School, Faculty and University requirements for PhD studies;
-• Writing up results for dissemination, attending and presenting at suitable conferences and undertaking other forms of communication including to the general public;
-• Adopting safe and inclusive working practices and adhering to the Health and Safety policies;
+Within the role, you will be expected to:
+Developing skills to deliver world-class research focussing on personalised biomechanical modelling of mother and foetus.
+Actively participating in all relevant project meetings and activities organised by the network.
+Working both independently and also as part of a larger team of researchers, including interacting with and providing assistance to other researchers in the research group and the EDI-MSK network, and engaging in knowledge transfer activities where appropriate.
+Contributing to joint discussions within the wider research group and network.
+Developing initiative, creativity and judgement in applying appropriate approaches to research activities.
+Ensuring good day-to-day progress of work, and maintaining accurate records.
+Maintaining your own continuing professional development.
+Passing progression requirements at various points during your studies and meeting all other School, Faculty and University requirements for PhD studies.
+Writing up results for dissemination, attending and presenting at suitable conferences and undertaking other forms of communication including to the general public.
+Adopting safe and inclusive working practices and adhering to the Health and Safety policies.
 These duties provide a framework for the role and should not be regarded as a definitive list. Other reasonable duties may be required consistent with the objectives of the post.
-Important eligibility rules for this position:
+Important eligibility rules for this position
 There are no restrictions on the nationality, but:
-• Applicants must, at the time of recruitment, have not yet been awarded a doctorate degree.
-• At the time of recruitment, applicants must not have resided or carried out their main activity (i.e. work, studies, etc.) in the Netherlands for more than 12 months in the 3 years immediately prior to their recruitment under the EDI-MSK project. Compulsory national service and/or short stays such as holidays are not considered.
+Applicants must, at the time of recruitment, have not yet been awarded a doctorate degree.
+At the time of recruitment, applicants must not have resided or carried out their main activity (i.e. work, studies, etc.) in the Netherlands for more than 12 months in the 3 years immediately prior to their recruitment under the EDI-MSK project. Compulsory national service and/or short stays such as holidays are not considered.
 TU Delft (Delft University of Technology)
 Working at TU Delft means contributing to solutions that really make a difference.
 For over 180 years, we have been training engineers who make an impact worldwide in companies, government bodies, or as entrepreneurs. Our alumni turn knowledge into concrete solutions for the challenges of today and tomorrow. These challenges are changing rapidly. That is why we focus on themes such as energy, climate, digitalisation, artificial intelligence (AI), and smart mobility every day. Our education and research are directly aligned with what society needs now and in the future.
@@ -84,17 +84,17 @@ Coming to Delft Service
 Dual Career Programme
 is available, to support your accompanying partner with their job search in the Netherlands.
 Additional information
-For more information about the role, please contact
+For more information about the role, please contact Eline van der Kruk via
 e.vanderkruk@tudelft.nl
 or visit
 EDI-MSK WEBSITE
 . Applications are via the TU Delft vacancy portal only.
 Application procedure
 Are you interested in this vacancy? Please apply no later than
-31 January 2026
+31 January 2027
 via the application button and upload the following documents:
-CV
-Cover letter
+CV.
+Cover letter.
 If the applicants are selected for an interview, they will be asked to provide contact details of two references (at least one academic).
 You can address your application to Eline van der Kruk.
 Doing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the
@@ -108,28 +108,27 @@ Please do not contact us for unsolicited services.
 
 ## AI analysis
 
-_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.75_
+_claude-haiku-4-5-20251001 · fit_analysis_v1 · confidence 0.85_
 
-PhD position in biomechanical modelling for individualised birth planning within the EDI-MSK network (Equitable MusculoSKeletal health Driven by Inclusive models). The research develops personalised biomechanical models of pregnant mothers and foetuses from 3D body scans and ultrasound data to understand pelvic and foetal shape influence on vaginal delivery outcomes, with applications in clinical training and birth planning.
+PhD position in the EDI-MSK network at TU Delft, developing personalized biomechanical models of pregnant women and fetuses from 3D scans and ultrasound to improve birth planning. Role combines biomechanical modelling, medical imaging, machine learning, and clinical co-creation.
 
 | Dimension | Score |
 |---|---|
-| Thematic fit | 25 |
-| Methodological fit | 55 |
-| Growth value | 60 |
-| Strategic value | 70 |
-| **Overall** | **48** |
+| Thematic fit | 15 |
+| Methodological fit | 35 |
+| Growth value | 20 |
+| Strategic value | 65 |
+| **Overall** | **30** |
 
-**Fit type:** adjacent-methodological-fit
+**Fit type:** poor-fit
 
-**Missing skills:** biomechanical-modelling, medical-imaging, shape-modelling, machine-learning-frameworks, 3d-shape-analysis, statistical-modelling, ultrasound-interpretation
+**Missing skills:** biomechanical-modelling, medical-imaging-analysis, musculoskeletal-simulation, shape-modelling-algorithms, advanced-machine-learning
 
 **Risks:**
-- Eligibility uncertainty: MSc from Faculty of Creative Multimedia may not satisfy 'applicable field' requirement for biomechanical engineering. Computer science credentials help but not guaranteed.
-- Significant skill gap in biomechanics fundamentals, medical imaging, and advanced shape modelling—would require 6–12 months of foundational study before independent research.
-- Domain shift: Research focus (obstetric biomechanics, clinical simulation) differs from researcher's current focus (campus spatial learning, gamification). Thematic adjacency is moderate but not exact.
-- International travel and 3-month UK placement may impose logistical constraints depending on visa and personal circumstances.
-- Network is strong but immersive systems representation is limited; primary collaborators are biomedical engineers, not XR/HCI researchers.
+- Domain expertise gap: obstetric biomechanics is a specialized field requiring foundational knowledge the researcher lacks; steep learning curve may limit research productivity in early years.
+- Thematic drift: this PhD positions the researcher as a biomechanical engineer in healthcare, not as a human-centred XR researcher; post-doctoral trajectory would be in medical device design or clinical simulation, not immersive systems research.
+- Research community separation: biomechanical engineering networks and human-centred XR/HCI networks have minimal overlap; completing this PhD does not build connections in the target research community.
+- South Africa travel requirement (12–18 months over 4 years) may conflict with researcher's geographic preference for Northern Europe research communities.
 
 ---
 _Generated file — do not edit. Personal notes: create `vault/notes/opp_tudelft-phd-position-biomechanical-models-for-individualised.md` and link [[opp_tudelft-phd-position-biomechanical-models-for-individualised]]._

@@ -1,0 +1,177 @@
+{
+  "id": "opp_aalto-postdoctoral-researcher-data-driven-protein-design-and",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-04T14:30:34.269643Z",
+  "updated_at": "2026-12-04T14:53:25.742759Z",
+  "change_history": [
+    {
+      "ts": "2026-12-04T14:30:34.269833Z",
+      "actor": "collector:aalto",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-04T14:51:03.192454Z",
+      "actor": "ai",
+      "fields_changed": [
+        "ai.analysis_input_hash",
+        "ai.analysis_mode",
+        "ai.analysis_provider",
+        "ai.analysis_status",
+        "ai.analyzed_at",
+        "ai.confidence",
+        "ai.eligibility_flags",
+        "ai.fit_type",
+        "ai.growth_value",
+        "ai.matched_skills",
+        "ai.methodological_fit",
+        "ai.missing_skills",
+        "ai.model",
+        "ai.preferred_skills",
+        "ai.prompt_version",
+        "ai.rejection_reasons",
+        "ai.required_skills",
+        "ai.risks",
+        "ai.skill_evidence",
+        "ai.strategic_value",
+        "ai.summary",
+        "ai.thematic_fit",
+        "ai.transferable_strengths"
+      ],
+      "note": "interactive analysis (claude-haiku-4-5-20251001)"
+    },
+    {
+      "ts": "2026-12-04T14:53:25.742759Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.fit_overall",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Postdoctoral Researcher, Data-driven protein design and analysis",
+    "org_id": "org_aalto_university",
+    "lab_org_id": "org_aalto_school-of-chemical-engineering",
+    "source": "aalto",
+    "source_native_id": "postdoctoral-researcher-data-driven-protein-design-and-analysis",
+    "canonical_url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-data-driven-protein-design-and-analysis",
+    "apply_url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Data-driven-protein-design-and-analysis_R48787/apply",
+    "evidence_ids": [
+      "aalto/postdoctoral-researcher-data-driven-protein-design-and-analysis"
+    ],
+    "retrieved_at": "2026-12-04T14:30:34.269361Z",
+    "raw_snapshot_hash": "e0201e7fd9d89c8c74aa8a9d55d71f4082f3b8c7e699e30f737184512a10d247",
+    "extracted_content_hash": "f46ea3223d9e8af31be7ed9fa3a7791b63fd1e0d5351000540fa4a70cfb64df0",
+    "deadline": "2027-01-10",
+    "deadline_note": "12:00 UTC",
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": "2026-12-03",
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Espoo, Finland",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact.\nOur work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future.\nThe School of Chemical Engineering is inviting applications for a\nPostdoctoral Researcher in Data-driven protein design and analysis\nThe position\nThe Biomolecular Materials group (Professor Markus Linder) and the Cellular Engineering group (Assistant Professor Sesilja Aranko) at Aalto University are looking for a Postdoctoral Researcher in computational biology, to work at the interface between protein engineering and artificial intelligence.\nYou will design libraries of protein variants, analyse the sequencing data from high-throughput screens, and build and test machine-learning models on these data. You will do this together with AI researchers at FCAI-X, the Finnish Center for Artificial Intelligence flagship, and ELLIS Institute Finland. The position is also linked to LIBER, the Research Council of Finland Centre of Excellence in Life-Inspired Hybrid Materials, directed by Professor Linder.\nBoth groups work in\nthe Department of Bioproducts and Biosystems (BIO2),\nSchool of Chemical Engineering, in Espoo, Finland. The Cellular Engineering group develops methods for protein conjugation, enzymatic post-translational modifications and ultra-high-throughput screening, and applies them to sustainable biomaterials. The Biomolecular Materials group studies how proteins such as silks assemble into materials, starting from the molecular level.\nWhat you will work on\nThe project builds AI-accelerated design-build-test-learn cycles for recombinant protein materials. In this position you will:\nDesign variant libraries of protein parts, and choose between random, fully specified and combinatorial ways of building them\nPlan and run the analysis of sequencing data from sorted screening pools, from read processing to variant scores, using Nanopore sequencing\nDevelop and benchmark machine-learning models that predict secretion and material properties from sequence, including protein language models and Bayesian optimisation\nWork with the AI researchers on the loop that proposes the next library, and with the experimentalists on how the data are produced and what they can support\nPublish and present the results, and contribute to the supervision of MSc and PhD students as well as in teaching\nYou will have access to our own screening and sequencing infrastructure and to Aalto's high-performance computing.\nRequirements\nWe are looking for a bioinformatician who understands the experiments behind the data, and who is keen to work with biologists and AI researchers. You do not need to meet every point below.\nA recently obtained PhD (within five years) in bioinformatics, computational biology, biotechnology, biochemistry or a related field.\nDemonstrated skills in analysing biological sequence data, for example next-generation or long-read sequencing, with Python or R and reproducible workflows.\nExperience in machine learning or statistical modelling of biological data. Experience with protein sequence models, Bayesian optimisation or active learning is a benefit.\nA good understanding of experimental molecular biology and protein engineering: how libraries are built, screened and sequenced, and what noise and bias each step adds. Hands-on laboratory experience is a benefit.\nKnowledge of relevant biology, such as protein structure and disorder, protein secretion, microbial expression or biomaterials.\nDemonstrated ability to publish and present scientific results.\nExperience in teaching, supervision and project management is an advantage, together with the willingness to contribute to the supervision of MSc and PhD students.\nGood oral and written command of English.\nScientific environment and what we offer\nYou will work in three connected communities. FCAI-X is one of the Research Council of Finland's research flagships, coordinated by Aalto, and develops AI methods for research and innovation. ELLIS Institute Finland, established in 2025 as the second institute of the pan-European ELLIS network, brings machine-learning expertise from universities across Finland. LIBER brings together eight research groups from Aalto University, VTT and Tampere University, with regular seminars, annual symposia and workshops for training researchers.\nThe Department of Bioproducts and Biosystems has an internationally leading reputation in basic and applied research on advanced materials from natural resources. Its research covers bioprocess technology, molecular biotechnology, enzyme technology, metabolic engineering, synthetic biology, and biomolecular and biohybrid materials.\nToday, the Aalto community consists of 16 000 students and 5 200 employees, including nearly 450 professors, on a campus in Espoo, Greater Helsinki. We warmly encourage qualified candidates from all backgrounds to join us.\nA fixed-term contract of two years, with a possibility for extension\nA starting salary of approximately 4100–4300 EUR/month, depending on experience\nOccupational health care and Finland's comprehensive social security system\nA supportive, creative team in a multidisciplinary community, with high-end laboratory and computing infrastructure and support for your career development\nHow to apply\nTo apply, submit the following materials in English through the ’Apply now’ link\nby January 10th 2027, at the latest\n:\nA letter of motivation, including a short description of how your experience connects computational analysis with experimental work\nCV, including a list of publications\nNames and contact details of at least two references\nEvaluation of the applications may start immediately. If you are already working at Aalto, please apply via our internal system Workday. If you are a student or visitor at Aalto University, please apply with your personal email address.\nFor more information about the position, please contact Prof. Markus Linder or Prof. Sesilja Aranko (firstname.lastname@aalto.fi). For living and working in Finland, see\nCareers at Aalto\nand\ninformation for international staff\n.\nAalto University reserves the right for justified reasons to leave the position open, to extend the application period and to consider candidates who have not submitted applications during the application period.\nMore about Aalto University:\nAalto.fi\nyoutube.com/user/aaltouniversity\nlinkedin.com/school/aalto-university/\nwww.facebook.com/aaltouniversity\ninstagram.com/aaltouniversity\nTo view information about Workday Accessibility, please click\nhere\n.\nPlease see more of our Open Positions\nhere."
+  },
+  "ai": {
+    "summary": "Postdoctoral position in computational biology and machine learning at Aalto, focusing on AI-accelerated design-build-test cycles for protein engineering. Role emphasizes machine-learning models, sequence analysis, and collaboration with AI researchers at FCAI-X.",
+    "fit_type": "poor-fit",
+    "thematic_fit": {
+      "score": 5,
+      "rationale": "No thematic alignment. The position is pure computational biology and machine-learning algorithm development for protein engineering—excluded from the researcher's target identity. The role does not involve human-computer interaction, immersive systems, spatial cognition, learning, collaboration, or any domain related to the researcher's expertise. The mention of 'AI' is in the context of protein sequence models and Bayesian optimization, not human-centred systems."
+    },
+    "methodological_fit": {
+      "score": 10,
+      "rationale": "Minimal methodological overlap. The position requires Python/R bioinformatics, machine-learning model development, and statistical modelling of biological sequences. While the researcher has beginner Python skills and intermediate statistics, the depth required (protein language models, Bayesian optimization, next-generation sequencing analysis) is far beyond the researcher's current capability. No user studies, experimental design in the HCI sense, or qualitative research involved."
+    },
+    "growth_value": {
+      "score": 8,
+      "rationale": "Developing advanced machine-learning and bioinformatics expertise would not advance the researcher's stated career direction. It would consume 2 years developing orthogonal technical skills (deep learning for biology) rather than advancing human-centred XR research, spatial cognition, or collaborative systems."
+    },
+    "strategic_value": {
+      "score": 25,
+      "rationale": "Aalto is a Priority 1 institution in target geography; funding is secured. However, this is a postdoctoral position, requiring a completed PhD—the researcher has an MSc in progress. Additionally, the position is in a fundamentally different research ecosystem (biomedical engineering, AI for protein design) with no connection to human-centred XR, immersive systems, or spatial learning research communities the researcher aims to enter."
+    },
+    "required_skills": [
+      "python",
+      "r",
+      "statistics",
+      "mixed-effects-modelling"
+    ],
+    "preferred_skills": [],
+    "skill_evidence": {},
+    "matched_skills": [
+      "python",
+      "statistics"
+    ],
+    "missing_skills": [
+      "bioinformatics",
+      "machine-learning-algorithm-development",
+      "next-generation-sequencing-analysis",
+      "protein-structure-prediction",
+      "bayesian-optimization"
+    ],
+    "transferable_strengths": [],
+    "eligibility_flags": [
+      "Position requires a recently obtained PhD (within five years); researcher has only MSc in progress. Ineligible at current time.",
+      "Position explicitly requires 'understanding of experimental molecular biology and protein engineering'—not in researcher's background.",
+      "Hands-on laboratory experience in molecular biology is stated as beneficial but not demonstrated."
+    ],
+    "risks": [
+      "Career direction misalignment: accepting this role would pivot away from human-centred XR entirely, requiring retraining in computational biology for 2 years.",
+      "No pathway to PhD completion: postdoctoral position occurs after PhD. If researcher were to somehow transition, it would be a career detour, not advancement.",
+      "Research community disconnection: protein engineering research networks do not overlap with XR, HCI, or spatial cognition communities; post-postdoc positions would be in biology, not human-centred XR."
+    ],
+    "rejection_reasons": [],
+    "future_group_value": null,
+    "future_group_rationale": null,
+    "funding_assessment": null,
+    "recommendation": null,
+    "next_action": null,
+    "confidence": 0.95,
+    "model": "claude-haiku-4-5-20251001",
+    "prompt_version": "fit_analysis_v1",
+    "analysis_provider": "claude-haiku-4-5-20251001",
+    "analysis_mode": "automated",
+    "analysis_status": "provisional",
+    "analyzed_at": "2026-12-04T14:51:03.192085Z",
+    "analysis_input_hash": "0870ca2d90b0362916d358d23899127970a5789b6db962989bc72140f6c8cdfd"
+  },
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": 10,
+    "urgency": "medium",
+    "days_to_deadline": 37,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}
