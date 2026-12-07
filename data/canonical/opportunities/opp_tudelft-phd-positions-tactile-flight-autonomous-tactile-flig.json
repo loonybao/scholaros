@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-16T15:11:36.900989Z",
-  "updated_at": "2026-12-06T15:42:35.023147Z",
+  "updated_at": "2026-12-07T19:04:24.656690Z",
   "change_history": [
     {
       "ts": "2026-11-16T15:11:36.901175Z",
@@ -275,22 +275,43 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-07T18:54:01.462435Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.apply_url",
+        "official.canonical_url",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at",
+        "official.title"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-07T19:04:24.656690Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
-    "title": "PhD Positions in Tactile Flight - Autonomous Drone Navigation Through Touch",
+    "title": "PhD Positions Tactile Flight - Autonomous Drone Navigation Through Touch",
     "org_id": "org_tu_delft",
     "lab_org_id": "org_tudelft_faculty-of-aerospace-engineering",
     "source": "tudelft",
     "source_native_id": "1377568457",
-    "canonical_url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-in-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/",
-    "apply_url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-in-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/",
     "evidence_ids": [
       "tudelft/1377568457"
     ],
-    "retrieved_at": "2026-11-19T15:29:51.940021Z",
-    "raw_snapshot_hash": "764a38d095c93d04e41d9227e1a6df2e75a5ccd9c88278420a28545396fa1b97",
-    "extracted_content_hash": "d757a6d1b8533476f88a283f604e6212c58ed009dc9b37de44f9b12df8659cf2",
+    "retrieved_at": "2026-12-07T18:54:01.461865Z",
+    "raw_snapshot_hash": "07c380efdd983d3a6f8f93557086b9016e253a94e50732ed7229e52100ee5628",
+    "extracted_content_hash": "b0863133840ce4709d7205652743b1bd15c1cb23da89ac2e1436c82250cd27c1",
     "deadline": "2026-12-31",
     "deadline_note": null,
     "start_date": null,
@@ -392,7 +413,7 @@
     ],
     "fit_overall": 17,
     "urgency": "medium",
-    "days_to_deadline": 25,
+    "days_to_deadline": 24,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

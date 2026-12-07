@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-17T15:42:25.129130Z",
-  "updated_at": "2026-12-06T15:42:34.858769Z",
+  "updated_at": "2026-12-07T19:04:24.476748Z",
   "change_history": [
     {
       "ts": "2026-11-17T15:42:25.129275Z",
@@ -200,22 +200,43 @@
         "derived.urgency"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-07T18:53:50.803056Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.apply_url",
+        "official.canonical_url",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at",
+        "official.title"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-07T19:04:24.476748Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
-    "title": "PhD position Data-Driven Distribution Systems Planning with District Heating",
+    "title": "PhD Position Data-Driven Distribution Systems Planning with District Heating",
     "org_id": "org_tu_delft",
     "lab_org_id": "org_tudelft_faculty-of-electrical-engineering-mathematics-comp",
     "source": "tudelft",
     "source_native_id": "1377696157",
-    "canonical_url": "https://careers.tudelft.nl/job/Delft-PhD-position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/",
-    "apply_url": "https://careers.tudelft.nl/job/Delft-PhD-position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/",
     "evidence_ids": [
       "tudelft/1377696157"
     ],
-    "retrieved_at": "2026-11-17T15:42:25.128873Z",
-    "raw_snapshot_hash": "3170b162f7794265544029c4b50a6823130bd484927d25a6991d8b09b2ce9948",
-    "extracted_content_hash": "64ce49410e1f041ec8e058a849ac0f2ad4773968620956f84159b970a6f5c5f9",
+    "retrieved_at": "2026-12-07T18:53:50.802360Z",
+    "raw_snapshot_hash": "3a1b9d0afaf65e13d85fe5d323874de571ec69732ea3db761707b02380846c1a",
+    "extracted_content_hash": "821abe3754f0da0bc3b44722b066699dd7ef9ef195fbe854bb56857069cbf500",
     "deadline": "2026-12-13",
     "deadline_note": null,
     "start_date": null,
@@ -305,7 +326,7 @@
     ],
     "fit_overall": 20,
     "urgency": "urgent",
-    "days_to_deadline": 7,
+    "days_to_deadline": 6,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

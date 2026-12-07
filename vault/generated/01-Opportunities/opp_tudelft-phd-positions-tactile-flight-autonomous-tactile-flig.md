@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-phd-positions-tactile-flight-autonomous-tactile-flig
 type: opportunity
-title: "PhD Positions in Tactile Flight - Autonomous Drone Navigation Through Touch"
+title: "PhD Positions Tactile Flight - Autonomous Drone Navigation Through Touch"
 organisation: "TU Delft"
 deadline: 2026-12-31
 status: open
@@ -11,7 +11,7 @@ urgency: medium
 needs_review: true
 ---
 
-# PhD Positions in Tactile Flight - Autonomous Drone Navigation Through Touch
+# PhD Positions Tactile Flight - Autonomous Drone Navigation Through Touch
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2026-12-31
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3204 - €4051 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Positions-in-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/
+**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Positions-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 25)
+Gate: **uncertain** (days to deadline: 24)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 

@@ -1,0 +1,83 @@
+{
+  "id": "opp_aalto-postdoctoral-researcher-sfq-electronics-for-supercondu",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-07T18:45:24.984891Z",
+  "updated_at": "2026-12-07T19:04:24.278398Z",
+  "change_history": [
+    {
+      "ts": "2026-12-07T18:45:24.985049Z",
+      "actor": "collector:aalto",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-07T19:04:24.278398Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
+    "org_id": "org_aalto_university",
+    "lab_org_id": "org_aalto_school-of-science",
+    "source": "aalto",
+    "source_native_id": "postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
+    "canonical_url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
+    "apply_url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--SFQ-Electronics-for-Superconducting-Autonomous-Quantum-Processor_R48831/apply",
+    "evidence_ids": [
+      "aalto/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor"
+    ],
+    "retrieved_at": "2026-12-07T18:45:24.984667Z",
+    "raw_snapshot_hash": "0d6371ca892680f108afcc0f09066f1793d6f3cf39660b0ad0a7e4a88d1c1bf9",
+    "extracted_content_hash": "2c160e89e52afa062215a4c81634c98e6a1b906dab7757fae0a8e85a93115001",
+    "deadline": "2027-01-18",
+    "deadline_note": "12:00 UTC",
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": "2026-12-07",
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Espoo, Finland",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future.\nThe School of Science is inviting applications for a Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor\nAt the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft & living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society.\nAbout the position\nWe are looking for a postdoctoral researcher in cryogenic superconducting digital electronics for quantum computing. The project will involve development of energy-efficient single-flux-quantum (ERSFQ) circuits that operate at millikelvin temperatures alongside superconducting qubits, performing readout and control directly in the cryogenic environment. The work covers Josephson junction circuit design and modelling, layout for superconducting fabrication processes tailored for the in-house fab and/or foundries, and cryogenic characterization.\nYour network and team\nYou will work in the QCD group with Prof. Mikko Möttönen as your direct superior. QCD has more than 20 members and hundreds of alumni, including professors and chief executives. The team combines superconducting-qubit physics, quantum-circuit theory, cryogenic microwave engineering, nanofabrication and data-driven experimentation. VTT is integrated in the project, and QCD collaborates closely with leading national and international partners.\nThe group's entrepreneurial track record includes spinouts and alumni-linked companies such as IQM, QMill, Quanscient and Arctic Instruments.\nKey responsibilities\nDesign and simulation of circuits including but not limited to SFQ logic blocks, flux comparators, and on-chip digital phase detectors.\nBuild SFQ logic circuit for generation of control signals based on feedback from other SFQ blocks.\nDevelop accurate Josephson junction circuit models, including bias network design (current-limiting junctions and bias inductors) and timing analysis.\nBuild and verify cell libraries and layouts for superconducting fabrication processes optimized for millikelvin operation, including low-critical-current junctions and high kinetic-inductance layers.\nAssess and mitigate the effects of placing SFQ circuits near qubits: power dissipation and heat load at the mixing-chamber stage, quasiparticle generation and poisoning, flux trapping, crosstalk, and shielding.\nContribute to multilayer, flip-chip and multi-chip-module integration of SFQ logic, control, and readout with qubit chips.\nCarry out cryogenic measurements in dilution refrigerators, and benchmark readout fidelity, latency, and power against conventional analog readout chains.\nPublish in leading journals and conferences, contribute to grant proposals, and help supervise PhD and master’s students.\nRequired qualifications\nA PhD in physics, electrical engineering, or a closely related field.\nDemonstrated hands-on experience designing RSFQ or related superconducting digital logic.\nStrong expertise in Josephson junction circuit modelling and simulation using tools such as JoSIM, PSCAN2, or equivalent, together with quantum simulation packages like QuTiP and FEM simulation software.\nA solid understanding of superconducting device physics and microwave engineering fundamentals.\nGood written and spoken English. Finnish is not required.\nDesirable qualifications\nFamiliarity with superconducting qubits, circuit QED, and dispersive readout.\nExperience with SFQ-based qubit control or on-chip digital qubit readout schemes\nExperience with layout and design verification for superconducting multilayer processes.\nExperience with cryogenic and microwave measurement setups, including dilution refrigerators, VNAs, high-speed digitizers, and low-noise amplification chains.\nKnowledge of multi-chip packaging and flip-chip bonding.\nPython skills for simulation automation, data analysis, and instrument control.\nExperience in fabrication process development or working with superconducting foundries.\nWhat we offer\nA full-time fixed-term postdoctoral appointment, typically up to three years on the first contract. A shorter contract is negotiable. The start date is as agreed, and no later than August 2027.\nThe salary range for this position is approximately 4256 to 4667 €/month.\nA major opportunity to help define a new architecture for superconducting quantum computing.\nA world-class laboratory with five modern dilution refrigerators, measurement electronics and software, and fabrication processes in place, so you can get to top results without building tools for years.\nStrong long-term funding, an ambitious team, and close interaction with national and international collaborators.\nAalto's inclusive culture, support and coaching when you need it, and good possibilities to develop your skills.\nThe primary workplace is the Otaniemi Campus in Espoo, Finland. Remote work is possible when it serves the purpose.\nJoin us\nTo apply, please submit your application through our recruitment system by 18 January 2027 (23:59 EET [UTC+2]). If you are already working at Aalto, please apply via our internal system Workday. If you are a student or visitor at Aalto University, please apply with your personal email address.\nPlease include the following documents in English, preferably as a single pdf-file:\nCV\nPublication list\na short cover letter focused on your fit and achievements\ncontact details for referees\nYou may also include a brief research vision for the role\nFor more information about the role, please contact Prof. Mikko Möttönen mikko.mottonen(at)aalto.fi. For questions related to the application process, please contact HR Advisor Minni Forss minni.forss(at)aalto.fi.\nWe will go through applications, and we may invite suitable candidates to interview already during the application period. Aalto University reserves the right for justified reasons to leave the position open, to extend the application period, reopen the application process, and to consider candidates who have not submitted applications during the application period.\nAbout Aalto University\nAalto University builds on the legacy of three leading Finnish universities: Helsinki University of Technology, Helsinki School of Economics and the University of Art and Design Helsinki. Since 2010, we have brought science, art, technology and business together in new ways.\nToday, the Aalto community consists of 16,000 students and 5,200 employees, including 446 professors. Half of our faculty members have an international background. Our campus in Espoo is a vibrant cluster of research and innovation with striking architecture, peaceful nature, open spaces for collaboration, and a wide range of services, all with excellent public transport connections.\nDiversity is part of who we are. We work actively to build a community where people can belong, contribute and grow.\nMore about Aalto University:\nAalto.fi\nyoutube.com/user/aaltouniversity\nlinkedin.com/school/aalto-university/\nwww.facebook.com/aaltouniversity\ninstagram.com/aaltouniversity\nTo view information about Workday Accessibility, please click\nhere\n.\nPlease see more of our Open Positions\nhere."
+  },
+  "ai": null,
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": null,
+    "urgency": "medium",
+    "days_to_deadline": 42,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

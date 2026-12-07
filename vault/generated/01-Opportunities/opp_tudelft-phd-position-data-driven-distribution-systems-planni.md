@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-phd-position-data-driven-distribution-systems-planni
 type: opportunity
-title: "PhD position Data-Driven Distribution Systems Planning with District Heating"
+title: "PhD Position Data-Driven Distribution Systems Planning with District Heating"
 organisation: "TU Delft"
 deadline: 2026-12-13
 status: open
@@ -11,7 +11,7 @@ urgency: urgent
 needs_review: true
 ---
 
-# PhD position Data-Driven Distribution Systems Planning with District Heating
+# PhD Position Data-Driven Distribution Systems Planning with District Heating
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2026-12-13
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3204 - €4051 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-PhD-position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/
+**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 7)
+Gate: **uncertain** (days to deadline: 6)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 

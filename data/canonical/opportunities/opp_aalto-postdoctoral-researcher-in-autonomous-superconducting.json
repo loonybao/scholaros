@@ -1,0 +1,83 @@
+{
+  "id": "opp_aalto-postdoctoral-researcher-in-autonomous-superconducting",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-07T18:45:30.872319Z",
+  "updated_at": "2026-12-07T19:04:24.206237Z",
+  "change_history": [
+    {
+      "ts": "2026-12-07T18:45:30.872487Z",
+      "actor": "collector:aalto",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-07T19:04:24.206237Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
+    "org_id": "org_aalto_university",
+    "lab_org_id": "org_aalto_school-of-science",
+    "source": "aalto",
+    "source_native_id": "postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and",
+    "canonical_url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and",
+    "apply_url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher-in-Autonomous-Superconducting-Quantum-Processors--Cryogenic-Measurements-and-Readout_R48822-2/apply",
+    "evidence_ids": [
+      "aalto/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and"
+    ],
+    "retrieved_at": "2026-12-07T18:45:30.872102Z",
+    "raw_snapshot_hash": "439657fa6b3e6e522a63addb052e603642262bb88467d03f9dac615caca7a291",
+    "extracted_content_hash": "dc500050d1765574b76884217993fc9b4002b67844cafe25a155287b3cb5ac7e",
+    "deadline": "2027-01-18",
+    "deadline_note": "12:00 UTC",
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": "2026-12-07",
+    "position_type": "phd",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Espoo, Finland",
+    "language_requirements": [],
+    "nationality_restrictions_status": "none_stated",
+    "nationality_restrictions_text": null,
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact.\nOur work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future.\nThe School of Science is inviting applications for a Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout\nAt the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft & living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society.\nRole and vision\nDid you recently get your PhD in superconducting circuits and know the dilution refrigerator and the measurement chain inside out? We are looking for a Postdoctoral Researcher to help build an autonomous superconducting quantum processor in the Quantum Computing and Devices (QCD) group at Aalto University. In this position you have a chance to demonstrate some of the first experiments of a quantum-computer technology that can be orders of magnitude more efficient than existing quantum processors.\nInstead of routing every measurement and control step to room temperature, our long-term vision is to provide readout, reset, control and feedback functions inside the cryogenic environment. If successful, this approach can reduce latency, wiring burden, dissipation and system complexity, and open a new path towards scalable superconducting quantum computers. This research direction, initiated by Prof. Mikko Möttönen, is supported by the Jane and Aatos Erkko Foundation, Research Council of Finland, and the Novo Nordisk Foundation.\nWhy this is an exciting moment\nThanks to our ERC-funded research, QCD has developed transmon qubits with coherence reaching the millisecond threshold, low-noise bolometers and high-resolution calorimeters. We have shown that a thermal detector can read out a qubit in a single shot, measured correlations of propagating microwave photons at millikelvin temperatures, and generated thermal states rapidly and on demand. Our recent \"Quantum dial\" arXiv paper introduces a first-generation device that switches a qubit on demand between isolation and strong coupling for reset, control and thermometry.\nNow these parts have to be measured together, at the lowest powers and in the same cryostat. This postdoc will make that happen: a clean cryogenic setup, a calibrated power scale and reliable qubit measurements that connect the detector, the qubit and the control electronics.\nYour network and team\nYou will work in the QCD group with Prof. Mikko Möttönen as your direct superior. QCD has more than 20 members and hundreds of alumni, including professors and chief executives. The team combines superconducting-qubit physics, quantum-circuit theory, cryogenic microwave engineering, nanofabrication and data-driven experimentation. You will fix interface specifications with the colleagues who design the devices, the control electronics and the cryogenic readout, and you will report results as measured against simulated. VTT is integrated in the project, and QCD collaborates closely with leading national and international partners.\nThe group's entrepreneurial track record includes spinouts and alumni-linked companies such as IQM, QMill, Quanscient and Arctic Instruments.\nYour responsibilities\nRun and improve the cryogenic readout and measurement chain of the AQPU: bolometric and calorimetric readout of qubits, source-qubit-detector experiments at 20 mK, and calibration of microwave power and detector response.\nTake part in joint measurements with the microwave source, bolometer and digitizer blocks, and define the interfaces between them together with the colleagues who build each block.\nBuild, debug and maintain the cryogenic measurement setup at about 20 mK: wiring, attenuation, filtering and thermalization. Find and fix heat leaks, ground noise and crosstalk, and plan the heat budget.\nCalibrate absolute microwave power at very low levels, including the response of thermal detectors (bolometers) to absorbed energy, and apply the same discipline to microwave sources.\nRun qubit measurements: single-shot readout, drive tests and randomized-benchmarking-level characterization, and judge whether a small change in fidelity is real or noise.\nOwn the signal chain from the sample to the digitizer: parametric amplifiers, HEMT amplifiers, directional couplers, reflection measurements, and the gain needed to bridge weak detector signals to the digitizer.\nUse pulse sequencing and FPGA or AWG control with fast pulses and fast readout, and help define the frequency plan for the processor.\nWrite test plans, analyse data and report results to the team, as measured against simulated. Take part in the AQPU planning meetings and help colleagues reach their milestones.\nHelp supervise students, from BSc theses and possibly MSc and PhD theses, and contribute to a strong collaborative culture.\nWhat we are looking for\nYou must have all of the following:\nPhD in experimental superconducting circuits, cQED, mesoscopic physics or low-temperature physics. A PhD that will be submitted for evaluation before the start date is accepted.\nHands-on dilution-fridge microwave measurements: at least 2 to 3 years, with first-author papers from it. You have debugged a noisy or warm setup and can explain what was wrong.\nLow-noise microwave measurement chains: attenuation, filtering and thermalization, and cryogenic amplifiers such as HEMT or TWPA.\nAbsolute microwave power calibration or detector calibration.\nIn addition we look for:\nPractical knowledge of qubit control and single-shot readout.\nAn impressive publication record that shows high potential for an academic career.\nFluency in English. Finnish is not required.\nTeam spirit, the ability to produce results efficiently, and ambition for high-impact science. Teamwork and thesis supervision skills are beneficial.\nOutstanding candidates from closely related fields are encouraged to apply even if they do not match every item, but demonstrated experience in dilution-fridge microwave measurements is required.\nStrongly preferred\nExperience with Josephson digital or single-flux-quantum (SFQ) electronics and readout. It links this work to the SFQ research in our group, and we will value it highly.\nBolometer or detector physics, and single-photon or calorimetric readout.\nTime-domain pulse control and fast readout, with FPGA or AWG systems.\nNice to have\nExperience with SQUIDs and Josephson or traveling-wave parametric amplifiers.\nCryogenic electronics, such as cryogenic low-noise amplifiers or cryo-CMOS.\nQuantum-microwave circuit design, electromagnetic simulation, CAD, and sample fabrication or integration. Colleagues in the group cover these, so you do not need them.\nPython for instrument control and data analysis.\nWhat we offer\nA full-time fixed-term postdoctoral appointment, typically up to three years on the first contract. A shorter contract is negotiable. The start date is as agreed, and no later than August 2027.\nThe salary range for this position is approximately 4256 to 4667 €/month.\nA major opportunity to help define a new architecture for superconducting quantum computing.\nA world-class laboratory with five modern dilution refrigerators, measurement electronics and software, and fabrication processes in place, so you can get to top results without building tools for years.\nStrong long-term funding, an ambitious team, and close interaction with national and international collaborators.\nAalto's inclusive culture, support and coaching when you need it, and good possibilities to develop your skills.\nThe primary workplace is the Otaniemi Campus in Espoo, Finland. Remote work is possible when it serves the purpose.\nJoin us\nTo apply, please submit your application through our recruitment system by 18 January 2027 (23:59 EET [UTC+2]). If you are already working at Aalto, please apply via our internal system Workday. If you are a student or visitor at Aalto University, please apply with your personal email address.\nPlease include the following documents in English, preferably as a single pdf-file:\nCV\nPublication list\na short cover letter focused on your fit and achievements\ncontact details for referees\nYou may also include a brief research vision for the role\nFor more information about the role, please contact Prof. Mikko Möttönen mikko.mottonen(at)aalto.fi. For questions related to the application process, please contact HR Advisor Minni Forss minni.forss(at)aalto.fi.\nWe will go through applications, and we may invite suitable candidates to interview already during the application period. Aalto University reserves the right for justified reasons to leave the position open, to extend the application period, reopen the application process, and to consider candidates who have not submitted applications during the application period.\nAbout Aalto University\nAalto University builds on the legacy of three leading Finnish universities: Helsinki University of Technology, Helsinki School of Economics and the University of Art and Design Helsinki. Since 2010, we have brought science, art, technology and business together in new ways.\nToday, the Aalto community consists of 16,000 students and 5,200 employees, including 446 professors. Half of our faculty members have an international background. Our campus in Espoo is a vibrant cluster of research and innovation with striking architecture, peaceful nature, open spaces for collaboration, and a wide range of services, all with excellent public transport connections.\nDiversity is part of who we are. We work actively to build a community where people can belong, contribute and grow.\nMore about Aalto University:\nAalto.fi\nyoutube.com/user/aaltouniversity\nlinkedin.com/school/aalto-university/\nwww.facebook.com/aaltouniversity\ninstagram.com/aaltouniversity\nTo view information about Workday Accessibility, please click\nhere\n.\nPlease see more of our Open Positions\nhere."
+  },
+  "ai": null,
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": null,
+    "urgency": "medium",
+    "days_to_deadline": 42,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}
