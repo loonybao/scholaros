@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 32)
+Gate: **uncertain** (days to deadline: 31)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -125,6 +125,7 @@ Contact
 David Rydh, dary@kth.se
 Erik Lindgren, eriklin@math.kth.se
 Liam Solus, solus@kth.se
+Sunghan Kim, sunghan@kth.se
 Published
 03.Dec.2026
 Last application date
