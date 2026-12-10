@@ -3,7 +3,7 @@ id: opp_aalto-visiting-researcher-in-aalto-university-school-of-arts
 type: opportunity
 title: "Visiting Researcher in Aalto University School of Arts, Design and Architecture (unfunded position)"
 organisation: "Aalto University"
-deadline: 2027-12-30
+deadline: 2028-12-30
 status: open
 eligibility_gate: uncertain
 fit_overall: 49
@@ -14,7 +14,7 @@ needs_review: true
 # Visiting Researcher in Aalto University School of Arts, Design and Architecture (unfunded position)
 
 **Organisation:** [[org_aalto_university]] (Aalto University)
-**Deadline:** 2027-12-30 (12:00 UTC)
+**Deadline:** 2028-12-30 (12:00 UTC)
 **Location:** unknown
 **Position type:** other
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 386)
+Gate: **uncertain** (days to deadline: 751)
 
 - position country unknown
 - funding/salary not confirmed on the posting

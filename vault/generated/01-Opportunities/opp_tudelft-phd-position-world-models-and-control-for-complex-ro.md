@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 53)
+Gate: **uncertain** (days to deadline: 52)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -82,7 +82,7 @@ CV.
 Cover letter (max. 1 page), describing your motivation for applying and fit for the position.
 Description of your three most relevant achievements (max. 1 page total).
 Academic transcripts (BSc and MSc, with grades).
-You can address your application to Dr. Cosimo Della Santina.
+You can address your application to Dr. Cosimo Della Santina.
 Doing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the
 Graduate Schools Admission Requirements
 .

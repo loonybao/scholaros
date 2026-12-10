@@ -3,18 +3,18 @@ id: opp_varbi-postdoc-in-computational-brain-biomechanics
 type: opportunity
 title: "Postdoc in computational brain biomechanics"
 organisation: "KTH Royal Institute of Technology"
-deadline: 2026-12-11
+deadline: 2027-01-08
 status: open
 eligibility_gate: uncertain
 fit_overall: 9
-urgency: urgent
+urgency: medium
 needs_review: true
 ---
 
 # Postdoc in computational brain biomechanics
 
 **Organisation:** [[org_kth]] (KTH Royal Institute of Technology)
-**Deadline:** 2026-12-11
+**Deadline:** 2027-01-08
 **Location:** Stockholm, Sweden
 **Position type:** postdoc
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 2)
+Gate: **uncertain** (days to deadline: 29)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -107,7 +107,7 @@ Svein Kleiven, sveink@kth.se
 Published
 20.Nov.2026
 Last application date
-11.Dec.2026
+08.Jan.2027
 Login and apply
 Share links
 Return to job vacancies
