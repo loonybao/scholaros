@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-18T15:20:52.094238Z",
-  "updated_at": "2026-12-10T22:29:37.607134Z",
+  "updated_at": "2026-12-11T23:20:52.033603Z",
   "change_history": [
     {
       "ts": "2026-11-18T15:20:52.094394Z",
@@ -224,6 +224,24 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-11T23:10:44.495626Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-11T23:20:52.033603Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -237,9 +255,9 @@
     "evidence_ids": [
       "tudelft/1377828057"
     ],
-    "retrieved_at": "2026-11-18T15:20:52.094030Z",
-    "raw_snapshot_hash": "ab2dc95c5a0ac50098740d9518b44dc7568b86ada520677cf4878232f910435f",
-    "extracted_content_hash": "eb9cf6c6620b7b84eda827f4de2fd417df66a5553bf73a2bde906cf2eaa32147",
+    "retrieved_at": "2026-12-11T23:10:44.494892Z",
+    "raw_snapshot_hash": "080d5634840dde9f78fefaa0b298a848c859925e6e34551cfeda16f3a6dfa045",
+    "extracted_content_hash": "5a690b89821b828d54ee270e567148020ba5c51b946e132909313d9023e7ada7",
     "deadline": "2026-12-11",
     "deadline_note": null,
     "start_date": null,
@@ -322,7 +340,7 @@
     ],
     "fit_overall": 24,
     "urgency": "urgent",
-    "days_to_deadline": 1,
+    "days_to_deadline": 0,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },
