@@ -3,18 +3,18 @@ id: opp_aalto-doctoral-researcher-in-future-ice-conditions-related-r
 type: opportunity
 title: "Doctoral Researcher in future ice conditions related risks on offshore wind and related energy systems"
 organisation: "Aalto University"
-deadline: 2026-12-15
+deadline: 2026-12-31
 status: open
 eligibility_gate: uncertain
 fit_overall: 7
-urgency: urgent
+urgency: high
 needs_review: true
 ---
 
 # Doctoral Researcher in future ice conditions related risks on offshore wind and related energy systems
 
 **Organisation:** [[org_aalto_university]] (Aalto University)
-**Deadline:** 2026-12-15 (12:00 UTC)
+**Deadline:** 2026-12-31 (12:00 UTC)
 **Location:** Espoo, Finland
 **Position type:** phd
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 2)
+Gate: **uncertain** (days to deadline: 16)
 
 - funding/salary not confirmed on the posting
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
@@ -68,7 +68,7 @@ Students in the final year of their master's programme are also welcome to apply
 The expected starting salary for a Doctoral Researcher is approximately 3,100 €/month (gross) and it increases as the Doctoral Researcher progresses in research and studies. Work-life balance and well-being in all aspects of life are essential for us at Aalto.
 Curious to make a difference?
 Please submit your application through our recruitment system
-by December 15, 2026
+by December 31, 2026
 . If you are already working at Aalto, please apply via our internal system Workday. If you are a student or visitor at Aalto University, please apply with your personal email address.  The position will be filled as soon as a suitable candidate is found, so we encourage you to apply early.
 All applications must include the following materials:
 Application cover letter / Motivation letter

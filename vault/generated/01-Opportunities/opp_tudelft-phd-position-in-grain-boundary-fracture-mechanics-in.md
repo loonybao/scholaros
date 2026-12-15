@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-phd-position-in-grain-boundary-fracture-mechanics-in
 type: opportunity
-title: "PhD Position in Grain Boundary Fracture Mechanics in Relation to Impurity Segregation"
+title: "PhD Position Grain Boundary Fracture Mechanics in Relation to Impurity Segregation"
 organisation: "TU Delft"
 deadline: 2027-01-03
 status: open
@@ -11,7 +11,7 @@ urgency: high
 needs_review: true
 ---
 
-# PhD Position in Grain Boundary Fracture Mechanics in Relation to Impurity Segregation
+# PhD Position Grain Boundary Fracture Mechanics in Relation to Impurity Segregation
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2027-01-03
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3204 - €4051 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-in-Grain-Boundary-Fracture-Mechanics-in-Relation-to-Impurity-Segregation-2628-CD/1378918657/
+**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-Grain-Boundary-Fracture-Mechanics-in-Relation-to-Impurity-Segregation-2628-CD/1378918657/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 21)
+Gate: **uncertain** (days to deadline: 19)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 

@@ -3,18 +3,18 @@ id: opp_varbi-doctoral-student-in-mathematics
 type: opportunity
 title: "Doctoral student in mathematics"
 organisation: "KTH Royal Institute of Technology"
-deadline: 2026-12-28
+deadline: 2027-01-15
 status: open
 eligibility_gate: uncertain
 fit_overall: 9
-urgency: high
+urgency: medium
 needs_review: true
 ---
 
 # Doctoral student in mathematics
 
 **Organisation:** [[org_kth]] (KTH Royal Institute of Technology)
-**Deadline:** 2026-12-28
+**Deadline:** 2027-01-15
 **Location:** Stockholm, Sweden
 **Position type:** phd
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 15)
+Gate: **uncertain** (days to deadline: 31)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -136,7 +136,7 @@ Kathlén Kohn, kathlen@kth.se
 Published
 03.Dec.2026
 Last application date
-28.Dec.2026
+15.Jan.2027
 Apply for position
 Share links
 Return to job vacancies

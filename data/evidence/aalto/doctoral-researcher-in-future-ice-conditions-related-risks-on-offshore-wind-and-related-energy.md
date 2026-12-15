@@ -2,7 +2,7 @@
 source: aalto
 native_id: doctoral-researcher-in-future-ice-conditions-related-risks-on-offshore-wind-and-related-energy
 url: https://www.aalto.fi/en/open-positions/doctoral-researcher-in-future-ice-conditions-related-risks-on-offshore-wind-and-related-energy
-retrieved_at: 2026-11-26T16:34:36.661755+00:00
+retrieved_at: 2026-12-15T00:54:40.946130+00:00
 ---
 
 At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future.
@@ -42,7 +42,7 @@ Students in the final year of their master's programme are also welcome to apply
 The expected starting salary for a Doctoral Researcher is approximately 3,100 €/month (gross) and it increases as the Doctoral Researcher progresses in research and studies. Work-life balance and well-being in all aspects of life are essential for us at Aalto.
 Curious to make a difference?
 Please submit your application through our recruitment system
-by December 15, 2026
+by December 31, 2026
 . If you are already working at Aalto, please apply via our internal system Workday. If you are a student or visitor at Aalto University, please apply with your personal email address.  The position will be filled as soon as a suitable candidate is found, so we encourage you to apply early.
 All applications must include the following materials:
 Application cover letter / Motivation letter

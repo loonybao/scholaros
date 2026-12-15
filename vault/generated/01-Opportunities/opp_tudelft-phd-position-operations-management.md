@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 21)
+Gate: **uncertain** (days to deadline: 19)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -77,7 +77,7 @@ For more information about this vacancy, please contact Dr. Stefano Fazi, e-mail
 s.fazi@tudelft.nl
 .
 For information about the application procedure, please contact Olivie Beek, HR advisor, e-mail:
-recruitment-me@tudelft.nl
+recruitment-tbm@tudelft.nl
 .
 This position will be filled within the Department of Engineering Systems and Services, section Transport and Logistics at the Delft University of Technology, Faculty of Technology, Policy and Management.
 Application procedure

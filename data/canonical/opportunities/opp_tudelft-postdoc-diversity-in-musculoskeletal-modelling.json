@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-12-03T06:36:02.595569Z",
-  "updated_at": "2026-12-13T21:22:53.647692Z",
+  "updated_at": "2026-12-15T01:16:23.348008Z",
   "change_history": [
     {
       "ts": "2026-12-03T06:36:02.595731Z",
@@ -134,22 +134,43 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-15T01:03:04.859728Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.apply_url",
+        "official.canonical_url",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at",
+        "official.title"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-15T01:16:23.348008Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
-    "title": "PostDoc Diversity in Musculoskeletal Modelling",
+    "title": "PostDoc Diversity Musculoskeletal Modelling",
     "org_id": "org_tu_delft",
     "lab_org_id": "org_tudelft_faculty-of-mechanical-engineering",
     "source": "tudelft",
     "source_native_id": "1379022657",
-    "canonical_url": "https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-in-Musculoskeletal-Modelling-2628-CD/1379022657/",
-    "apply_url": "https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-in-Musculoskeletal-Modelling-2628-CD/1379022657/",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-Musculoskeletal-Modelling-2628-CD/1379022657/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-Musculoskeletal-Modelling-2628-CD/1379022657/",
     "evidence_ids": [
       "tudelft/1379022657"
     ],
-    "retrieved_at": "2026-12-03T06:36:02.595372Z",
-    "raw_snapshot_hash": "79d2aa1d3c76cc63a71510a8e7e2c607b1d066701587ff0b2bcf022fe9a4b7d8",
-    "extracted_content_hash": "dcd8b0a9b62ae3bf4016fe9d808a18f44e0f50f3d99c7d22342be9a56cec88e8",
+    "retrieved_at": "2026-12-15T01:03:04.859093Z",
+    "raw_snapshot_hash": "c0d3df1065484f0726c15f23cb80c7ff153311f7a319fe4385bbb3fc72fa721e",
+    "extracted_content_hash": "6972f123415355fd7ac456db03763fe3fab91b65f5e0f5660d506854bc5e7932",
     "deadline": "2027-01-11",
     "deadline_note": null,
     "start_date": null,
@@ -245,7 +266,7 @@
     ],
     "fit_overall": 26,
     "urgency": "medium",
-    "days_to_deadline": 29,
+    "days_to_deadline": 27,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

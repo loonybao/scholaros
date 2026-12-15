@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-25T16:59:03.213553Z",
-  "updated_at": "2026-12-13T21:22:53.775679Z",
+  "updated_at": "2026-12-15T01:16:23.450269Z",
   "change_history": [
     {
       "ts": "2026-11-25T16:59:03.213732Z",
@@ -222,22 +222,43 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-15T01:04:44.675194Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.apply_url",
+        "official.canonical_url",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at",
+        "official.title"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-15T01:16:23.450269Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
-    "title": "Postdoc Researcher in Subsurface Imaging and Scanning Electron Microscopy",
+    "title": "Postdoc Researcher Subsurface Imaging and Scanning Electron Microscopy",
     "org_id": "org_tu_delft",
     "lab_org_id": "org_tudelft_faculty-of-applied-sciences",
     "source": "tudelft",
     "source_native_id": "1378464357",
-    "canonical_url": "https://careers.tudelft.nl/job/Delft-Postdoc-Researcher-in-Subsurface-Imaging-and-Scanning-Electron-Microscopy-2628-CD/1378464357/",
-    "apply_url": "https://careers.tudelft.nl/job/Delft-Postdoc-Researcher-in-Subsurface-Imaging-and-Scanning-Electron-Microscopy-2628-CD/1378464357/",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-Postdoc-Researcher-Subsurface-Imaging-and-Scanning-Electron-Microscopy-2628-CD/1378464357/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-Postdoc-Researcher-Subsurface-Imaging-and-Scanning-Electron-Microscopy-2628-CD/1378464357/",
     "evidence_ids": [
       "tudelft/1378464357"
     ],
-    "retrieved_at": "2026-11-26T16:37:03.141807Z",
-    "raw_snapshot_hash": "a52902f777f3d4b31850afbe276bca7ff86799a0d0bb51cf9095f5a20fc24db2",
-    "extracted_content_hash": "7f3a3e7709e353e1dbec20a6d4b9b06e8591f832981400ca41df2ad61da7dc8e",
+    "retrieved_at": "2026-12-15T01:04:44.674584Z",
+    "raw_snapshot_hash": "836b603dad4e67babbd442de800b32217cf80970674fe3c0ce54962a189df476",
+    "extracted_content_hash": "013252ebfb956666ebc25e8f7b10c89d8b9a3a132bf227c0dec004d569f7ab9b",
     "deadline": "2026-12-31",
     "deadline_note": null,
     "start_date": null,
@@ -328,7 +349,7 @@
     ],
     "fit_overall": 12,
     "urgency": "high",
-    "days_to_deadline": 18,
+    "days_to_deadline": 16,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

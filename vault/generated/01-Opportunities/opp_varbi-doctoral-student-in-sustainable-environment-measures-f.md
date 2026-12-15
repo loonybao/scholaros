@@ -3,18 +3,18 @@ id: opp_varbi-doctoral-student-in-sustainable-environment-measures-f
 type: opportunity
 title: "Doctoral student in sustainable environment measures for hydro power"
 organisation: "KTH Royal Institute of Technology"
-deadline: 2026-12-31
+deadline: 2027-01-31
 status: open
 eligibility_gate: uncertain
 fit_overall: not-analyzed
-urgency: high
+urgency: low
 needs_review: true
 ---
 
 # Doctoral student in sustainable environment measures for hydro power
 
 **Organisation:** [[org_kth]] (KTH Royal Institute of Technology)
-**Deadline:** 2026-12-31
+**Deadline:** 2027-01-31
 **Location:** Stockholm, Sweden
 **Position type:** phd
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 18)
+Gate: **uncertain** (days to deadline: 47)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -125,7 +125,7 @@ Mikael Amelin, amelin@kth.se
 Published
 10.Dec.2026
 Last application date
-31.Dec.2026
+31.Jan.2027
 Apply for position
 Share links
 Return to job vacancies

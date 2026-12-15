@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-postdoc-diversity-in-musculoskeletal-modelling
 type: opportunity
-title: "PostDoc Diversity in Musculoskeletal Modelling"
+title: "PostDoc Diversity Musculoskeletal Modelling"
 organisation: "TU Delft"
 deadline: 2027-01-11
 status: open
@@ -11,7 +11,7 @@ urgency: medium
 needs_review: true
 ---
 
-# PostDoc Diversity in Musculoskeletal Modelling
+# PostDoc Diversity Musculoskeletal Modelling
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2027-01-11
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3706 - €5760 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-in-Musculoskeletal-Modelling-2628-CD/1379022657/
+**Official source:** https://careers.tudelft.nl/job/Delft-PostDoc-Diversity-Musculoskeletal-Modelling-2628-CD/1379022657/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 29)
+Gate: **uncertain** (days to deadline: 27)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 

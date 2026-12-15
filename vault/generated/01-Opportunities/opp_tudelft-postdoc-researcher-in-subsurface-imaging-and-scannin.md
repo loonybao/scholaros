@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-postdoc-researcher-in-subsurface-imaging-and-scannin
 type: opportunity
-title: "Postdoc Researcher in Subsurface Imaging and Scanning Electron Microscopy"
+title: "Postdoc Researcher Subsurface Imaging and Scanning Electron Microscopy"
 organisation: "TU Delft"
 deadline: 2026-12-31
 status: open
@@ -11,7 +11,7 @@ urgency: high
 needs_review: true
 ---
 
-# Postdoc Researcher in Subsurface Imaging and Scanning Electron Microscopy
+# Postdoc Researcher Subsurface Imaging and Scanning Electron Microscopy
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2026-12-31
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3706 - €5760 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-Postdoc-Researcher-in-Subsurface-Imaging-and-Scanning-Electron-Microscopy-2628-CD/1378464357/
+**Official source:** https://careers.tudelft.nl/job/Delft-Postdoc-Researcher-Subsurface-Imaging-and-Scanning-Electron-Microscopy-2628-CD/1378464357/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 18)
+Gate: **uncertain** (days to deadline: 16)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
