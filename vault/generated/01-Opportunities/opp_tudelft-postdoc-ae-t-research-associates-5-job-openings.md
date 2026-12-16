@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 29)
+Gate: **uncertain** (days to deadline: 28)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -66,7 +66,8 @@ APPLY HERE
 - 4178
 This is a full-time, on-campus position. Although remote working a few days per week is common, we expect you to be an active member of our research community and participate in activities on campus.
 Job requirements
-You hold a doctoral degree in a relevant discipline, such as architectural engineering, civil engineering or building science.
+You already hold a doctoral degree (as of January 13)
+in a relevant discipline, such as architectural engineering, civil engineering or building science.
 You have experience with scientific publications and research funding acquisition.
 You are able to foster collaborations, work in interdisciplinary teams and facilitate communication.
 You are curious, resilient and team-oriented, and open to taking on new challenges.

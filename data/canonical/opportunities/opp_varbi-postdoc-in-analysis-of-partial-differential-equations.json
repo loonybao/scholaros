@@ -1,0 +1,84 @@
+{
+  "id": "opp_varbi-postdoc-in-analysis-of-partial-differential-equations",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-16T02:12:59.111155Z",
+  "updated_at": "2026-12-16T02:22:21.013339Z",
+  "change_history": [
+    {
+      "ts": "2026-12-16T02:12:59.111317Z",
+      "actor": "collector:varbi",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-16T02:22:21.013339Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Postdoc in Analysis of Partial Differential Equations",
+    "org_id": "org_kth",
+    "lab_org_id": null,
+    "source": "varbi",
+    "source_native_id": "kth-1001821",
+    "canonical_url": "https://kth.varbi.com/en/what:job/jobID:1001821/",
+    "apply_url": null,
+    "evidence_ids": [
+      "varbi/kth-1001821"
+    ],
+    "retrieved_at": "2026-12-16T02:12:59.110935Z",
+    "raw_snapshot_hash": "430a6a1ed26b3cb8ea08c0c049d706640165df98e10fe46cbfc9c51d8ba15be2",
+    "extracted_content_hash": "d208c55e6179e8465098945296d3265233823916f2770d6d9d2471abd051dacd",
+    "deadline": "2027-01-15",
+    "deadline_note": null,
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": null,
+    "position_type": "postdoc",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Stockholm, Sweden",
+    "language_requirements": [],
+    "nationality_restrictions_status": "ambiguous",
+    "nationality_restrictions_text": "Posting mentions: …y-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security…",
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Postdoc in Analysis of Partial Differential Equations\nLogin and apply\nKTH Royal Institute of Technology, School of Engineering Sciences\nJob description\nA postdoctoral position is offered within the Partial Differential Equations research group in the Department of Mathematics at KTH. The projects will primarily take place under the supervision Assistant Prof.\nSunghan Kim\nand will involve the study of nonlinear partial differential equations (PDE) and related topics, including calculus of variations, free boundary problems, or other topics consistent with the research interests of the supervisor.\nQualifications\nRequirements\nA doctoral degree or an equivalent foreign degree. This eligibility requirement must be met no later than the time the employment decision is made.\nProficiency in English, both written and spoken as this will be required in day-to-day work.\nPreferred qualifications\nA doctoral degree or an equivalent foreign degree, obtained within the last three years prior to the application deadline\nResearch expertise\nTeaching abilities\nCollaborative abilities\nIndependence\nAwareness of diversity and equal opportunity issues, with specific focus on gender equality\nGreat emphasis will be placed on personal skills.\nJoin us at KTH\nKTH shapes the future through education, research and innovation. As a leading international technical university, we play an active role in advancing the transition towards a sustainable society. At KTH, you have the opportunity to grow and develop in a creative and dynamic environment, with good working conditions and attractive benefits. Equality, diversity and equal opportunities are essential to quality and form an integral part of KTH’s core values as a university and public authority.\nLearn more about our benefits and what it's like to work and grow at KTH.\nTrade union representatives\nContact information to\ntrade union representatives.\nTo apply for the position\nLog into KTH's recruitment system to apply for this position. You are responsible for ensuring that your application is complete according to the instructions in the ad.\nThe application must include:\nCV and any relevant professional experience and knowledge.\nCopy of diplomas and grades from your previous university studies. Translations into English or Swedish if the original documents have not been issued in any of these languages.\nResearch statement with a brief account of why you want to conduct research, your academic interests and how they relate to your previous studies and future goals. Maximally two pages long.\nContact information for three references.\nYour complete application must be received at KTH no later than the last day of application, midnight CET/CEST (Central European Time/Central European Summer Time).\nAbout the employment\nThe position offered is for, at the most, two years.\nA\nposition as a postdoctoral fellow\nis a time-limited qualified appointment focusing mainly on research, intended as a first career step after a dissertation.\nOther information\nFor\ninformation about processing of personal data\nin the recruitment process.\nIt may be the case that a position at KTH is classified as a security-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security clearance.\nWe firmly decline all contact with staffing and recruitment agencies and job ad salespersons.\nDisclaimer: In case of discrepancy between the Swedish original and the English translation of the job announcement, the Swedish version takes precedence.\nType of employment\nTemporary position\nContract type\nFull time\nFirst day of employment\nSeptember 1 2027 or according to agreement\nSalary\nMonthly salary\nNumber of positions\n1\nFull-time equivalent\n100 %\nCity\nStockholm\nCounty\nStockholms län\nCountry\nSweden\nReference number\nPA-2026-4410\nContact\nSunghan Kim, sunghan@kth.se\nPublished\n15.Dec.2026\nLast application date\n15.Jan.2027\nLogin and apply\nShare links\nReturn to job vacancies"
+  },
+  "ai": null,
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "posting mentions possible nationality/export-control restrictions — verify which roles are affected",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": null,
+    "urgency": "medium",
+    "days_to_deadline": 30,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 31)
+Gate: **uncertain** (days to deadline: 30)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -77,8 +77,8 @@ Are you interested in this vacancy? Please apply no later than
 15 January 2027
 via the application button and upload the following documents:
 Curriculum vitae (maximum three pages), including education, relevant work and research experience, and technical skills. You can address your application to Ranjith Soman.
-Contact details of two references who may be contacted later in the selection process. Reference letters are not required at this stage.
-Research portfolio website. Submit a link to a publicly accessible website, for example using GitHub Pages or a similar platform. Please submit the link in place/instead of a traditional PDF cover letter. Your portfolio should include the following sections, in this order:
+Applicants selected for an interview will be asked to provide contact information of at least 2 references.
+Research portfolio website. Submit a link to a publicly accessible website, for example using GitHub Pages or a similar platform. Please submit the link in the designated question field of the online application form. Your portfolio should include the following sections, in this order:
 Profile: Your master’s degree, discipline, university, thesis title, and earliest possible starting date.
 Motivation: A short statement explaining why you are interested in this PhD position and in applying your skills to the built environment.
 Technical skills: A table of the programming languages, machine-learning frameworks, and computational tools you have used. For each, identify a past project in which you used it and provide a link to a repository, thesis, or demonstration where available. Suggested column headings: Language, framework, or tool; Past project; Evidence.

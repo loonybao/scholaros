@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-11-12T14:58:32.482112Z",
-  "updated_at": "2026-12-15T01:16:23.697777Z",
+  "updated_at": "2026-12-16T02:22:21.239742Z",
   "change_history": [
     {
       "ts": "2026-11-12T14:58:32.482280Z",
@@ -296,6 +296,27 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-16T02:21:41.064751Z",
+      "actor": "collector:varbi",
+      "fields_changed": [
+        "official.deadline",
+        "official.description_text",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-16T02:22:21.239742Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -309,10 +330,10 @@
     "evidence_ids": [
       "varbi/kth-988497"
     ],
-    "retrieved_at": "2026-11-12T14:58:32.481130Z",
-    "raw_snapshot_hash": "3905d62b1e5d96e6fa5fa543128d4ff2ca56a8ea57aba7c988d8922627ff7232",
-    "extracted_content_hash": "3016ba085bfdb77261404352c2dd9397aac48e4413c34a3e2acbbfb2a195d32d",
-    "deadline": "2026-12-20",
+    "retrieved_at": "2026-12-16T02:21:41.064139Z",
+    "raw_snapshot_hash": "5ca2b0cef208153140875d0deddd9125e6948ed3ba6109e1096c7b3de1b9ef89",
+    "extracted_content_hash": "d668ba388e28ba026c0d754839bc6b165ddcff737c68ebafc672c784961a3d38",
+    "deadline": "2027-01-20",
     "deadline_note": null,
     "start_date": null,
     "start_date_value": null,
@@ -330,7 +351,7 @@
     "mobility_requirement_status": "none_stated",
     "mobility_requirement_text": null,
     "status": "open",
-    "description_text": "Researcher in power electronics and EV charging infrastructure\nApply for position\nKTH Royal Institute of Technology, School of Electrical Engineering and Computer Science\nJob description\nThe electrification of heavy-duty transportation requires next-generation charging infrastructure capable of delivering fast, efficient, and reliable charging.\nThis project focuses on the design, modeling, control, and hardware development of fast charging systems for heavy-duty electric vehicles. The research covers high-power power electronic converters, system-level modeling, control strategies, grid integration, the coordination of mobile energy storage.\nThis project is funded by Sweden's Innovation Agency, in collaboration with City of Stockholm, Hitachi Energy, Vattenfall, etc.\nQualifications\nRequirements\nA doctoral degree or an equivalent foreign degree\nStrong expertise in at least one of the following topics: power electronics hardware, EV charging converter design, or EV charging management\nKnowledge of diversity and equal opportunity issues, with specific focus on gender equality\nResearch expertise in power electronics or power system\nCollaborative abilities\nIndependence\nPreferred qualifications\nExperience with hardware development\nStrong publication records in top IEEE Transactions\nStrong self-motivation in research\nGreat emphasis will be placed on personal skills.\nJoin us at KTH\nKTH shapes the future through education, research and innovation. As a leading international technical university, we play an active role in advancing the transition towards a sustainable society. At KTH, you have the opportunity to grow and develop in a creative and dynamic environment, with good working conditions and attractive benefits. Equality, diversity and equal opportunities are essential to quality and form an integral part of KTH’s core values as a university and public authority.\nLearn more about our benefits and what it's like to work and grow at KTH\n.\nTrade union representatives\nContact information to\ntrade union representatives\n.\nTo apply for the position\nLog into KTH's recruitment system in order to apply for this position. You are responsible to ensure that your application is complete according to the instructions in the ad.\nThe application must include:\nCV including relevant professional experience and knowledge.\nCopy of diplomas and grades from your previous university studies. Translations into English or Swedish if the original documents have not been issued in any of these languages.\nResearch statement about your previous research achievement (2 pages) and your research plan (2-3 pages).\nYour complete application must be received by KTH no later than the last day of application, midnight CET/CEST (Central European Time/Central European Summer Time).\nAbout the employment\nThe employment is valid for a limited time according to the agreement - for up to 12 months, with access according to agreement.\nOther information\nFor\ninformation about processing of personal data\nin the recruitment process.\nIt may be the case that a position at KTH is classified as a security-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security clearance.\nWe firmly decline all contact with staffing and recruitment agencies and job ad salespersons.\nDisclaimer:\nIn case of discrepancy between the Swedish original and the English translation of the job announcement, the Swedish version takes precedence\nType of employment\nSpecial fixed-term employment\nContract type\nFull time\nFirst day of employment\nAccording to agreement\nSalary\nMonthly salary\nNumber of positions\n1\nFull-time equivalent\n100%\nCity\nStockholm\nCounty\nStockholms län\nCountry\nSweden\nReference number\nPA-2026-3859\nContact\nQianwen Xu, qianwenx@kth.se\nPublished\n12.Nov.2026\nLast application date\n20.Dec.2026\nApply for position\nShare links\nReturn to job vacancies"
+    "description_text": "Researcher in power electronics and EV charging infrastructure\nApply for position\nKTH Royal Institute of Technology, School of Electrical Engineering and Computer Science\nJob description\nThe electrification of heavy-duty transportation requires next-generation charging infrastructure capable of delivering fast, efficient, and reliable charging.\nThis project focuses on the design, modeling, control, and hardware development of fast charging systems for heavy-duty electric vehicles. The research covers high-power power electronic converters, system-level modeling, control strategies, grid integration, the coordination of mobile energy storage.\nThis project is funded by Sweden's Innovation Agency, in collaboration with City of Stockholm, Hitachi Energy, Vattenfall, etc.\nQualifications\nRequirements\nA doctoral degree or an equivalent foreign degree\nStrong expertise in at least one of the following topics: power electronics hardware, EV charging converter design, or EV charging management\nKnowledge of diversity and equal opportunity issues, with specific focus on gender equality\nResearch expertise in power electronics or power system\nCollaborative abilities\nIndependence\nPreferred qualifications\nExperience with hardware development\nStrong publication records in top IEEE Transactions\nStrong self-motivation in research\nGreat emphasis will be placed on personal skills.\nJoin us at KTH\nKTH shapes the future through education, research and innovation. As a leading international technical university, we play an active role in advancing the transition towards a sustainable society. At KTH, you have the opportunity to grow and develop in a creative and dynamic environment, with good working conditions and attractive benefits. Equality, diversity and equal opportunities are essential to quality and form an integral part of KTH’s core values as a university and public authority.\nLearn more about our benefits and what it's like to work and grow at KTH\n.\nTrade union representatives\nContact information to\ntrade union representatives\n.\nTo apply for the position\nLog into KTH's recruitment system in order to apply for this position. You are responsible to ensure that your application is complete according to the instructions in the ad.\nThe application must include:\nCV including relevant professional experience and knowledge.\nCopy of diplomas and grades from your previous university studies. Translations into English or Swedish if the original documents have not been issued in any of these languages.\nResearch statement about your previous research achievement (2 pages) and your research plan (2-3 pages).\nYour complete application must be received by KTH no later than the last day of application, midnight CET/CEST (Central European Time/Central European Summer Time).\nAbout the employment\nThe employment is valid for a limited time according to the agreement - for up to 12 months, with access according to agreement.\nOther information\nFor\ninformation about processing of personal data\nin the recruitment process.\nIt may be the case that a position at KTH is classified as a security-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security clearance.\nWe firmly decline all contact with staffing and recruitment agencies and job ad salespersons.\nDisclaimer:\nIn case of discrepancy between the Swedish original and the English translation of the job announcement, the Swedish version takes precedence\nType of employment\nSpecial fixed-term employment\nContract type\nFull time\nFirst day of employment\nAccording to agreement\nSalary\nMonthly salary\nNumber of positions\n1\nFull-time equivalent\n100%\nCity\nStockholm\nCounty\nStockholms län\nCountry\nSweden\nReference number\nPA-2026-3859\nContact\nQianwen Xu, qianwenx@kth.se\nPublished\n12.Nov.2026\nLast application date\n20.Jan.2027\nApply for position\nShare links\nReturn to job vacancies"
   },
   "ai": {
     "summary": "Research position at KTH focusing on design, modeling, control, and hardware development of fast charging systems for heavy-duty electric vehicles. Work covers high-power power electronic converters, system-level modeling, control strategies, grid integration, and mobile energy storage coordination. Funded by Sweden's Innovation Agency in collaboration with industry partners.",
@@ -405,8 +426,8 @@
       "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
     ],
     "fit_overall": 6,
-    "urgency": "urgent",
-    "days_to_deadline": 5,
+    "urgency": "medium",
+    "days_to_deadline": 35,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

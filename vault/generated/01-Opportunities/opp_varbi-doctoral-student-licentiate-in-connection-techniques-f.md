@@ -3,18 +3,18 @@ id: opp_varbi-doctoral-student-licentiate-in-connection-techniques-f
 type: opportunity
 title: "Doctoral student (licentiate) in connection techniques for timber structures"
 organisation: "KTH Royal Institute of Technology"
-deadline: 2026-12-28
+deadline: 2027-01-08
 status: open
 eligibility_gate: uncertain
 fit_overall: 6
-urgency: high
+urgency: medium
 needs_review: true
 ---
 
 # Doctoral student (licentiate) in connection techniques for timber structures
 
 **Organisation:** [[org_kth]] (KTH Royal Institute of Technology)
-**Deadline:** 2026-12-28
+**Deadline:** 2027-01-08
 **Location:** Stockholm, Sweden
 **Position type:** phd
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 13)
+Gate: **uncertain** (days to deadline: 23)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -127,7 +127,7 @@ Roberto Crocetti, crocetti@kth.se
 Published
 03.Dec.2026
 Last application date
-28.Dec.2026
+08.Jan.2027
 Apply for position
 Share links
 Return to job vacancies

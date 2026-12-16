@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-10-12T14:46:21.752947Z",
-  "updated_at": "2026-12-15T01:16:22.768477Z",
+  "updated_at": "2026-12-16T02:22:20.226933Z",
   "change_history": [
     {
       "ts": "2026-10-12T14:46:21.753126Z",
@@ -529,6 +529,18 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-16T02:22:20.226933Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_gate",
+        "derived.eligibility_reasons",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -634,16 +646,14 @@
     "analysis_input_hash": "d62f457631f0df466f7632ddbee772d6f8d47ae9e5a11ae70baf18896f84d78d"
   },
   "derived": {
-    "eligibility_gate": "uncertain",
+    "eligibility_gate": "fail",
     "eligibility_reasons": [
-      "funding/salary not confirmed on the posting",
-      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source",
-      "posting hints at a mobility/residence-history rule — verify the exact condition"
+      "application deadline has passed"
     ],
     "fit_overall": 14,
-    "urgency": "urgent",
-    "days_to_deadline": 0,
-    "needs_review": true,
+    "urgency": "none",
+    "days_to_deadline": -1,
+    "needs_review": false,
     "timing_assessment": "timing_unknown"
   },
   "manual": {

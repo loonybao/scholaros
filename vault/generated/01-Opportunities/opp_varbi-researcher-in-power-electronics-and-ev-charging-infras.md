@@ -3,18 +3,18 @@ id: opp_varbi-researcher-in-power-electronics-and-ev-charging-infras
 type: opportunity
 title: "Researcher in power electronics and EV charging infrastructure"
 organisation: "KTH Royal Institute of Technology"
-deadline: 2026-12-20
+deadline: 2027-01-20
 status: open
 eligibility_gate: uncertain
 fit_overall: 6
-urgency: urgent
+urgency: medium
 needs_review: true
 ---
 
 # Researcher in power electronics and EV charging infrastructure
 
 **Organisation:** [[org_kth]] (KTH Royal Institute of Technology)
-**Deadline:** 2026-12-20
+**Deadline:** 2027-01-20
 **Location:** Stockholm, Sweden
 **Position type:** other
 **Salary:** not stated
@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 5)
+Gate: **uncertain** (days to deadline: 35)
 
 - funding/salary not confirmed on the posting
 - posting mentions possible nationality/export-control restrictions — verify which roles are affected
@@ -102,7 +102,7 @@ Qianwen Xu, qianwenx@kth.se
 Published
 12.Nov.2026
 Last application date
-20.Dec.2026
+20.Jan.2027
 Apply for position
 Share links
 Return to job vacancies
