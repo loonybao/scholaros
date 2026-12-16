@@ -1,47 +1,47 @@
 {
   "tampere": {
-    "last_run": "2026-12-16T02:03:07.364207+00:00",
-    "last_success": "2026-12-16T02:03:07.364207+00:00",
+    "last_run": "2026-12-16T16:52:19.474068+00:00",
+    "last_success": "2026-12-16T16:52:19.474068+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 12,
+      "fetched": 15,
       "relevant": 9,
       "created": 0,
       "updated": 0,
       "unchanged": 9,
-      "candidates": 0,
-      "skipped_irrelevant": 3
+      "candidates": 1,
+      "skipped_irrelevant": 5
     }
   },
   "aalto": {
-    "last_run": "2026-12-16T02:02:10.216511+00:00",
-    "last_success": "2026-12-16T02:02:10.216511+00:00",
+    "last_run": "2026-12-16T16:51:23.985688+00:00",
+    "last_success": "2026-12-16T16:51:23.985688+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 33,
-      "relevant": 19,
+      "fetched": 30,
+      "relevant": 17,
       "created": 0,
       "updated": 0,
-      "unchanged": 19,
+      "unchanged": 17,
       "candidates": 1,
-      "skipped_irrelevant": 13
+      "skipped_irrelevant": 12
     }
   },
   "tudelft": {
-    "last_run": "2026-12-16T02:12:40.443601+00:00",
-    "last_success": "2026-12-16T02:12:40.443601+00:00",
+    "last_run": "2026-12-16T17:02:27.116706+00:00",
+    "last_success": "2026-12-16T17:02:27.116706+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 92,
-      "relevant": 48,
-      "created": 5,
-      "updated": 2,
-      "unchanged": 41,
-      "candidates": 4,
-      "skipped_irrelevant": 40
+      "fetched": 97,
+      "relevant": 51,
+      "created": 3,
+      "updated": 0,
+      "unchanged": 48,
+      "candidates": 5,
+      "skipped_irrelevant": 41
     }
   },
   "euraxess": {
@@ -60,18 +60,18 @@
     }
   },
   "varbi": {
-    "last_run": "2026-12-16T02:22:19.002796+00:00",
-    "last_success": "2026-12-16T02:22:19.002796+00:00",
+    "last_run": "2026-12-16T17:12:30.391488+00:00",
+    "last_success": "2026-12-16T17:12:30.391488+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 98,
-      "relevant": 61,
-      "created": 1,
-      "updated": 2,
-      "unchanged": 58,
+      "fetched": 102,
+      "relevant": 64,
+      "created": 3,
+      "updated": 0,
+      "unchanged": 61,
       "candidates": 5,
-      "skipped_irrelevant": 32
+      "skipped_irrelevant": 33
     }
   }
 }
