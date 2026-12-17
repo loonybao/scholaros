@@ -1,0 +1,84 @@
+{
+  "id": "opp_varbi-researcher-in-flexibility-and-energy-management-of-hea",
+  "entity_type": "opportunity",
+  "schema_version": 10,
+  "created_at": "2026-12-17T12:49:31.137641Z",
+  "updated_at": "2026-12-17T12:59:16.756880Z",
+  "change_history": [
+    {
+      "ts": "2026-12-17T12:49:31.137843Z",
+      "actor": "collector:varbi",
+      "fields_changed": [
+        "*created*"
+      ],
+      "note": "discovered by collector"
+    },
+    {
+      "ts": "2026-12-17T12:59:16.756880Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.eligibility_reasons",
+        "derived.needs_review",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
+    }
+  ],
+  "official": {
+    "title": "Researcher in flexibility and energy management of heavy-duty charging hubs",
+    "org_id": "org_kth",
+    "lab_org_id": null,
+    "source": "varbi",
+    "source_native_id": "kth-1003418",
+    "canonical_url": "https://kth.varbi.com/en/what:job/jobID:1003418/",
+    "apply_url": null,
+    "evidence_ids": [
+      "varbi/kth-1003418"
+    ],
+    "retrieved_at": "2026-12-17T12:49:31.137394Z",
+    "raw_snapshot_hash": "585112dfb0ba9bedc975b370352eb858d487ec8e996e3643f345b677b3fb7486",
+    "extracted_content_hash": "df235a706cb223c6f1399547a87aaf8da72dc4fadeaf87f3a45932ca7e32cf42",
+    "deadline": "2027-02-20",
+    "deadline_note": null,
+    "start_date": null,
+    "start_date_value": null,
+    "start_date_negotiable": null,
+    "completed_degree_required_before_start": null,
+    "posted_date": null,
+    "position_type": "other",
+    "funding": null,
+    "salary_text": null,
+    "duration_text": null,
+    "location": "Stockholm, Sweden",
+    "language_requirements": [],
+    "nationality_restrictions_status": "ambiguous",
+    "nationality_restrictions_text": "Posting mentions: …y-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security…",
+    "mobility_requirement_status": "none_stated",
+    "mobility_requirement_text": null,
+    "status": "open",
+    "description_text": "Researcher in flexibility and energy management of heavy-duty charging hubs\nApply for position\nKTH Royal Institute of Technology, School of Electrical Engineering and Computer Science\nJob description\nThe rapid electrification of heavy-duty transport introduce significant challenges to grid capacity, power system operation, and energy management. Heavy-duty charging hubs, integrating high-power charging infrastructure, energy storage, renewable energy resources, and charging loads, offer significant potential to enhance grid flexibility and facilitate transport electrification.\nThis research project aims to develop advanced planning, operation, and energy management methods for heavy-duty charging hubs to maximize their flexibility and facilitate their integration into modern power systems with guaranteed power systems constraints and charging demand.\nThe project is funded by Swedish Energy Agency in collaboration with Skellefteå kraft, Hitachi Energy, WSP, Scania. The researcher will join the Intelligent Sustainable Grid (ISG) Lab at KTH in close collaboration with industrial partners.\nQualifications\nRequirements\nA doctoral degree or an equivalent foreign degree\nResearch expertise in at least one of the following topics: power systems, energy markets, AI/digitalization,  power electronics\nVery good knowledge in English, both written and verbal, as it is required in daily work.\nStrong programming experience in Python/Matlab, or power electronics hardware\nPreferred qualifications\nExperience in digital platform development (e.g., energy trading and energy management platform), or power electronics hardware platform is preferred\nCollaborative abilities\nIndependence\nKnowledge of diversity and equal opportunity issues, with specific focus on gender equality\nGreat emphasis will be placed on personal skills.\nJoin us at KTH\nKTH shapes the future through education, research and innovation. As a leading international technical university, we play an active role in advancing the transition towards a sustainable society. At KTH, you have the opportunity to grow and develop in a creative and dynamic environment, with good working conditions and attractive benefits. Equality, diversity and equal opportunities are essential to quality and form an integral part of KTH’s core values as a university and public authority.\nLearn more about our benefits and what it's like to work and grow at KTH\n.\nTrade union representatives\nContact information to\ntrade union representatives\n.\nTo apply for the position\nLog into KTH's recruitment system in order to apply for this position. You are responsible to ensure that your application is complete according to the instructions in the ad.\nThe application must include:\nCV including relevant professional experience and knowledge.\nCopy of diplomas and grades from your previous university studies. Translations into English or Swedish if the original documents have not been issued in any of these languages.\nResearch statement on previous research achievements (2 pages) and research plan (3 pages)\nYour complete application must be received by KTH no later than the last day of application, midnight CET/CEST (Central European Time/Central European Summer Time).\nAbout the employment\nThe employment is valid for a limited time according to the agreement - for up to 12 months, with access according to agreement.\nOther information\nFor\ninformation about processing of personal data\nin the recruitment process.\nIt may be the case that a position at KTH is classified as a security-sensitive role in accordance with the Protective Security Act (2018:585). If this applies to the specific position, a security clearance will be conducted for the applicant in accordance with the same law with the applicant's consent. In such cases, a prerequisite for employment is that the applicant is approved following the security clearance.\nWe firmly decline all contact with staffing and recruitment agencies and job ad salespersons.\nDisclaimer:\nIn case of discrepancy between the Swedish original and the English translation of the job announcement, the Swedish version takes precedence\nType of employment\nSpecial fixed-term employment\nContract type\nFull time\nFirst day of employment\nAccording to agreement\nSalary\nMonthly salary\nNumber of positions\n1\nFull-time equivalent\n100 %\nCity\nStockholm\nCounty\nStockholms län\nCountry\nSweden\nReference number\nPA-2026-4479\nContact\nQianwen Xu, qianwenx@kth.se\nPublished\n17.Dec.2026\nLast application date\n20.Feb.2027\nApply for position\nShare links\nReturn to job vacancies"
+  },
+  "ai": null,
+  "derived": {
+    "eligibility_gate": "uncertain",
+    "eligibility_reasons": [
+      "funding/salary not confirmed on the posting",
+      "posting mentions possible nationality/export-control restrictions — verify which roles are affected",
+      "whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source"
+    ],
+    "fit_overall": null,
+    "urgency": "low",
+    "days_to_deadline": 65,
+    "needs_review": true,
+    "timing_assessment": "timing_unknown"
+  },
+  "manual": {
+    "notes": "",
+    "tags": [],
+    "eligibility_override": null,
+    "priority_override": null,
+    "user_status": null,
+    "hidden": false
+  }
+}

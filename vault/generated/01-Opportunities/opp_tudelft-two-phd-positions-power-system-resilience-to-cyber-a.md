@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-two-phd-positions-power-system-resilience-to-cyber-a
 type: opportunity
-title: "Two PhD positions Power System Resilience to Cyber Attacks Using AI"
+title: "Two PhD Positions Power System Resilience to Cyber Attacks Using AI"
 organisation: "TU Delft"
 deadline: 2027-01-17
 status: open
@@ -11,7 +11,7 @@ urgency: medium
 needs_review: true
 ---
 
-# Two PhD positions Power System Resilience to Cyber Attacks Using AI
+# Two PhD Positions Power System Resilience to Cyber Attacks Using AI
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2027-01-17
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3204 - €4051 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/
+**Official source:** https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 32)
+Gate: **uncertain** (days to deadline: 31)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 

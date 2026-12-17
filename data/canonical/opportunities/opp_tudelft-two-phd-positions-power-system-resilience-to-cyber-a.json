@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-12-16T02:04:34.087820Z",
-  "updated_at": "2026-12-16T02:22:20.881384Z",
+  "updated_at": "2026-12-17T12:59:16.482566Z",
   "change_history": [
     {
       "ts": "2026-12-16T02:04:34.088002Z",
@@ -23,22 +23,43 @@
         "derived.urgency"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-17T12:41:40.316650Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.apply_url",
+        "official.canonical_url",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at",
+        "official.title"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-17T12:59:16.482566Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
-    "title": "Two PhD positions Power System Resilience to Cyber Attacks Using AI",
+    "title": "Two PhD Positions Power System Resilience to Cyber Attacks Using AI",
     "org_id": "org_tu_delft",
     "lab_org_id": "org_tudelft_faculty-of-electrical-engineering-mathematics-comp",
     "source": "tudelft",
     "source_native_id": "1380173357",
-    "canonical_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/",
-    "apply_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/",
     "evidence_ids": [
       "tudelft/1380173357"
     ],
-    "retrieved_at": "2026-12-16T02:04:34.087594Z",
-    "raw_snapshot_hash": "aaf942b79341c3e92a2c354884309b26c1bf2839f20d65a78e012b1b0c9a8434",
-    "extracted_content_hash": "9d6c36ba209bd495c7acdf28d8a1a66b8e09c5bb3d5b6fa6351c920655e8cfdf",
+    "retrieved_at": "2026-12-17T12:41:40.316062Z",
+    "raw_snapshot_hash": "0d88367a24a5219bcd1ead0dd61aaa109d1ba41e1b4e1b0820df1b57aa0a0f9a",
+    "extracted_content_hash": "e1bd9ecea4b90b28b6b680851e7d5a34118b2bf59597810beba42ae2965e41b4",
     "deadline": "2027-01-17",
     "deadline_note": null,
     "start_date": null,
@@ -67,7 +88,7 @@
     ],
     "fit_overall": null,
     "urgency": "medium",
-    "days_to_deadline": 32,
+    "days_to_deadline": 31,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

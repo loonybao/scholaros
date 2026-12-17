@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-two-phd-positions-cyber-security-of-digital-substati
 type: opportunity
-title: "Two PhD positions Cyber Security of Digital Substations for Power Grids Using AI"
+title: "Two PhD Positions Cyber Security of Digital Substations for Power Grids Using AI"
 organisation: "TU Delft"
 deadline: 2027-01-17
 status: open
@@ -11,7 +11,7 @@ urgency: medium
 needs_review: true
 ---
 
-# Two PhD positions Cyber Security of Digital Substations for Power Grids Using AI
+# Two PhD Positions Cyber Security of Digital Substations for Power Grids Using AI
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2027-01-17
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3204 - €4051 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/
+**Official source:** https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 32)
+Gate: **uncertain** (days to deadline: 31)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 

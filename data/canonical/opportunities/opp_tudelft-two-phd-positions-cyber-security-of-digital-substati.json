@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-12-16T02:04:23.069541Z",
-  "updated_at": "2026-12-16T02:22:20.878797Z",
+  "updated_at": "2026-12-17T12:59:16.479796Z",
   "change_history": [
     {
       "ts": "2026-12-16T02:04:23.069703Z",
@@ -23,22 +23,43 @@
         "derived.urgency"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-17T12:41:18.570693Z",
+      "actor": "collector:tudelft",
+      "fields_changed": [
+        "official.apply_url",
+        "official.canonical_url",
+        "official.extracted_content_hash",
+        "official.raw_snapshot_hash",
+        "official.retrieved_at",
+        "official.title"
+      ],
+      "note": "official facts refreshed"
+    },
+    {
+      "ts": "2026-12-17T12:59:16.479796Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
-    "title": "Two PhD positions Cyber Security of Digital Substations for Power Grids Using AI",
+    "title": "Two PhD Positions Cyber Security of Digital Substations for Power Grids Using AI",
     "org_id": "org_tu_delft",
     "lab_org_id": "org_tudelft_faculty-of-electrical-engineering-mathematics-comp",
     "source": "tudelft",
     "source_native_id": "1380173557",
-    "canonical_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/",
-    "apply_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/",
+    "canonical_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/",
+    "apply_url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/",
     "evidence_ids": [
       "tudelft/1380173557"
     ],
-    "retrieved_at": "2026-12-16T02:04:23.069317Z",
-    "raw_snapshot_hash": "e542450113a9c7a4743696dc96563e2deb06472e079a3b813a79c9a633ec66bc",
-    "extracted_content_hash": "71d7c4e8d4493ca194b35907131de60003cd424166919b5bac0376a985449c48",
+    "retrieved_at": "2026-12-17T12:41:18.570109Z",
+    "raw_snapshot_hash": "34b1ba2ba81b72f5cfded51e5f0d0a40edce86c58390205f028cf6d4751c8ee7",
+    "extracted_content_hash": "ad3d86a5b5ea765208d2073245c439571673e0079e882c3c0ff92dfa3cf30d84",
     "deadline": "2027-01-17",
     "deadline_note": null,
     "start_date": null,
@@ -67,7 +88,7 @@
     ],
     "fit_overall": null,
     "urgency": "medium",
-    "days_to_deadline": 32,
+    "days_to_deadline": 31,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

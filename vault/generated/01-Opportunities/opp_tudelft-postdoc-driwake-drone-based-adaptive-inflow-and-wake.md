@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 47)
+Gate: **uncertain** (days to deadline: 46)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -81,7 +81,7 @@ Are you interested in this vacancy? Please apply no later than
 1 February 2027
 via the application button and upload the following documents:
 Curriculum Vitae.
-Motivation letter detailing your interest in atmospheric physics and offshore wind turbines.
+Motivation letter detailing your interest in atmospheric physics and offshore wind turbines. You can address your application to Sara Porchetta.
 Transcripts from your BSc and MSc degrees.
 Applicants selected for an interview will be asked to provide contact information of at least 2 references.
 Please note:
