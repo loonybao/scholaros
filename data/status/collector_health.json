@@ -1,7 +1,7 @@
 {
   "tampere": {
-    "last_run": "2026-12-17T12:38:04.455859+00:00",
-    "last_success": "2026-12-17T12:38:04.455859+00:00",
+    "last_run": "2026-12-18T12:13:49.505585+00:00",
+    "last_success": "2026-12-18T12:13:49.505585+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
@@ -15,33 +15,33 @@
     }
   },
   "aalto": {
-    "last_run": "2026-12-17T12:37:08.940484+00:00",
-    "last_success": "2026-12-17T12:37:08.940484+00:00",
+    "last_run": "2026-12-18T12:12:49.925436+00:00",
+    "last_success": "2026-12-18T12:12:49.925436+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 30,
-      "relevant": 18,
+      "fetched": 33,
+      "relevant": 19,
       "created": 0,
       "updated": 0,
-      "unchanged": 18,
+      "unchanged": 19,
       "candidates": 1,
-      "skipped_irrelevant": 11
+      "skipped_irrelevant": 13
     }
   },
   "tudelft": {
-    "last_run": "2026-12-17T12:49:03.369284+00:00",
-    "last_success": "2026-12-17T12:49:03.369284+00:00",
+    "last_run": "2026-12-18T12:26:08.092412+00:00",
+    "last_success": "2026-12-18T12:26:08.092412+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 103,
-      "relevant": 55,
-      "created": 4,
+      "fetched": 114,
+      "relevant": 61,
+      "created": 7,
       "updated": 3,
-      "unchanged": 48,
+      "unchanged": 51,
       "candidates": 5,
-      "skipped_irrelevant": 43
+      "skipped_irrelevant": 48
     }
   },
   "euraxess": {
@@ -60,18 +60,18 @@
     }
   },
   "varbi": {
-    "last_run": "2026-12-17T12:59:14.163025+00:00",
-    "last_success": "2026-12-17T12:59:14.163025+00:00",
+    "last_run": "2026-12-18T12:37:28.298551+00:00",
+    "last_success": "2026-12-18T12:37:28.298551+00:00",
     "consecutive_errors": 0,
     "last_error": null,
     "last_stats": {
-      "fetched": 111,
-      "relevant": 65,
+      "fetched": 119,
+      "relevant": 70,
       "created": 5,
       "updated": 0,
-      "unchanged": 60,
-      "candidates": 7,
-      "skipped_irrelevant": 39
+      "unchanged": 65,
+      "candidates": 8,
+      "skipped_irrelevant": 41
     }
   }
 }

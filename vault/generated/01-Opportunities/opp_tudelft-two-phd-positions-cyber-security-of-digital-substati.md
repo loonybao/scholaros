@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 31)
+Gate: **uncertain** (days to deadline: 30)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -96,7 +96,7 @@ B.Ahmadi@tudelft.nl
 )
 Application procedure
 Are you interested in this vacancy? Please apply before J
-anuary 17, 2026.
+anuary 17, 2027.
 The applications for this post should be submitted through the application button in the recruitment system.
 Please submit: (1) Application letter addressed to Dr. Alex Stefanov that explains your personal motivation in pursuing a PhD and fit to the job requirements, (2) curriculum vitae (CV), and (3) qualification evidence including MSc and BSc degrees and transcripts.
 Incomplete applications will not be considered.

@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 29)
+Gate: **uncertain** (days to deadline: 28)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -69,9 +69,9 @@ Coming to Delft Service
 Dual Career Programme
 is available, to support your accompanying partner with their job search in the Netherlands.  .
 Additional information
-If you would like more information about this vacancy or the selection procedure, please contact
-s.c.barbosanunes@tudelft.nl
-or
+If you would like more information about this vacancy or the selection procedure, please contact Guang Ye
+G.Ye@tudelft.nl
+or Yuguang Yang:
 yuguang.yang@tudelft.nl
 .
 Application procedure
