@@ -24,7 +24,7 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 741)
+Gate: **uncertain** (days to deadline: 740)
 
 - position country unknown
 - funding/salary not confirmed on the posting

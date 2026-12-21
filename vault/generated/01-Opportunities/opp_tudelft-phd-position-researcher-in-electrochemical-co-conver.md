@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-phd-position-researcher-in-electrochemical-co-conver
 type: opportunity
-title: "PhD Position Researcher in Electrochemical CO Conversion"
+title: "PhD Position Researcher Electrochemical CO Conversion"
 organisation: "TU Delft"
 deadline: 2027-01-31
 status: open
@@ -11,7 +11,7 @@ urgency: medium
 needs_review: true
 ---
 
-# PhD Position Researcher in Electrochemical CO Conversion
+# PhD Position Researcher Electrochemical CO Conversion
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2027-01-31
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3059 - €3881 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-Researcher-in-Electrochemical-CO-Conversion-2628-CD/1380544157/
+**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-Researcher-Electrochemical-CO-Conversion-2628-CD/1380544157/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 42)
+Gate: **uncertain** (days to deadline: 41)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -78,6 +78,7 @@ Are you interested in this vacancy? Please apply no later than
 via the application button and upload the following documents:
 A one-page motivation letter that is specific to this vacancy
 A detailed resume (1-3 pages)
+Grade list from MSc degree
 If the applicants are selected for an interview, they will be asked to provide contact details of two referees with their consent.
 You can address your application to David Vermaas
 Doing a PhD at TU Delft requires English proficiency at a certain level to ensure that the candidate is able to communicate and interact well, participate in English-taught Doctoral Education courses, and write scientific articles and a final thesis. For more details please check the

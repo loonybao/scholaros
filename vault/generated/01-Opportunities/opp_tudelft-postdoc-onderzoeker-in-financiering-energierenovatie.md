@@ -3,18 +3,18 @@ id: opp_tudelft-postdoc-onderzoeker-in-financiering-energierenovatie
 type: opportunity
 title: "Postdoc Onderzoeker in Financiering Energierenovatie van Woningen (deeltijds)"
 organisation: "TU Delft"
-deadline: 2026-11-29
+deadline: 2027-01-17
 status: open
-eligibility_gate: fail
+eligibility_gate: uncertain
 fit_overall: 41
-urgency: none
-needs_review: false
+urgency: medium
+needs_review: true
 ---
 
 # Postdoc Onderzoeker in Financiering Energierenovatie van Woningen (deeltijds)
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
-**Deadline:** 2026-11-29
+**Deadline:** 2027-01-17
 **Location:** Delft, Netherlands
 **Position type:** postdoc
 **Salary:** €3546 - €5538 per month (stated range)
@@ -24,9 +24,9 @@ needs_review: false
 
 ## Eligibility
 
-Gate: **fail** (days to deadline: -21)
+Gate: **uncertain** (days to deadline: 27)
 
-- application deadline has passed
+- whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
 ## Description
 
@@ -93,10 +93,9 @@ Additionele informatie
 Voor meer informatie over deze vacature, neem contact op met Erwin Mlecnik,
 e.mlecnik@tudelft.nl
 .
-Selectiegesprekken worden georganiseerd op 11 en 15 december.
 Sollicitatieprocedure
 Heb je interesse in deze vacature? Solliciteer dan uiterlijk
-29 november 2026
+17 januari 2027
 via de sollicitatiebutton en upload de volgende documenten:
 CV
 Motivatiebrief

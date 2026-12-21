@@ -24,9 +24,10 @@ needs_review: true
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 43)
+Gate: **uncertain** (days to deadline: 42)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
+- posting hints at a mobility/residence-history rule — verify the exact condition
 
 ## Description
 
@@ -42,6 +43,10 @@ Interest in instrumentation development.
 Good experimental and practical skills. Able to develop concepts, build and test them in the lab.
 Ability to work in a collaborative international project.
 The following are an advantage: knowledge of materials science, sensor physics, optics, ultrasonics, electronics.
+Eligibility requirements under the Marie Skłodowska-Curie Actions (MSCA) programme:
+No PhD yet: You must not already hold a doctoral degree at the time of recruitment.
+Mobility rule: You must not have lived or carried out your main activity (work or studies) in the country where you will be recruited for more than 12 months during the 36 months before recruitment.
+Open to all nationalities: You can apply regardless of your nationality.
 TU Delft (Delft University of Technology)
 Working at TU Delft means contributing to solutions that really make a difference.
 For over 180 years, we have been training engineers who make an impact worldwide in companies, government bodies, or as entrepreneurs. Our alumni turn knowledge into concrete solutions for the challenges of today and tomorrow. These challenges are changing rapidly. That is why we focus on themes such as energy, climate, digitalisation, artificial intelligence (AI), and smart mobility every day. Our education and research are directly aligned with what society needs now and in the future.
@@ -58,7 +63,7 @@ here
 to go to the website of the Faculty of Aerospace Engineering.
 Conditions of employment
 Doctoral candidates will be offered a 4-year period of employment in principle, but in the form of 2 employment contracts. An initial 1,5 year contract with an official go/no go progress assessment within 15 months. Followed by an additional contract for the remaining 2,5 years assuming everything goes well and performance requirements are met.
-Salary and benefits are in accordance with the Collective Labour Agreement for Dutch Universities, increasing from €3204 - €4051 gross per month, from the first year to the fourth year based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%.
+Salary and benefits are in accordance with the Collective Labour Agreement for Dutch Universities, increasing from €3204 - €4051 gross per month, from the first year to the fourth year based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%, calculated in agreement with the MSCA allowances of the programme call of the granted project; employer, employee and other national applicable taxes will be deduced from the gross salary.
 As a PhD candidate you will be enrolled in the TU Delft Graduate School. The TU Delft Graduate School provides an inspiring research environment with an excellent team of supervisors, academic staff and a mentor. The Doctoral Education Programme is aimed at developing your transferable, discipline-related and research skills.
 The TU Delft offers a customisable compensation package, discounts on health insurance, and a monthly work costs contribution. Flexible work schedules can be arranged.
 Will you need to relocate to the Netherlands for this job? TU Delft is committed to make your move as smooth as possible! The HR unit,
