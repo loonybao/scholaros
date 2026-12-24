@@ -3,7 +3,7 @@
   "entity_type": "opportunity",
   "schema_version": 10,
   "created_at": "2026-12-03T06:47:07.117999Z",
-  "updated_at": "2026-12-23T13:43:31.940405Z",
+  "updated_at": "2026-12-24T13:54:09.600156Z",
   "change_history": [
     {
       "ts": "2026-12-03T06:47:07.118167Z",
@@ -207,6 +207,15 @@
         "derived.days_to_deadline"
       ],
       "note": "derived layer recomputed"
+    },
+    {
+      "ts": "2026-12-24T13:54:09.600156Z",
+      "actor": "rules",
+      "fields_changed": [
+        "derived.days_to_deadline",
+        "derived.urgency"
+      ],
+      "note": "derived layer recomputed"
     }
   ],
   "official": {
@@ -309,8 +318,8 @@
       "posting hints at a mobility/residence-history rule — verify the exact condition"
     ],
     "fit_overall": 3,
-    "urgency": "high",
-    "days_to_deadline": 8,
+    "urgency": "urgent",
+    "days_to_deadline": 7,
     "needs_review": true,
     "timing_assessment": "timing_unknown"
   },

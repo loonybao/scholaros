@@ -1,7 +1,7 @@
 ---
 id: opp_tudelft-phd-position-in-experimental-sensing-of-eigenstresse
 type: opportunity
-title: "PhD Position in Experimental Sensing of Eigenstresses in Reinforced Concrete"
+title: "PhD Position Experimental Sensing of Eigenstresses in Reinforced Concrete"
 organisation: "TU Delft"
 deadline: 2027-01-31
 status: open
@@ -11,7 +11,7 @@ urgency: medium
 needs_review: true
 ---
 
-# PhD Position in Experimental Sensing of Eigenstresses in Reinforced Concrete
+# PhD Position Experimental Sensing of Eigenstresses in Reinforced Concrete
 
 **Organisation:** [[org_tu_delft]] (TU Delft)
 **Deadline:** 2027-01-31
@@ -20,11 +20,11 @@ needs_review: true
 **Salary:** €3204 - €4051 per month (stated range)
 **Duration:** not stated
 **Status:** open
-**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-in-Experimental-Sensing-of-Eigenstresses-in-Reinforced-Concrete-2628-CD/1380916957/
+**Official source:** https://careers.tudelft.nl/job/Delft-PhD-Position-Experimental-Sensing-of-Eigenstresses-in-Reinforced-Concrete-2628-CD/1380916957/
 
 ## Eligibility
 
-Gate: **uncertain** (days to deadline: 39)
+Gate: **uncertain** (days to deadline: 38)
 
 - whether a completed degree is required before employment is not stated; your MSc is still in progress — verify with the source
 
@@ -72,11 +72,11 @@ Are you interested in this vacancy? Please apply no later than
 31
 January 2027
 via the application button and upload the following documents:
-CV;
-Cover/motivation letter explaining your interest and your qualifications for this position, and how your skills match the requirements;
-MSc degree;
-300 words abstract of your MSc thesis;
-if you are selected for an interview, you will be asked to provide contact details of at least two referees with their consent.
+CV.
+Cover/motivation letter explaining your interest and your qualifications for this position, and how your skills match the requirements.
+MSc degree.
+300 words abstract of your MSc thesis.
+If you are selected for an interview, you will be asked to provide contact details of at least two referees with their consent.
 If available, you can also upload your publications.
 Please note:
 If you are selected for the position and your MSc diploma and transcript are not in Dutch, English, French or German, TU Delft will ask you to provide certified translations before your appointment.
