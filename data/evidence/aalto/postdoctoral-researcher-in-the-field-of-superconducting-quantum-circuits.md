@@ -2,7 +2,7 @@
 source: aalto
 native_id: postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits
 url: https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits
-retrieved_at: 2026-09-25T11:26:13.221418+00:00
+retrieved_at: 2026-12-31T14:03:06.000183+00:00
 ---
 
 Aalto University is where science and art meet technology and business. We shape a sustainable future by making research breakthroughs in and across our disciplines, sparking the game changers of tomorrow and creating novel solutions to major global challenges. Our community is made up of 16 000 students and 5 200 employees, including 446 professors. Our campus is in Espoo, Greater Helsinki, Finland.  Diversity is part of who we are, and we actively work to ensure our community’s diversity and inclusiveness. This is why we warmly encourage qualified candidates from all backgrounds to join our community.
@@ -22,9 +22,9 @@ Your experience and ambitions
 Applicants for this position should hold (or expect soon) a PhD degree in physics, electrical engineering, or computer science. Applicants should preferably have prior research experience in one or more of the following areas: design and fabrication of superconducting devices, cryogenic operation and measurements, microwave electronics, numerical simulations, quantum control, and data analysis. However, we will consider candidates with experience and expertise in other related quantum-technology fields, such as quantum optics, trapped atoms/ions, nanoelectronics, NV centers, quantum materials, etc. given that a strong motivation for transiting to a new field is demonstrated.
 What we offer
 A fixed-term contract will be made initially for two years. Aalto University follows the salary system of Finnish universities. The starting salary for a Postdoctoral Researcher is
-approx. 4229 €/month
+approx. 4246 €/month
 and it can increase to
-4649 €/month
+4667 €/month
 depending on the level of experience and expertise. The contract includes occupational healthcare. The primary workplace will be the Otaniemi Campus at Aalto University.
 The successful candidate will have the chance to become a recognized top expert in the fast-developing field of quantum simulation and quantum information processing with superconducting qubits. You will have full access to the outstanding experimental facilities of the Kvantti group and to the
 OtaNano national research infrastructure for micro-, nano-, and quantum technologies
@@ -50,7 +50,7 @@ To apply for the position, please submit your application including the attachme
 (3) Degree certificates and academic transcripts
 (4) Contact details of at least two referees (or letters of recommendation, if already available)
 The deadline for applications is
-December 31, 2026,
+March 31, 2027,
 while the screening of candidates will start immediately and will proceed on a rolling basis. The position will be filled as soon as a suitable candidate is identified. For additional information, contact Prof. Sorin Paraoanu (sorin (dot) paraoanu (at) aalto (dot) fi).
 Aalto University reserves the right for justified reasons to leave the position open, to extend the application period, reopen the application process, and to consider candidates who have not submitted applications during the application period. Aalto University’s employees should apply for the position via our internal HR system Workday (Internal Jobs) by using their existing Workday user account (not via the external webpage for open positions).
 Doing research at Aalto University:
